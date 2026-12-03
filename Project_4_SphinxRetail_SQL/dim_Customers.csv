@@ -1,0 +1,2001 @@
+CustomerID,CustomerName,CustomerTier,Gender,AgeGroup,City
+1,Omar Khalil,Gold,Female,55+,Giza
+2,Youssef Nasser,Gold,Male,35-44,Assiut
+3,Karim Soliman,Platinum,Female,18-24,Cairo
+4,Tarek Hassan,Bronze,Male,55+,Tanta
+5,Sara Khalil,Gold,Female,45-54,6th of October
+6,Nour Nasser,Bronze,Male,45-54,Assiut
+7,Mariam Soliman,Gold,Female,55+,Tanta
+8,Salma Hassan,Bronze,Male,55+,Mansoura
+9,Hoda Khalil,Gold,Female,35-44,Alexandria
+10,Layla Nasser,Gold,Male,45-54,Mansoura
+11,Aya Soliman,Bronze,Female,18-24,Giza
+12,Ziad Hassan,Gold,Male,35-44,Alexandria
+13,Khaled Khalil,Silver,Female,18-24,Assiut
+14,Amr Nasser,Platinum,Male,35-44,Assiut
+15,Dina Soliman,Bronze,Female,25-34,Cairo
+16,Ahmed Hassan,Bronze,Male,45-54,Assiut
+17,Omar Khalil,Platinum,Female,55+,Assiut
+18,Youssef Nasser,Platinum,Male,45-54,Alexandria
+19,Karim Soliman,Platinum,Female,45-54,Cairo
+20,Tarek Hassan,Bronze,Male,18-24,Giza
+21,Sara Khalil,Bronze,Female,35-44,New Cairo
+22,Nour Nasser,Gold,Male,25-34,Cairo
+23,Mariam Soliman,Platinum,Female,18-24,Tanta
+24,Salma Hassan,Platinum,Male,25-34,Assiut
+25,Hoda Khalil,Bronze,Female,18-24,Alexandria
+26,Layla Nasser,Gold,Male,55+,Mansoura
+27,Aya Soliman,Bronze,Female,18-24,Mansoura
+28,Ziad Hassan,Bronze,Male,25-34,Alexandria
+29,Khaled Khalil,Silver,Female,55+,Cairo
+30,Amr Nasser,Silver,Male,45-54,Tanta
+31,Dina Soliman,Bronze,Female,45-54,Mansoura
+32,Ahmed Hassan,Bronze,Male,45-54,Alexandria
+33,Omar Khalil,Gold,Female,45-54,6th of October
+34,Youssef Nasser,Bronze,Male,45-54,Alexandria
+35,Karim Soliman,Gold,Female,18-24,6th of October
+36,Tarek Hassan,Platinum,Male,45-54,Alexandria
+37,Sara Khalil,Silver,Female,35-44,Mansoura
+38,Nour Nasser,Bronze,Male,35-44,Tanta
+39,Mariam Soliman,Bronze,Female,35-44,6th of October
+40,Salma Hassan,Gold,Male,18-24,Tanta
+41,Hoda Khalil,Platinum,Female,45-54,Giza
+42,Layla Nasser,Silver,Male,25-34,Giza
+43,Aya Soliman,Gold,Female,45-54,Cairo
+44,Ziad Hassan,Bronze,Male,18-24,Mansoura
+45,Khaled Khalil,Bronze,Female,25-34,Assiut
+46,Amr Nasser,Bronze,Male,25-34,Alexandria
+47,Dina Soliman,Gold,Female,45-54,Tanta
+48,Ahmed Hassan,Silver,Male,25-34,New Cairo
+49,Omar Khalil,Gold,Female,18-24,Alexandria
+50,Youssef Nasser,Gold,Male,45-54,Tanta
+51,Karim Soliman,Bronze,Female,45-54,Cairo
+52,Tarek Hassan,Bronze,Male,35-44,Cairo
+53,Sara Khalil,Bronze,Female,45-54,Giza
+54,Nour Nasser,Bronze,Male,55+,Giza
+55,Mariam Soliman,Bronze,Female,25-34,Assiut
+56,Salma Hassan,Gold,Male,18-24,Aswan
+57,Hoda Khalil,Platinum,Female,55+,6th of October
+58,Layla Nasser,Silver,Male,35-44,Aswan
+59,Aya Soliman,Bronze,Female,25-34,New Cairo
+60,Ziad Hassan,Bronze,Male,55+,New Cairo
+61,Khaled Khalil,Platinum,Female,45-54,Assiut
+62,Amr Nasser,Silver,Male,25-34,Mansoura
+63,Dina Soliman,Bronze,Female,25-34,Aswan
+64,Ahmed Hassan,Bronze,Male,25-34,Giza
+65,Omar Khalil,Bronze,Female,35-44,Assiut
+66,Youssef Nasser,Gold,Male,25-34,Giza
+67,Karim Soliman,Bronze,Female,55+,New Cairo
+68,Tarek Hassan,Platinum,Male,18-24,Alexandria
+69,Sara Khalil,Bronze,Female,18-24,Aswan
+70,Nour Nasser,Bronze,Male,55+,Mansoura
+71,Mariam Soliman,Gold,Female,18-24,Cairo
+72,Salma Hassan,Gold,Male,35-44,Mansoura
+73,Hoda Khalil,Silver,Female,55+,Cairo
+74,Layla Nasser,Silver,Male,35-44,Giza
+75,Aya Soliman,Platinum,Female,25-34,Cairo
+76,Ziad Hassan,Bronze,Male,25-34,Assiut
+77,Khaled Khalil,Gold,Female,25-34,Assiut
+78,Amr Nasser,Platinum,Male,18-24,Alexandria
+79,Dina Soliman,Platinum,Female,18-24,Cairo
+80,Ahmed Hassan,Platinum,Male,55+,Tanta
+81,Omar Khalil,Silver,Female,55+,Tanta
+82,Youssef Nasser,Bronze,Male,35-44,Cairo
+83,Karim Soliman,Silver,Female,45-54,6th of October
+84,Tarek Hassan,Gold,Male,45-54,Aswan
+85,Sara Khalil,Bronze,Female,35-44,6th of October
+86,Nour Nasser,Gold,Male,18-24,Mansoura
+87,Mariam Soliman,Gold,Female,25-34,Aswan
+88,Salma Hassan,Platinum,Male,35-44,6th of October
+89,Hoda Khalil,Silver,Female,35-44,Tanta
+90,Layla Nasser,Gold,Male,25-34,Alexandria
+91,Aya Soliman,Platinum,Female,55+,Aswan
+92,Ziad Hassan,Silver,Male,45-54,Assiut
+93,Khaled Khalil,Silver,Female,25-34,Mansoura
+94,Amr Nasser,Bronze,Male,55+,Mansoura
+95,Dina Soliman,Bronze,Female,35-44,Aswan
+96,Ahmed Hassan,Platinum,Male,45-54,Aswan
+97,Omar Khalil,Platinum,Female,25-34,Cairo
+98,Youssef Nasser,Bronze,Male,18-24,Assiut
+99,Karim Soliman,Bronze,Female,35-44,New Cairo
+100,Tarek Hassan,Bronze,Male,25-34,Assiut
+101,Sara Khalil,Bronze,Female,45-54,Mansoura
+102,Nour Nasser,Bronze,Male,45-54,Giza
+103,Mariam Soliman,Silver,Female,25-34,6th of October
+104,Salma Hassan,Silver,Male,18-24,Giza
+105,Hoda Khalil,Bronze,Female,45-54,Alexandria
+106,Layla Nasser,Bronze,Male,55+,Aswan
+107,Aya Soliman,Bronze,Female,18-24,Mansoura
+108,Ziad Hassan,Gold,Male,55+,Giza
+109,Khaled Khalil,Silver,Female,25-34,Cairo
+110,Amr Nasser,Bronze,Male,35-44,Assiut
+111,Dina Soliman,Platinum,Female,18-24,Mansoura
+112,Ahmed Hassan,Silver,Male,35-44,Mansoura
+113,Omar Khalil,Silver,Female,18-24,Mansoura
+114,Youssef Nasser,Platinum,Male,35-44,Cairo
+115,Karim Soliman,Bronze,Female,55+,Assiut
+116,Tarek Hassan,Bronze,Male,35-44,Cairo
+117,Sara Khalil,Bronze,Female,55+,Aswan
+118,Nour Nasser,Bronze,Male,25-34,Cairo
+119,Mariam Soliman,Silver,Female,25-34,Giza
+120,Salma Hassan,Bronze,Male,55+,Assiut
+121,Hoda Khalil,Platinum,Female,18-24,Aswan
+122,Layla Nasser,Silver,Male,25-34,Aswan
+123,Aya Soliman,Silver,Female,55+,Assiut
+124,Ziad Hassan,Bronze,Male,18-24,Tanta
+125,Khaled Khalil,Silver,Female,25-34,Assiut
+126,Amr Nasser,Gold,Male,25-34,Cairo
+127,Dina Soliman,Bronze,Female,25-34,Assiut
+128,Ahmed Hassan,Silver,Male,55+,Giza
+129,Omar Khalil,Silver,Female,18-24,Aswan
+130,Youssef Nasser,Bronze,Male,18-24,Mansoura
+131,Karim Soliman,Bronze,Female,18-24,Assiut
+132,Tarek Hassan,Silver,Male,35-44,Giza
+133,Sara Khalil,Bronze,Female,25-34,Assiut
+134,Nour Nasser,Silver,Male,55+,Alexandria
+135,Mariam Soliman,Bronze,Female,35-44,Aswan
+136,Salma Hassan,Platinum,Male,25-34,Mansoura
+137,Hoda Khalil,Bronze,Female,55+,Tanta
+138,Layla Nasser,Bronze,Male,45-54,Alexandria
+139,Aya Soliman,Platinum,Female,18-24,Alexandria
+140,Ziad Hassan,Silver,Male,25-34,Alexandria
+141,Khaled Khalil,Bronze,Female,25-34,6th of October
+142,Amr Nasser,Silver,Male,45-54,Mansoura
+143,Dina Soliman,Platinum,Female,35-44,6th of October
+144,Ahmed Hassan,Bronze,Male,55+,Alexandria
+145,Omar Khalil,Platinum,Female,25-34,Alexandria
+146,Youssef Nasser,Silver,Male,55+,Assiut
+147,Karim Soliman,Platinum,Female,25-34,Alexandria
+148,Tarek Hassan,Platinum,Male,35-44,Assiut
+149,Sara Khalil,Bronze,Female,18-24,Alexandria
+150,Nour Nasser,Gold,Male,45-54,New Cairo
+151,Mariam Soliman,Bronze,Female,18-24,6th of October
+152,Salma Hassan,Silver,Male,35-44,Aswan
+153,Hoda Khalil,Gold,Female,35-44,Giza
+154,Layla Nasser,Platinum,Male,45-54,Cairo
+155,Aya Soliman,Bronze,Female,55+,Cairo
+156,Ziad Hassan,Platinum,Male,55+,Cairo
+157,Khaled Khalil,Platinum,Female,55+,Mansoura
+158,Amr Nasser,Platinum,Male,18-24,Mansoura
+159,Dina Soliman,Platinum,Female,45-54,Tanta
+160,Ahmed Hassan,Bronze,Male,35-44,Mansoura
+161,Omar Khalil,Gold,Female,45-54,Giza
+162,Youssef Nasser,Silver,Male,25-34,Alexandria
+163,Karim Soliman,Silver,Female,25-34,Aswan
+164,Tarek Hassan,Platinum,Male,25-34,Cairo
+165,Sara Khalil,Platinum,Female,55+,Assiut
+166,Nour Nasser,Platinum,Male,25-34,Mansoura
+167,Mariam Soliman,Gold,Female,25-34,Mansoura
+168,Salma Hassan,Silver,Male,45-54,New Cairo
+169,Hoda Khalil,Silver,Female,25-34,Alexandria
+170,Layla Nasser,Gold,Male,45-54,New Cairo
+171,Aya Soliman,Platinum,Female,45-54,Alexandria
+172,Ziad Hassan,Bronze,Male,55+,Giza
+173,Khaled Khalil,Bronze,Female,35-44,Tanta
+174,Amr Nasser,Gold,Male,45-54,Assiut
+175,Dina Soliman,Bronze,Female,25-34,Cairo
+176,Ahmed Hassan,Bronze,Male,35-44,Tanta
+177,Omar Khalil,Gold,Female,25-34,Tanta
+178,Youssef Nasser,Bronze,Male,35-44,Mansoura
+179,Karim Soliman,Bronze,Female,55+,Mansoura
+180,Tarek Hassan,Bronze,Male,45-54,Mansoura
+181,Sara Khalil,Bronze,Female,25-34,Giza
+182,Nour Nasser,Platinum,Male,45-54,Alexandria
+183,Mariam Soliman,Silver,Female,25-34,Giza
+184,Salma Hassan,Gold,Male,18-24,Aswan
+185,Hoda Khalil,Bronze,Female,45-54,Alexandria
+186,Layla Nasser,Bronze,Male,25-34,Assiut
+187,Aya Soliman,Gold,Female,25-34,Giza
+188,Ziad Hassan,Bronze,Male,25-34,6th of October
+189,Khaled Khalil,Platinum,Female,35-44,New Cairo
+190,Amr Nasser,Bronze,Male,35-44,Giza
+191,Dina Soliman,Bronze,Female,45-54,Alexandria
+192,Ahmed Hassan,Silver,Male,25-34,Tanta
+193,Omar Khalil,Gold,Female,18-24,Aswan
+194,Youssef Nasser,Bronze,Male,25-34,Assiut
+195,Karim Soliman,Gold,Female,25-34,New Cairo
+196,Tarek Hassan,Gold,Male,45-54,New Cairo
+197,Sara Khalil,Gold,Female,18-24,New Cairo
+198,Nour Nasser,Platinum,Male,45-54,Mansoura
+199,Mariam Soliman,Bronze,Female,45-54,Alexandria
+200,Salma Hassan,Gold,Male,18-24,Giza
+201,Hoda Khalil,Gold,Female,18-24,Mansoura
+202,Layla Nasser,Bronze,Male,25-34,Alexandria
+203,Aya Soliman,Bronze,Female,35-44,Aswan
+204,Ziad Hassan,Bronze,Male,45-54,Tanta
+205,Khaled Khalil,Gold,Female,35-44,Assiut
+206,Amr Nasser,Bronze,Male,55+,6th of October
+207,Dina Soliman,Gold,Female,55+,6th of October
+208,Ahmed Hassan,Platinum,Male,45-54,Giza
+209,Omar Khalil,Bronze,Female,25-34,Assiut
+210,Youssef Nasser,Bronze,Male,45-54,New Cairo
+211,Karim Soliman,Silver,Female,25-34,6th of October
+212,Tarek Hassan,Bronze,Male,25-34,Cairo
+213,Sara Khalil,Bronze,Female,18-24,Alexandria
+214,Nour Nasser,Platinum,Male,35-44,Assiut
+215,Mariam Soliman,Gold,Female,18-24,Aswan
+216,Salma Hassan,Bronze,Male,25-34,Tanta
+217,Hoda Khalil,Gold,Female,55+,6th of October
+218,Layla Nasser,Bronze,Male,25-34,Mansoura
+219,Aya Soliman,Platinum,Female,35-44,Giza
+220,Ziad Hassan,Silver,Male,18-24,Assiut
+221,Khaled Khalil,Bronze,Female,25-34,Alexandria
+222,Amr Nasser,Bronze,Male,55+,Mansoura
+223,Dina Soliman,Bronze,Female,35-44,Mansoura
+224,Ahmed Hassan,Platinum,Male,35-44,New Cairo
+225,Omar Khalil,Platinum,Female,45-54,Mansoura
+226,Youssef Nasser,Platinum,Male,25-34,New Cairo
+227,Karim Soliman,Bronze,Female,55+,Tanta
+228,Tarek Hassan,Platinum,Male,55+,Mansoura
+229,Sara Khalil,Bronze,Female,18-24,Alexandria
+230,Nour Nasser,Platinum,Male,35-44,Alexandria
+231,Mariam Soliman,Silver,Female,25-34,6th of October
+232,Salma Hassan,Bronze,Male,18-24,New Cairo
+233,Hoda Khalil,Platinum,Female,18-24,Mansoura
+234,Layla Nasser,Silver,Male,35-44,Alexandria
+235,Aya Soliman,Gold,Female,55+,Mansoura
+236,Ziad Hassan,Bronze,Male,55+,Alexandria
+237,Khaled Khalil,Gold,Female,18-24,Mansoura
+238,Amr Nasser,Bronze,Male,25-34,Aswan
+239,Dina Soliman,Platinum,Female,25-34,Cairo
+240,Ahmed Hassan,Silver,Male,55+,Aswan
+241,Omar Khalil,Gold,Female,35-44,Tanta
+242,Youssef Nasser,Bronze,Male,55+,Cairo
+243,Karim Soliman,Bronze,Female,18-24,Assiut
+244,Tarek Hassan,Silver,Male,55+,Giza
+245,Sara Khalil,Bronze,Female,45-54,6th of October
+246,Nour Nasser,Platinum,Male,55+,6th of October
+247,Mariam Soliman,Bronze,Female,45-54,Alexandria
+248,Salma Hassan,Gold,Male,18-24,Mansoura
+249,Hoda Khalil,Platinum,Female,18-24,Alexandria
+250,Layla Nasser,Bronze,Male,18-24,New Cairo
+251,Aya Soliman,Bronze,Female,55+,Alexandria
+252,Ziad Hassan,Bronze,Male,35-44,Aswan
+253,Khaled Khalil,Bronze,Female,35-44,New Cairo
+254,Amr Nasser,Platinum,Male,45-54,6th of October
+255,Dina Soliman,Bronze,Female,55+,Alexandria
+256,Ahmed Hassan,Bronze,Male,55+,Mansoura
+257,Omar Khalil,Platinum,Female,18-24,New Cairo
+258,Youssef Nasser,Gold,Male,35-44,New Cairo
+259,Karim Soliman,Gold,Female,18-24,New Cairo
+260,Tarek Hassan,Platinum,Male,35-44,Cairo
+261,Sara Khalil,Bronze,Female,25-34,Assiut
+262,Nour Nasser,Bronze,Male,45-54,Mansoura
+263,Mariam Soliman,Silver,Female,45-54,Aswan
+264,Salma Hassan,Gold,Male,35-44,Giza
+265,Hoda Khalil,Platinum,Female,35-44,Assiut
+266,Layla Nasser,Gold,Male,18-24,New Cairo
+267,Aya Soliman,Bronze,Female,55+,Assiut
+268,Ziad Hassan,Platinum,Male,35-44,6th of October
+269,Khaled Khalil,Platinum,Female,25-34,Tanta
+270,Amr Nasser,Platinum,Male,18-24,Alexandria
+271,Dina Soliman,Platinum,Female,25-34,Assiut
+272,Ahmed Hassan,Silver,Male,25-34,Aswan
+273,Omar Khalil,Bronze,Female,35-44,New Cairo
+274,Youssef Nasser,Gold,Male,55+,Assiut
+275,Karim Soliman,Bronze,Female,25-34,Tanta
+276,Tarek Hassan,Gold,Male,35-44,Assiut
+277,Sara Khalil,Platinum,Female,45-54,Giza
+278,Nour Nasser,Bronze,Male,35-44,6th of October
+279,Mariam Soliman,Bronze,Female,18-24,Cairo
+280,Salma Hassan,Bronze,Male,25-34,Cairo
+281,Hoda Khalil,Silver,Female,18-24,Alexandria
+282,Layla Nasser,Platinum,Male,35-44,Cairo
+283,Aya Soliman,Gold,Female,45-54,Aswan
+284,Ziad Hassan,Platinum,Male,55+,6th of October
+285,Khaled Khalil,Bronze,Female,45-54,Mansoura
+286,Amr Nasser,Bronze,Male,25-34,Cairo
+287,Dina Soliman,Silver,Female,35-44,Assiut
+288,Ahmed Hassan,Bronze,Male,45-54,Cairo
+289,Omar Khalil,Gold,Female,45-54,Giza
+290,Youssef Nasser,Gold,Male,25-34,Mansoura
+291,Karim Soliman,Platinum,Female,18-24,Cairo
+292,Tarek Hassan,Bronze,Male,35-44,Mansoura
+293,Sara Khalil,Gold,Female,55+,Aswan
+294,Nour Nasser,Bronze,Male,45-54,New Cairo
+295,Mariam Soliman,Silver,Female,35-44,Mansoura
+296,Salma Hassan,Bronze,Male,25-34,Mansoura
+297,Hoda Khalil,Platinum,Female,45-54,New Cairo
+298,Layla Nasser,Silver,Male,45-54,Assiut
+299,Aya Soliman,Gold,Female,25-34,Cairo
+300,Ziad Hassan,Bronze,Male,25-34,Cairo
+301,Khaled Khalil,Bronze,Female,18-24,6th of October
+302,Amr Nasser,Bronze,Male,25-34,New Cairo
+303,Dina Soliman,Platinum,Female,18-24,Aswan
+304,Ahmed Hassan,Bronze,Male,55+,Giza
+305,Omar Khalil,Platinum,Female,35-44,Giza
+306,Youssef Nasser,Bronze,Male,18-24,Tanta
+307,Karim Soliman,Silver,Female,55+,Alexandria
+308,Tarek Hassan,Silver,Male,25-34,Alexandria
+309,Sara Khalil,Silver,Female,18-24,Assiut
+310,Nour Nasser,Bronze,Male,25-34,Assiut
+311,Mariam Soliman,Gold,Female,18-24,Cairo
+312,Salma Hassan,Platinum,Male,18-24,Tanta
+313,Hoda Khalil,Bronze,Female,55+,Cairo
+314,Layla Nasser,Bronze,Male,45-54,Cairo
+315,Aya Soliman,Platinum,Female,55+,Alexandria
+316,Ziad Hassan,Bronze,Male,18-24,Aswan
+317,Khaled Khalil,Silver,Female,55+,Tanta
+318,Amr Nasser,Bronze,Male,55+,Cairo
+319,Dina Soliman,Silver,Female,55+,New Cairo
+320,Ahmed Hassan,Bronze,Male,18-24,Aswan
+321,Omar Khalil,Gold,Female,35-44,Assiut
+322,Youssef Nasser,Gold,Male,45-54,Assiut
+323,Karim Soliman,Bronze,Female,55+,Giza
+324,Tarek Hassan,Gold,Male,45-54,New Cairo
+325,Sara Khalil,Bronze,Female,55+,Aswan
+326,Nour Nasser,Bronze,Male,45-54,Giza
+327,Mariam Soliman,Bronze,Female,45-54,Assiut
+328,Salma Hassan,Bronze,Male,35-44,Giza
+329,Hoda Khalil,Silver,Female,18-24,6th of October
+330,Layla Nasser,Bronze,Male,25-34,Tanta
+331,Aya Soliman,Platinum,Female,55+,Cairo
+332,Ziad Hassan,Bronze,Male,55+,Aswan
+333,Khaled Khalil,Platinum,Female,18-24,Giza
+334,Amr Nasser,Gold,Male,45-54,Tanta
+335,Dina Soliman,Silver,Female,25-34,Aswan
+336,Ahmed Hassan,Bronze,Male,45-54,Aswan
+337,Omar Khalil,Silver,Female,55+,Aswan
+338,Youssef Nasser,Bronze,Male,55+,New Cairo
+339,Karim Soliman,Bronze,Female,45-54,Cairo
+340,Tarek Hassan,Bronze,Male,18-24,Cairo
+341,Sara Khalil,Silver,Female,18-24,Cairo
+342,Nour Nasser,Bronze,Male,25-34,Assiut
+343,Mariam Soliman,Silver,Female,45-54,Tanta
+344,Salma Hassan,Gold,Male,45-54,Mansoura
+345,Hoda Khalil,Silver,Female,35-44,Alexandria
+346,Layla Nasser,Silver,Male,25-34,Assiut
+347,Aya Soliman,Bronze,Female,35-44,Tanta
+348,Ziad Hassan,Bronze,Male,25-34,Giza
+349,Khaled Khalil,Gold,Female,18-24,Assiut
+350,Amr Nasser,Gold,Male,35-44,Cairo
+351,Dina Soliman,Bronze,Female,45-54,Mansoura
+352,Ahmed Hassan,Gold,Male,18-24,6th of October
+353,Omar Khalil,Gold,Female,55+,Alexandria
+354,Youssef Nasser,Silver,Male,25-34,Tanta
+355,Karim Soliman,Silver,Female,35-44,Assiut
+356,Tarek Hassan,Gold,Male,18-24,Assiut
+357,Sara Khalil,Platinum,Female,35-44,Aswan
+358,Nour Nasser,Bronze,Male,35-44,Cairo
+359,Mariam Soliman,Bronze,Female,55+,Alexandria
+360,Salma Hassan,Bronze,Male,18-24,6th of October
+361,Hoda Khalil,Silver,Female,45-54,Cairo
+362,Layla Nasser,Gold,Male,55+,Cairo
+363,Aya Soliman,Platinum,Female,55+,Giza
+364,Ziad Hassan,Bronze,Male,18-24,Tanta
+365,Khaled Khalil,Platinum,Female,45-54,Cairo
+366,Amr Nasser,Bronze,Male,35-44,Tanta
+367,Dina Soliman,Bronze,Female,55+,6th of October
+368,Ahmed Hassan,Platinum,Male,35-44,Giza
+369,Omar Khalil,Bronze,Female,35-44,Alexandria
+370,Youssef Nasser,Platinum,Male,55+,Tanta
+371,Karim Soliman,Bronze,Female,25-34,6th of October
+372,Tarek Hassan,Platinum,Male,55+,Mansoura
+373,Sara Khalil,Bronze,Female,35-44,Mansoura
+374,Nour Nasser,Bronze,Male,45-54,Alexandria
+375,Mariam Soliman,Bronze,Female,45-54,New Cairo
+376,Salma Hassan,Silver,Male,45-54,Giza
+377,Hoda Khalil,Silver,Female,35-44,Tanta
+378,Layla Nasser,Gold,Male,25-34,Aswan
+379,Aya Soliman,Platinum,Female,45-54,Mansoura
+380,Ziad Hassan,Bronze,Male,35-44,6th of October
+381,Khaled Khalil,Bronze,Female,25-34,Giza
+382,Amr Nasser,Silver,Male,55+,6th of October
+383,Dina Soliman,Gold,Female,45-54,Aswan
+384,Ahmed Hassan,Bronze,Male,25-34,Alexandria
+385,Omar Khalil,Bronze,Female,35-44,New Cairo
+386,Youssef Nasser,Platinum,Male,18-24,Aswan
+387,Karim Soliman,Bronze,Female,45-54,Alexandria
+388,Tarek Hassan,Silver,Male,25-34,Giza
+389,Sara Khalil,Bronze,Female,45-54,Cairo
+390,Nour Nasser,Gold,Male,55+,Giza
+391,Mariam Soliman,Bronze,Female,25-34,Cairo
+392,Salma Hassan,Platinum,Male,35-44,6th of October
+393,Hoda Khalil,Gold,Female,25-34,Assiut
+394,Layla Nasser,Bronze,Male,35-44,6th of October
+395,Aya Soliman,Silver,Female,25-34,Giza
+396,Ziad Hassan,Platinum,Male,18-24,Mansoura
+397,Khaled Khalil,Bronze,Female,55+,New Cairo
+398,Amr Nasser,Silver,Male,35-44,New Cairo
+399,Dina Soliman,Silver,Female,45-54,Cairo
+400,Ahmed Hassan,Gold,Male,25-34,Assiut
+401,Omar Khalil,Bronze,Female,55+,Alexandria
+402,Youssef Nasser,Silver,Male,25-34,Giza
+403,Karim Soliman,Gold,Female,55+,Cairo
+404,Tarek Hassan,Gold,Male,18-24,6th of October
+405,Sara Khalil,Platinum,Female,18-24,New Cairo
+406,Nour Nasser,Bronze,Male,25-34,Mansoura
+407,Mariam Soliman,Bronze,Female,18-24,Giza
+408,Salma Hassan,Silver,Male,55+,Giza
+409,Hoda Khalil,Bronze,Female,18-24,Assiut
+410,Layla Nasser,Platinum,Male,45-54,Giza
+411,Aya Soliman,Bronze,Female,35-44,Mansoura
+412,Ziad Hassan,Gold,Male,45-54,New Cairo
+413,Khaled Khalil,Silver,Female,45-54,Tanta
+414,Amr Nasser,Platinum,Male,35-44,Giza
+415,Dina Soliman,Gold,Female,55+,Giza
+416,Ahmed Hassan,Silver,Male,45-54,New Cairo
+417,Omar Khalil,Gold,Female,45-54,Aswan
+418,Youssef Nasser,Bronze,Male,25-34,Alexandria
+419,Karim Soliman,Gold,Female,18-24,New Cairo
+420,Tarek Hassan,Platinum,Male,45-54,Giza
+421,Sara Khalil,Gold,Female,45-54,New Cairo
+422,Nour Nasser,Platinum,Male,55+,Tanta
+423,Mariam Soliman,Bronze,Female,45-54,Tanta
+424,Salma Hassan,Gold,Male,55+,Cairo
+425,Hoda Khalil,Platinum,Female,18-24,Mansoura
+426,Layla Nasser,Bronze,Male,35-44,Aswan
+427,Aya Soliman,Bronze,Female,25-34,Giza
+428,Ziad Hassan,Bronze,Male,45-54,Giza
+429,Khaled Khalil,Bronze,Female,55+,Aswan
+430,Amr Nasser,Platinum,Male,18-24,Alexandria
+431,Dina Soliman,Bronze,Female,45-54,Cairo
+432,Ahmed Hassan,Silver,Male,18-24,Alexandria
+433,Omar Khalil,Platinum,Female,45-54,Assiut
+434,Youssef Nasser,Platinum,Male,45-54,Assiut
+435,Karim Soliman,Bronze,Female,55+,Alexandria
+436,Tarek Hassan,Bronze,Male,55+,Alexandria
+437,Sara Khalil,Gold,Female,55+,6th of October
+438,Nour Nasser,Bronze,Male,18-24,Giza
+439,Mariam Soliman,Platinum,Female,35-44,Cairo
+440,Salma Hassan,Platinum,Male,35-44,Giza
+441,Hoda Khalil,Bronze,Female,35-44,Cairo
+442,Layla Nasser,Platinum,Male,35-44,Cairo
+443,Aya Soliman,Bronze,Female,25-34,New Cairo
+444,Ziad Hassan,Silver,Male,55+,6th of October
+445,Khaled Khalil,Silver,Female,18-24,Assiut
+446,Amr Nasser,Bronze,Male,25-34,Tanta
+447,Dina Soliman,Silver,Female,25-34,Cairo
+448,Ahmed Hassan,Silver,Male,55+,Tanta
+449,Omar Khalil,Gold,Female,35-44,Cairo
+450,Youssef Nasser,Platinum,Male,55+,6th of October
+451,Karim Soliman,Platinum,Female,35-44,New Cairo
+452,Tarek Hassan,Bronze,Male,45-54,Giza
+453,Sara Khalil,Silver,Female,18-24,New Cairo
+454,Nour Nasser,Silver,Male,55+,Mansoura
+455,Mariam Soliman,Gold,Female,18-24,6th of October
+456,Salma Hassan,Platinum,Male,35-44,Cairo
+457,Hoda Khalil,Silver,Female,55+,Tanta
+458,Layla Nasser,Bronze,Male,25-34,New Cairo
+459,Aya Soliman,Bronze,Female,55+,Assiut
+460,Ziad Hassan,Silver,Male,45-54,Assiut
+461,Khaled Khalil,Bronze,Female,55+,Cairo
+462,Amr Nasser,Bronze,Male,45-54,Cairo
+463,Dina Soliman,Silver,Female,18-24,Cairo
+464,Ahmed Hassan,Gold,Male,25-34,New Cairo
+465,Omar Khalil,Silver,Female,35-44,6th of October
+466,Youssef Nasser,Bronze,Male,18-24,Aswan
+467,Karim Soliman,Silver,Female,18-24,Tanta
+468,Tarek Hassan,Platinum,Male,45-54,Cairo
+469,Sara Khalil,Bronze,Female,25-34,Assiut
+470,Nour Nasser,Platinum,Male,45-54,Giza
+471,Mariam Soliman,Platinum,Female,25-34,New Cairo
+472,Salma Hassan,Gold,Male,18-24,6th of October
+473,Hoda Khalil,Bronze,Female,18-24,New Cairo
+474,Layla Nasser,Bronze,Male,35-44,Giza
+475,Aya Soliman,Silver,Female,45-54,6th of October
+476,Ziad Hassan,Gold,Male,45-54,Aswan
+477,Khaled Khalil,Bronze,Female,35-44,Mansoura
+478,Amr Nasser,Platinum,Male,18-24,Alexandria
+479,Dina Soliman,Gold,Female,35-44,Assiut
+480,Ahmed Hassan,Platinum,Male,45-54,Aswan
+481,Omar Khalil,Silver,Female,45-54,6th of October
+482,Youssef Nasser,Platinum,Male,45-54,Tanta
+483,Karim Soliman,Gold,Female,45-54,Mansoura
+484,Tarek Hassan,Silver,Male,18-24,Mansoura
+485,Sara Khalil,Gold,Female,35-44,6th of October
+486,Nour Nasser,Gold,Male,45-54,Mansoura
+487,Mariam Soliman,Silver,Female,55+,New Cairo
+488,Salma Hassan,Bronze,Male,45-54,New Cairo
+489,Hoda Khalil,Silver,Female,25-34,Mansoura
+490,Layla Nasser,Gold,Male,18-24,Cairo
+491,Aya Soliman,Gold,Female,35-44,Mansoura
+492,Ziad Hassan,Silver,Male,18-24,New Cairo
+493,Khaled Khalil,Silver,Female,55+,Tanta
+494,Amr Nasser,Bronze,Male,18-24,Mansoura
+495,Dina Soliman,Silver,Female,18-24,Alexandria
+496,Ahmed Hassan,Platinum,Male,18-24,Aswan
+497,Omar Khalil,Bronze,Female,55+,Assiut
+498,Youssef Nasser,Platinum,Male,18-24,New Cairo
+499,Karim Soliman,Gold,Female,35-44,6th of October
+500,Tarek Hassan,Bronze,Male,45-54,6th of October
+501,Sara Khalil,Platinum,Female,45-54,Alexandria
+502,Nour Nasser,Gold,Male,45-54,Alexandria
+503,Mariam Soliman,Silver,Female,35-44,Tanta
+504,Salma Hassan,Platinum,Male,55+,Cairo
+505,Hoda Khalil,Bronze,Female,25-34,Tanta
+506,Layla Nasser,Gold,Male,45-54,Assiut
+507,Aya Soliman,Bronze,Female,25-34,Aswan
+508,Ziad Hassan,Silver,Male,55+,Tanta
+509,Khaled Khalil,Bronze,Female,35-44,Cairo
+510,Amr Nasser,Silver,Male,45-54,Assiut
+511,Dina Soliman,Platinum,Female,45-54,Tanta
+512,Ahmed Hassan,Silver,Male,55+,Aswan
+513,Omar Khalil,Silver,Female,18-24,Cairo
+514,Youssef Nasser,Gold,Male,35-44,Aswan
+515,Karim Soliman,Bronze,Female,18-24,New Cairo
+516,Tarek Hassan,Platinum,Male,45-54,Assiut
+517,Sara Khalil,Gold,Female,25-34,6th of October
+518,Nour Nasser,Bronze,Male,25-34,Mansoura
+519,Mariam Soliman,Bronze,Female,55+,Giza
+520,Salma Hassan,Silver,Male,35-44,Mansoura
+521,Hoda Khalil,Bronze,Female,55+,Assiut
+522,Layla Nasser,Platinum,Male,45-54,Cairo
+523,Aya Soliman,Bronze,Female,18-24,Alexandria
+524,Ziad Hassan,Bronze,Male,25-34,Giza
+525,Khaled Khalil,Bronze,Female,55+,Tanta
+526,Amr Nasser,Silver,Male,35-44,Alexandria
+527,Dina Soliman,Bronze,Female,25-34,Cairo
+528,Ahmed Hassan,Bronze,Male,45-54,Assiut
+529,Omar Khalil,Bronze,Female,35-44,Alexandria
+530,Youssef Nasser,Platinum,Male,25-34,Giza
+531,Karim Soliman,Bronze,Female,18-24,Alexandria
+532,Tarek Hassan,Platinum,Male,25-34,Alexandria
+533,Sara Khalil,Bronze,Female,25-34,Mansoura
+534,Nour Nasser,Silver,Male,55+,Assiut
+535,Mariam Soliman,Gold,Female,45-54,New Cairo
+536,Salma Hassan,Silver,Male,35-44,Alexandria
+537,Hoda Khalil,Platinum,Female,35-44,Tanta
+538,Layla Nasser,Gold,Male,25-34,Giza
+539,Aya Soliman,Bronze,Female,18-24,Cairo
+540,Ziad Hassan,Silver,Male,55+,Cairo
+541,Khaled Khalil,Bronze,Female,45-54,Assiut
+542,Amr Nasser,Bronze,Male,25-34,Tanta
+543,Dina Soliman,Gold,Female,55+,Alexandria
+544,Ahmed Hassan,Gold,Male,55+,6th of October
+545,Omar Khalil,Gold,Female,45-54,Giza
+546,Youssef Nasser,Silver,Male,35-44,Tanta
+547,Karim Soliman,Bronze,Female,35-44,6th of October
+548,Tarek Hassan,Bronze,Male,25-34,Aswan
+549,Sara Khalil,Platinum,Female,55+,Cairo
+550,Nour Nasser,Platinum,Male,45-54,Assiut
+551,Mariam Soliman,Platinum,Female,45-54,Aswan
+552,Salma Hassan,Silver,Male,18-24,Assiut
+553,Hoda Khalil,Bronze,Female,18-24,Mansoura
+554,Layla Nasser,Platinum,Male,18-24,New Cairo
+555,Aya Soliman,Bronze,Female,35-44,Tanta
+556,Ziad Hassan,Bronze,Male,25-34,Tanta
+557,Khaled Khalil,Platinum,Female,25-34,New Cairo
+558,Amr Nasser,Platinum,Male,45-54,Aswan
+559,Dina Soliman,Silver,Female,55+,Mansoura
+560,Ahmed Hassan,Gold,Male,35-44,Mansoura
+561,Omar Khalil,Bronze,Female,25-34,Mansoura
+562,Youssef Nasser,Bronze,Male,55+,6th of October
+563,Karim Soliman,Bronze,Female,45-54,Aswan
+564,Tarek Hassan,Silver,Male,45-54,Alexandria
+565,Sara Khalil,Platinum,Female,25-34,6th of October
+566,Nour Nasser,Gold,Male,55+,Alexandria
+567,Mariam Soliman,Platinum,Female,35-44,6th of October
+568,Salma Hassan,Platinum,Male,55+,Cairo
+569,Hoda Khalil,Silver,Female,18-24,Aswan
+570,Layla Nasser,Silver,Male,25-34,Mansoura
+571,Aya Soliman,Silver,Female,35-44,Mansoura
+572,Ziad Hassan,Bronze,Male,55+,New Cairo
+573,Khaled Khalil,Silver,Female,18-24,Aswan
+574,Amr Nasser,Bronze,Male,55+,Mansoura
+575,Dina Soliman,Bronze,Female,25-34,Assiut
+576,Ahmed Hassan,Silver,Male,55+,New Cairo
+577,Omar Khalil,Bronze,Female,45-54,Cairo
+578,Youssef Nasser,Bronze,Male,18-24,New Cairo
+579,Karim Soliman,Silver,Female,55+,New Cairo
+580,Tarek Hassan,Bronze,Male,18-24,Mansoura
+581,Sara Khalil,Bronze,Female,35-44,Assiut
+582,Nour Nasser,Gold,Male,35-44,Tanta
+583,Mariam Soliman,Bronze,Female,55+,Aswan
+584,Salma Hassan,Bronze,Male,45-54,Aswan
+585,Hoda Khalil,Bronze,Female,25-34,Assiut
+586,Layla Nasser,Bronze,Male,35-44,Mansoura
+587,Aya Soliman,Silver,Female,45-54,Mansoura
+588,Ziad Hassan,Bronze,Male,35-44,Tanta
+589,Khaled Khalil,Gold,Female,18-24,6th of October
+590,Amr Nasser,Silver,Male,18-24,6th of October
+591,Dina Soliman,Gold,Female,18-24,Tanta
+592,Ahmed Hassan,Gold,Male,18-24,Mansoura
+593,Omar Khalil,Silver,Female,25-34,Alexandria
+594,Youssef Nasser,Gold,Male,35-44,New Cairo
+595,Karim Soliman,Bronze,Female,18-24,Giza
+596,Tarek Hassan,Gold,Male,45-54,Assiut
+597,Sara Khalil,Bronze,Female,35-44,6th of October
+598,Nour Nasser,Silver,Male,18-24,Tanta
+599,Mariam Soliman,Bronze,Female,45-54,6th of October
+600,Salma Hassan,Silver,Male,25-34,Giza
+601,Hoda Khalil,Bronze,Female,25-34,Aswan
+602,Layla Nasser,Platinum,Male,55+,Cairo
+603,Aya Soliman,Gold,Female,35-44,Assiut
+604,Ziad Hassan,Silver,Male,45-54,Aswan
+605,Khaled Khalil,Bronze,Female,35-44,Assiut
+606,Amr Nasser,Bronze,Male,45-54,Assiut
+607,Dina Soliman,Platinum,Female,35-44,New Cairo
+608,Ahmed Hassan,Silver,Male,55+,New Cairo
+609,Omar Khalil,Bronze,Female,45-54,Mansoura
+610,Youssef Nasser,Silver,Male,18-24,6th of October
+611,Karim Soliman,Bronze,Female,55+,6th of October
+612,Tarek Hassan,Bronze,Male,18-24,Alexandria
+613,Sara Khalil,Gold,Female,45-54,Aswan
+614,Nour Nasser,Platinum,Male,45-54,New Cairo
+615,Mariam Soliman,Gold,Female,18-24,6th of October
+616,Salma Hassan,Silver,Male,45-54,Cairo
+617,Hoda Khalil,Gold,Female,35-44,Alexandria
+618,Layla Nasser,Silver,Male,45-54,Aswan
+619,Aya Soliman,Bronze,Female,18-24,Giza
+620,Ziad Hassan,Platinum,Male,25-34,6th of October
+621,Khaled Khalil,Bronze,Female,18-24,Tanta
+622,Amr Nasser,Gold,Male,18-24,Assiut
+623,Dina Soliman,Silver,Female,35-44,Mansoura
+624,Ahmed Hassan,Gold,Male,25-34,Mansoura
+625,Omar Khalil,Gold,Female,45-54,Cairo
+626,Youssef Nasser,Gold,Male,25-34,Assiut
+627,Karim Soliman,Platinum,Female,55+,Assiut
+628,Tarek Hassan,Platinum,Male,35-44,New Cairo
+629,Sara Khalil,Silver,Female,18-24,Tanta
+630,Nour Nasser,Platinum,Male,18-24,Aswan
+631,Mariam Soliman,Bronze,Female,55+,Aswan
+632,Salma Hassan,Bronze,Male,45-54,Assiut
+633,Hoda Khalil,Gold,Female,45-54,Alexandria
+634,Layla Nasser,Bronze,Male,25-34,Mansoura
+635,Aya Soliman,Platinum,Female,35-44,Alexandria
+636,Ziad Hassan,Gold,Male,45-54,6th of October
+637,Khaled Khalil,Platinum,Female,35-44,Tanta
+638,Amr Nasser,Bronze,Male,45-54,6th of October
+639,Dina Soliman,Bronze,Female,18-24,6th of October
+640,Ahmed Hassan,Bronze,Male,35-44,New Cairo
+641,Omar Khalil,Bronze,Female,55+,Aswan
+642,Youssef Nasser,Gold,Male,45-54,Mansoura
+643,Karim Soliman,Bronze,Female,18-24,Aswan
+644,Tarek Hassan,Platinum,Male,18-24,Alexandria
+645,Sara Khalil,Bronze,Female,25-34,Giza
+646,Nour Nasser,Bronze,Male,35-44,Mansoura
+647,Mariam Soliman,Platinum,Female,18-24,Alexandria
+648,Salma Hassan,Bronze,Male,55+,6th of October
+649,Hoda Khalil,Bronze,Female,35-44,6th of October
+650,Layla Nasser,Bronze,Male,45-54,Cairo
+651,Aya Soliman,Silver,Female,18-24,Alexandria
+652,Ziad Hassan,Platinum,Male,45-54,Giza
+653,Khaled Khalil,Silver,Female,18-24,6th of October
+654,Amr Nasser,Bronze,Male,55+,New Cairo
+655,Dina Soliman,Bronze,Female,45-54,Alexandria
+656,Ahmed Hassan,Bronze,Male,45-54,Alexandria
+657,Omar Khalil,Bronze,Female,45-54,Tanta
+658,Youssef Nasser,Silver,Male,35-44,Cairo
+659,Karim Soliman,Platinum,Female,18-24,6th of October
+660,Tarek Hassan,Gold,Male,25-34,Assiut
+661,Sara Khalil,Platinum,Female,25-34,Cairo
+662,Nour Nasser,Silver,Male,55+,Tanta
+663,Mariam Soliman,Silver,Female,25-34,New Cairo
+664,Salma Hassan,Bronze,Male,18-24,Aswan
+665,Hoda Khalil,Gold,Female,55+,Alexandria
+666,Layla Nasser,Bronze,Male,18-24,Cairo
+667,Aya Soliman,Bronze,Female,18-24,6th of October
+668,Ziad Hassan,Gold,Male,25-34,Tanta
+669,Khaled Khalil,Silver,Female,25-34,Cairo
+670,Amr Nasser,Bronze,Male,18-24,Aswan
+671,Dina Soliman,Silver,Female,35-44,Mansoura
+672,Ahmed Hassan,Bronze,Male,18-24,Giza
+673,Omar Khalil,Bronze,Female,18-24,Mansoura
+674,Youssef Nasser,Platinum,Male,18-24,Alexandria
+675,Karim Soliman,Bronze,Female,45-54,Giza
+676,Tarek Hassan,Platinum,Male,18-24,Aswan
+677,Sara Khalil,Platinum,Female,35-44,Cairo
+678,Nour Nasser,Gold,Male,25-34,Aswan
+679,Mariam Soliman,Platinum,Female,18-24,Assiut
+680,Salma Hassan,Bronze,Male,35-44,Tanta
+681,Hoda Khalil,Gold,Female,35-44,Tanta
+682,Layla Nasser,Bronze,Male,45-54,Aswan
+683,Aya Soliman,Gold,Female,35-44,Mansoura
+684,Ziad Hassan,Platinum,Male,25-34,Alexandria
+685,Khaled Khalil,Bronze,Female,45-54,Alexandria
+686,Amr Nasser,Bronze,Male,25-34,6th of October
+687,Dina Soliman,Gold,Female,35-44,Aswan
+688,Ahmed Hassan,Silver,Male,25-34,Assiut
+689,Omar Khalil,Gold,Female,25-34,New Cairo
+690,Youssef Nasser,Bronze,Male,18-24,Aswan
+691,Karim Soliman,Gold,Female,35-44,6th of October
+692,Tarek Hassan,Bronze,Male,45-54,Alexandria
+693,Sara Khalil,Bronze,Female,25-34,New Cairo
+694,Nour Nasser,Platinum,Male,18-24,Giza
+695,Mariam Soliman,Platinum,Female,35-44,Aswan
+696,Salma Hassan,Silver,Male,45-54,Cairo
+697,Hoda Khalil,Gold,Female,45-54,Cairo
+698,Layla Nasser,Bronze,Male,18-24,Aswan
+699,Aya Soliman,Gold,Female,25-34,6th of October
+700,Ziad Hassan,Bronze,Male,45-54,Mansoura
+701,Khaled Khalil,Gold,Female,35-44,Giza
+702,Amr Nasser,Bronze,Male,55+,Alexandria
+703,Dina Soliman,Gold,Female,18-24,Alexandria
+704,Ahmed Hassan,Platinum,Male,18-24,Alexandria
+705,Omar Khalil,Silver,Female,18-24,Cairo
+706,Youssef Nasser,Gold,Male,25-34,Giza
+707,Karim Soliman,Bronze,Female,18-24,Alexandria
+708,Tarek Hassan,Gold,Male,35-44,Assiut
+709,Sara Khalil,Silver,Female,55+,6th of October
+710,Nour Nasser,Platinum,Male,55+,6th of October
+711,Mariam Soliman,Bronze,Female,35-44,Alexandria
+712,Salma Hassan,Gold,Male,18-24,Assiut
+713,Hoda Khalil,Silver,Female,25-34,Cairo
+714,Layla Nasser,Gold,Male,18-24,6th of October
+715,Aya Soliman,Bronze,Female,35-44,Aswan
+716,Ziad Hassan,Bronze,Male,18-24,Mansoura
+717,Khaled Khalil,Bronze,Female,25-34,Assiut
+718,Amr Nasser,Silver,Male,18-24,Assiut
+719,Dina Soliman,Platinum,Female,18-24,Assiut
+720,Ahmed Hassan,Platinum,Male,25-34,Tanta
+721,Omar Khalil,Gold,Female,55+,Aswan
+722,Youssef Nasser,Silver,Male,35-44,Aswan
+723,Karim Soliman,Platinum,Female,55+,Mansoura
+724,Tarek Hassan,Silver,Male,18-24,Mansoura
+725,Sara Khalil,Silver,Female,55+,Tanta
+726,Nour Nasser,Bronze,Male,55+,Assiut
+727,Mariam Soliman,Platinum,Female,35-44,Aswan
+728,Salma Hassan,Platinum,Male,45-54,Alexandria
+729,Hoda Khalil,Bronze,Female,55+,Tanta
+730,Layla Nasser,Platinum,Male,18-24,Assiut
+731,Aya Soliman,Bronze,Female,35-44,Aswan
+732,Ziad Hassan,Silver,Male,55+,Cairo
+733,Khaled Khalil,Gold,Female,55+,Giza
+734,Amr Nasser,Bronze,Male,18-24,Mansoura
+735,Dina Soliman,Silver,Female,25-34,Tanta
+736,Ahmed Hassan,Gold,Male,55+,Mansoura
+737,Omar Khalil,Gold,Female,35-44,Assiut
+738,Youssef Nasser,Bronze,Male,35-44,New Cairo
+739,Karim Soliman,Platinum,Female,45-54,Mansoura
+740,Tarek Hassan,Bronze,Male,35-44,Assiut
+741,Sara Khalil,Platinum,Female,18-24,Mansoura
+742,Nour Nasser,Bronze,Male,25-34,Cairo
+743,Mariam Soliman,Bronze,Female,45-54,Tanta
+744,Salma Hassan,Silver,Male,18-24,Cairo
+745,Hoda Khalil,Gold,Female,25-34,Alexandria
+746,Layla Nasser,Bronze,Male,25-34,Tanta
+747,Aya Soliman,Gold,Female,45-54,Aswan
+748,Ziad Hassan,Platinum,Male,25-34,6th of October
+749,Khaled Khalil,Platinum,Female,18-24,Cairo
+750,Amr Nasser,Platinum,Male,18-24,Assiut
+751,Dina Soliman,Silver,Female,35-44,6th of October
+752,Ahmed Hassan,Silver,Male,25-34,6th of October
+753,Omar Khalil,Platinum,Female,25-34,New Cairo
+754,Youssef Nasser,Silver,Male,45-54,Tanta
+755,Karim Soliman,Platinum,Female,35-44,Alexandria
+756,Tarek Hassan,Silver,Male,18-24,Alexandria
+757,Sara Khalil,Platinum,Female,35-44,6th of October
+758,Nour Nasser,Bronze,Male,35-44,6th of October
+759,Mariam Soliman,Gold,Female,25-34,Cairo
+760,Salma Hassan,Bronze,Male,45-54,New Cairo
+761,Hoda Khalil,Silver,Female,35-44,Alexandria
+762,Layla Nasser,Bronze,Male,45-54,New Cairo
+763,Aya Soliman,Bronze,Female,55+,Aswan
+764,Ziad Hassan,Platinum,Male,35-44,Giza
+765,Khaled Khalil,Platinum,Female,35-44,Assiut
+766,Amr Nasser,Silver,Male,35-44,Assiut
+767,Dina Soliman,Gold,Female,25-34,Giza
+768,Ahmed Hassan,Bronze,Male,35-44,New Cairo
+769,Omar Khalil,Bronze,Female,45-54,Assiut
+770,Youssef Nasser,Gold,Male,45-54,Cairo
+771,Karim Soliman,Platinum,Female,45-54,Cairo
+772,Tarek Hassan,Gold,Male,18-24,Alexandria
+773,Sara Khalil,Silver,Female,25-34,Alexandria
+774,Nour Nasser,Bronze,Male,35-44,New Cairo
+775,Mariam Soliman,Platinum,Female,45-54,6th of October
+776,Salma Hassan,Platinum,Male,18-24,Aswan
+777,Hoda Khalil,Platinum,Female,45-54,Aswan
+778,Layla Nasser,Bronze,Male,35-44,Mansoura
+779,Aya Soliman,Platinum,Female,25-34,Cairo
+780,Ziad Hassan,Gold,Male,55+,Aswan
+781,Khaled Khalil,Silver,Female,45-54,New Cairo
+782,Amr Nasser,Gold,Male,35-44,Aswan
+783,Dina Soliman,Platinum,Female,35-44,Aswan
+784,Ahmed Hassan,Platinum,Male,18-24,Tanta
+785,Omar Khalil,Bronze,Female,35-44,Giza
+786,Youssef Nasser,Bronze,Male,55+,Assiut
+787,Karim Soliman,Silver,Female,45-54,Tanta
+788,Tarek Hassan,Silver,Male,55+,Cairo
+789,Sara Khalil,Silver,Female,35-44,Assiut
+790,Nour Nasser,Platinum,Male,18-24,Alexandria
+791,Mariam Soliman,Bronze,Female,55+,Cairo
+792,Salma Hassan,Bronze,Male,55+,Alexandria
+793,Hoda Khalil,Silver,Female,35-44,Tanta
+794,Layla Nasser,Bronze,Male,25-34,6th of October
+795,Aya Soliman,Gold,Female,45-54,6th of October
+796,Ziad Hassan,Bronze,Male,35-44,Cairo
+797,Khaled Khalil,Gold,Female,25-34,6th of October
+798,Amr Nasser,Bronze,Male,45-54,Assiut
+799,Dina Soliman,Platinum,Female,18-24,Giza
+800,Ahmed Hassan,Bronze,Male,18-24,Alexandria
+801,Omar Khalil,Bronze,Female,35-44,Giza
+802,Youssef Nasser,Gold,Male,18-24,Aswan
+803,Karim Soliman,Platinum,Female,18-24,Assiut
+804,Tarek Hassan,Platinum,Male,55+,Cairo
+805,Sara Khalil,Bronze,Female,55+,Alexandria
+806,Nour Nasser,Bronze,Male,55+,Tanta
+807,Mariam Soliman,Platinum,Female,45-54,Alexandria
+808,Salma Hassan,Silver,Male,45-54,Tanta
+809,Hoda Khalil,Silver,Female,55+,New Cairo
+810,Layla Nasser,Bronze,Male,55+,Cairo
+811,Aya Soliman,Platinum,Female,18-24,6th of October
+812,Ziad Hassan,Gold,Male,45-54,Aswan
+813,Khaled Khalil,Silver,Female,35-44,Tanta
+814,Amr Nasser,Bronze,Male,35-44,Tanta
+815,Dina Soliman,Gold,Female,25-34,Tanta
+816,Ahmed Hassan,Bronze,Male,45-54,Aswan
+817,Omar Khalil,Platinum,Female,25-34,Mansoura
+818,Youssef Nasser,Bronze,Male,35-44,Mansoura
+819,Karim Soliman,Platinum,Female,45-54,Mansoura
+820,Tarek Hassan,Silver,Male,45-54,6th of October
+821,Sara Khalil,Silver,Female,55+,Cairo
+822,Nour Nasser,Gold,Male,35-44,Alexandria
+823,Mariam Soliman,Silver,Female,18-24,Alexandria
+824,Salma Hassan,Bronze,Male,55+,6th of October
+825,Hoda Khalil,Silver,Female,35-44,Tanta
+826,Layla Nasser,Bronze,Male,25-34,Giza
+827,Aya Soliman,Platinum,Female,18-24,6th of October
+828,Ziad Hassan,Bronze,Male,45-54,Assiut
+829,Khaled Khalil,Gold,Female,25-34,Tanta
+830,Amr Nasser,Gold,Male,55+,New Cairo
+831,Dina Soliman,Bronze,Female,18-24,New Cairo
+832,Ahmed Hassan,Gold,Male,55+,New Cairo
+833,Omar Khalil,Bronze,Female,18-24,Aswan
+834,Youssef Nasser,Silver,Male,18-24,Giza
+835,Karim Soliman,Bronze,Female,45-54,Cairo
+836,Tarek Hassan,Bronze,Male,35-44,Tanta
+837,Sara Khalil,Bronze,Female,25-34,Aswan
+838,Nour Nasser,Platinum,Male,18-24,Assiut
+839,Mariam Soliman,Platinum,Female,45-54,Giza
+840,Salma Hassan,Bronze,Male,35-44,Giza
+841,Hoda Khalil,Platinum,Female,18-24,Cairo
+842,Layla Nasser,Bronze,Male,25-34,Aswan
+843,Aya Soliman,Bronze,Female,35-44,Alexandria
+844,Ziad Hassan,Platinum,Male,55+,Assiut
+845,Khaled Khalil,Bronze,Female,35-44,6th of October
+846,Amr Nasser,Silver,Male,35-44,New Cairo
+847,Dina Soliman,Gold,Female,35-44,6th of October
+848,Ahmed Hassan,Platinum,Male,45-54,Tanta
+849,Omar Khalil,Bronze,Female,25-34,6th of October
+850,Youssef Nasser,Gold,Male,25-34,Tanta
+851,Karim Soliman,Bronze,Female,25-34,6th of October
+852,Tarek Hassan,Platinum,Male,18-24,Alexandria
+853,Sara Khalil,Bronze,Female,25-34,Tanta
+854,Nour Nasser,Bronze,Male,18-24,Tanta
+855,Mariam Soliman,Bronze,Female,18-24,New Cairo
+856,Salma Hassan,Bronze,Male,45-54,6th of October
+857,Hoda Khalil,Bronze,Female,35-44,6th of October
+858,Layla Nasser,Bronze,Male,25-34,Assiut
+859,Aya Soliman,Bronze,Female,25-34,Tanta
+860,Ziad Hassan,Bronze,Male,35-44,New Cairo
+861,Khaled Khalil,Gold,Female,45-54,Assiut
+862,Amr Nasser,Platinum,Male,18-24,Cairo
+863,Dina Soliman,Silver,Female,18-24,Aswan
+864,Ahmed Hassan,Bronze,Male,35-44,Cairo
+865,Omar Khalil,Bronze,Female,45-54,Aswan
+866,Youssef Nasser,Gold,Male,55+,Aswan
+867,Karim Soliman,Bronze,Female,45-54,Assiut
+868,Tarek Hassan,Bronze,Male,45-54,Giza
+869,Sara Khalil,Platinum,Female,25-34,6th of October
+870,Nour Nasser,Bronze,Male,45-54,Tanta
+871,Mariam Soliman,Bronze,Female,25-34,Giza
+872,Salma Hassan,Bronze,Male,35-44,Alexandria
+873,Hoda Khalil,Silver,Female,45-54,6th of October
+874,Layla Nasser,Bronze,Male,55+,Assiut
+875,Aya Soliman,Gold,Female,18-24,Giza
+876,Ziad Hassan,Gold,Male,18-24,Alexandria
+877,Khaled Khalil,Bronze,Female,35-44,6th of October
+878,Amr Nasser,Silver,Male,35-44,Mansoura
+879,Dina Soliman,Bronze,Female,55+,Assiut
+880,Ahmed Hassan,Gold,Male,25-34,Mansoura
+881,Omar Khalil,Gold,Female,35-44,Assiut
+882,Youssef Nasser,Silver,Male,55+,Giza
+883,Karim Soliman,Platinum,Female,35-44,New Cairo
+884,Tarek Hassan,Bronze,Male,25-34,Aswan
+885,Sara Khalil,Platinum,Female,18-24,6th of October
+886,Nour Nasser,Bronze,Male,25-34,Aswan
+887,Mariam Soliman,Bronze,Female,55+,Giza
+888,Salma Hassan,Bronze,Male,25-34,Giza
+889,Hoda Khalil,Gold,Female,35-44,Assiut
+890,Layla Nasser,Bronze,Male,45-54,Mansoura
+891,Aya Soliman,Silver,Female,45-54,Alexandria
+892,Ziad Hassan,Bronze,Male,35-44,Alexandria
+893,Khaled Khalil,Platinum,Female,45-54,New Cairo
+894,Amr Nasser,Bronze,Male,45-54,Mansoura
+895,Dina Soliman,Bronze,Female,18-24,Giza
+896,Ahmed Hassan,Gold,Male,18-24,Mansoura
+897,Omar Khalil,Gold,Female,45-54,Giza
+898,Youssef Nasser,Bronze,Male,35-44,Alexandria
+899,Karim Soliman,Bronze,Female,35-44,Assiut
+900,Tarek Hassan,Platinum,Male,18-24,New Cairo
+901,Sara Khalil,Platinum,Female,45-54,6th of October
+902,Nour Nasser,Silver,Male,35-44,Cairo
+903,Mariam Soliman,Silver,Female,55+,New Cairo
+904,Salma Hassan,Bronze,Male,45-54,New Cairo
+905,Hoda Khalil,Bronze,Female,45-54,Alexandria
+906,Layla Nasser,Bronze,Male,18-24,Aswan
+907,Aya Soliman,Silver,Female,55+,Mansoura
+908,Ziad Hassan,Platinum,Male,45-54,Assiut
+909,Khaled Khalil,Gold,Female,45-54,Cairo
+910,Amr Nasser,Bronze,Male,25-34,Assiut
+911,Dina Soliman,Gold,Female,45-54,Mansoura
+912,Ahmed Hassan,Platinum,Male,18-24,Alexandria
+913,Omar Khalil,Gold,Female,25-34,6th of October
+914,Youssef Nasser,Gold,Male,18-24,Aswan
+915,Karim Soliman,Gold,Female,35-44,Mansoura
+916,Tarek Hassan,Silver,Male,25-34,Cairo
+917,Sara Khalil,Bronze,Female,35-44,6th of October
+918,Nour Nasser,Bronze,Male,35-44,Giza
+919,Mariam Soliman,Bronze,Female,45-54,6th of October
+920,Salma Hassan,Platinum,Male,18-24,Giza
+921,Hoda Khalil,Silver,Female,55+,Alexandria
+922,Layla Nasser,Silver,Male,45-54,Tanta
+923,Aya Soliman,Silver,Female,35-44,New Cairo
+924,Ziad Hassan,Bronze,Male,35-44,Mansoura
+925,Khaled Khalil,Silver,Female,55+,New Cairo
+926,Amr Nasser,Platinum,Male,45-54,New Cairo
+927,Dina Soliman,Bronze,Female,45-54,Assiut
+928,Ahmed Hassan,Silver,Male,45-54,Alexandria
+929,Omar Khalil,Bronze,Female,18-24,Tanta
+930,Youssef Nasser,Bronze,Male,25-34,Alexandria
+931,Karim Soliman,Platinum,Female,35-44,Alexandria
+932,Tarek Hassan,Platinum,Male,35-44,Alexandria
+933,Sara Khalil,Platinum,Female,35-44,Assiut
+934,Nour Nasser,Platinum,Male,55+,Tanta
+935,Mariam Soliman,Silver,Female,35-44,Aswan
+936,Salma Hassan,Silver,Male,55+,Assiut
+937,Hoda Khalil,Platinum,Female,45-54,New Cairo
+938,Layla Nasser,Platinum,Male,35-44,Giza
+939,Aya Soliman,Silver,Female,35-44,Assiut
+940,Ziad Hassan,Gold,Male,55+,Tanta
+941,Khaled Khalil,Bronze,Female,45-54,Giza
+942,Amr Nasser,Gold,Male,55+,New Cairo
+943,Dina Soliman,Silver,Female,25-34,Cairo
+944,Ahmed Hassan,Gold,Male,25-34,Giza
+945,Omar Khalil,Bronze,Female,25-34,6th of October
+946,Youssef Nasser,Bronze,Male,18-24,Alexandria
+947,Karim Soliman,Bronze,Female,18-24,New Cairo
+948,Tarek Hassan,Platinum,Male,18-24,Aswan
+949,Sara Khalil,Platinum,Female,25-34,Assiut
+950,Nour Nasser,Bronze,Male,18-24,New Cairo
+951,Mariam Soliman,Bronze,Female,35-44,Assiut
+952,Salma Hassan,Silver,Male,45-54,Tanta
+953,Hoda Khalil,Gold,Female,35-44,Aswan
+954,Layla Nasser,Silver,Male,55+,Cairo
+955,Aya Soliman,Platinum,Female,55+,Tanta
+956,Ziad Hassan,Platinum,Male,45-54,Assiut
+957,Khaled Khalil,Gold,Female,18-24,Tanta
+958,Amr Nasser,Silver,Male,55+,Mansoura
+959,Dina Soliman,Silver,Female,25-34,Alexandria
+960,Ahmed Hassan,Silver,Male,25-34,Cairo
+961,Omar Khalil,Platinum,Female,35-44,Aswan
+962,Youssef Nasser,Gold,Male,45-54,New Cairo
+963,Karim Soliman,Bronze,Female,35-44,6th of October
+964,Tarek Hassan,Gold,Male,55+,Giza
+965,Sara Khalil,Gold,Female,45-54,Mansoura
+966,Nour Nasser,Platinum,Male,18-24,6th of October
+967,Mariam Soliman,Gold,Female,45-54,Giza
+968,Salma Hassan,Platinum,Male,25-34,New Cairo
+969,Hoda Khalil,Bronze,Female,18-24,Aswan
+970,Layla Nasser,Silver,Male,25-34,Cairo
+971,Aya Soliman,Silver,Female,35-44,Assiut
+972,Ziad Hassan,Platinum,Male,18-24,Alexandria
+973,Khaled Khalil,Bronze,Female,18-24,Alexandria
+974,Amr Nasser,Platinum,Male,25-34,Tanta
+975,Dina Soliman,Bronze,Female,45-54,Mansoura
+976,Ahmed Hassan,Silver,Male,35-44,Alexandria
+977,Omar Khalil,Bronze,Female,18-24,Cairo
+978,Youssef Nasser,Gold,Male,35-44,Assiut
+979,Karim Soliman,Gold,Female,55+,Aswan
+980,Tarek Hassan,Platinum,Male,18-24,New Cairo
+981,Sara Khalil,Platinum,Female,45-54,Tanta
+982,Nour Nasser,Bronze,Male,45-54,Alexandria
+983,Mariam Soliman,Platinum,Female,35-44,Aswan
+984,Salma Hassan,Gold,Male,18-24,Alexandria
+985,Hoda Khalil,Bronze,Female,18-24,Tanta
+986,Layla Nasser,Platinum,Male,35-44,6th of October
+987,Aya Soliman,Bronze,Female,35-44,Aswan
+988,Ziad Hassan,Silver,Male,35-44,Assiut
+989,Khaled Khalil,Silver,Female,18-24,Tanta
+990,Amr Nasser,Bronze,Male,35-44,6th of October
+991,Dina Soliman,Bronze,Female,55+,Giza
+992,Ahmed Hassan,Silver,Male,35-44,Tanta
+993,Omar Khalil,Bronze,Female,35-44,Tanta
+994,Youssef Nasser,Gold,Male,35-44,New Cairo
+995,Karim Soliman,Platinum,Female,55+,Alexandria
+996,Tarek Hassan,Bronze,Male,45-54,New Cairo
+997,Sara Khalil,Bronze,Female,55+,Mansoura
+998,Nour Nasser,Bronze,Male,45-54,6th of October
+999,Mariam Soliman,Gold,Female,45-54,Assiut
+1000,Salma Hassan,Platinum,Male,45-54,Alexandria
+1001,Hoda Khalil,Silver,Female,18-24,Cairo
+1002,Layla Nasser,Silver,Male,45-54,Tanta
+1003,Aya Soliman,Platinum,Female,18-24,Tanta
+1004,Ziad Hassan,Silver,Male,55+,New Cairo
+1005,Khaled Khalil,Silver,Female,18-24,New Cairo
+1006,Amr Nasser,Bronze,Male,18-24,Alexandria
+1007,Dina Soliman,Gold,Female,35-44,Assiut
+1008,Ahmed Hassan,Bronze,Male,35-44,Mansoura
+1009,Omar Khalil,Bronze,Female,45-54,Giza
+1010,Youssef Nasser,Bronze,Male,35-44,Cairo
+1011,Karim Soliman,Gold,Female,18-24,Assiut
+1012,Tarek Hassan,Bronze,Male,55+,Giza
+1013,Sara Khalil,Platinum,Female,55+,Mansoura
+1014,Nour Nasser,Bronze,Male,18-24,Tanta
+1015,Mariam Soliman,Bronze,Female,18-24,Cairo
+1016,Salma Hassan,Silver,Male,25-34,New Cairo
+1017,Hoda Khalil,Platinum,Female,25-34,Assiut
+1018,Layla Nasser,Silver,Male,45-54,Alexandria
+1019,Aya Soliman,Gold,Female,55+,Mansoura
+1020,Ziad Hassan,Gold,Male,18-24,6th of October
+1021,Khaled Khalil,Bronze,Female,18-24,Alexandria
+1022,Amr Nasser,Silver,Male,25-34,Alexandria
+1023,Dina Soliman,Platinum,Female,45-54,New Cairo
+1024,Ahmed Hassan,Bronze,Male,18-24,New Cairo
+1025,Omar Khalil,Bronze,Female,55+,Aswan
+1026,Youssef Nasser,Silver,Male,35-44,6th of October
+1027,Karim Soliman,Gold,Female,18-24,Cairo
+1028,Tarek Hassan,Bronze,Male,18-24,Tanta
+1029,Sara Khalil,Silver,Female,18-24,Giza
+1030,Nour Nasser,Platinum,Male,25-34,Assiut
+1031,Mariam Soliman,Silver,Female,25-34,Mansoura
+1032,Salma Hassan,Bronze,Male,55+,Mansoura
+1033,Hoda Khalil,Silver,Female,55+,Alexandria
+1034,Layla Nasser,Platinum,Male,18-24,New Cairo
+1035,Aya Soliman,Bronze,Female,55+,Tanta
+1036,Ziad Hassan,Bronze,Male,18-24,Cairo
+1037,Khaled Khalil,Silver,Female,25-34,6th of October
+1038,Amr Nasser,Gold,Male,55+,Alexandria
+1039,Dina Soliman,Silver,Female,55+,6th of October
+1040,Ahmed Hassan,Platinum,Male,35-44,Mansoura
+1041,Omar Khalil,Silver,Female,35-44,Aswan
+1042,Youssef Nasser,Silver,Male,25-34,Alexandria
+1043,Karim Soliman,Platinum,Female,45-54,Cairo
+1044,Tarek Hassan,Gold,Male,55+,Assiut
+1045,Sara Khalil,Gold,Female,25-34,New Cairo
+1046,Nour Nasser,Bronze,Male,18-24,Alexandria
+1047,Mariam Soliman,Silver,Female,45-54,New Cairo
+1048,Salma Hassan,Bronze,Male,45-54,Tanta
+1049,Hoda Khalil,Silver,Female,35-44,Mansoura
+1050,Layla Nasser,Silver,Male,55+,New Cairo
+1051,Aya Soliman,Gold,Female,18-24,Aswan
+1052,Ziad Hassan,Bronze,Male,55+,Alexandria
+1053,Khaled Khalil,Silver,Female,18-24,Assiut
+1054,Amr Nasser,Gold,Male,25-34,Aswan
+1055,Dina Soliman,Gold,Female,55+,New Cairo
+1056,Ahmed Hassan,Bronze,Male,55+,6th of October
+1057,Omar Khalil,Gold,Female,25-34,Alexandria
+1058,Youssef Nasser,Bronze,Male,25-34,Assiut
+1059,Karim Soliman,Silver,Female,18-24,Tanta
+1060,Tarek Hassan,Bronze,Male,55+,Mansoura
+1061,Sara Khalil,Bronze,Female,45-54,Tanta
+1062,Nour Nasser,Platinum,Male,55+,Mansoura
+1063,Mariam Soliman,Silver,Female,45-54,Tanta
+1064,Salma Hassan,Bronze,Male,45-54,Giza
+1065,Hoda Khalil,Platinum,Female,55+,Alexandria
+1066,Layla Nasser,Platinum,Male,18-24,Alexandria
+1067,Aya Soliman,Bronze,Female,25-34,Tanta
+1068,Ziad Hassan,Platinum,Male,55+,Tanta
+1069,Khaled Khalil,Platinum,Female,35-44,Mansoura
+1070,Amr Nasser,Bronze,Male,45-54,Aswan
+1071,Dina Soliman,Platinum,Female,45-54,Cairo
+1072,Ahmed Hassan,Bronze,Male,18-24,Alexandria
+1073,Omar Khalil,Silver,Female,25-34,Mansoura
+1074,Youssef Nasser,Bronze,Male,18-24,Tanta
+1075,Karim Soliman,Bronze,Female,18-24,Mansoura
+1076,Tarek Hassan,Silver,Male,18-24,Alexandria
+1077,Sara Khalil,Silver,Female,55+,Tanta
+1078,Nour Nasser,Gold,Male,55+,Alexandria
+1079,Mariam Soliman,Gold,Female,45-54,Tanta
+1080,Salma Hassan,Gold,Male,35-44,Tanta
+1081,Hoda Khalil,Bronze,Female,25-34,Aswan
+1082,Layla Nasser,Platinum,Male,45-54,New Cairo
+1083,Aya Soliman,Bronze,Female,55+,Alexandria
+1084,Ziad Hassan,Silver,Male,35-44,Tanta
+1085,Khaled Khalil,Bronze,Female,18-24,Aswan
+1086,Amr Nasser,Bronze,Male,25-34,Assiut
+1087,Dina Soliman,Bronze,Female,55+,Cairo
+1088,Ahmed Hassan,Platinum,Male,35-44,Mansoura
+1089,Omar Khalil,Gold,Female,55+,6th of October
+1090,Youssef Nasser,Bronze,Male,25-34,Alexandria
+1091,Karim Soliman,Silver,Female,35-44,6th of October
+1092,Tarek Hassan,Bronze,Male,18-24,Cairo
+1093,Sara Khalil,Silver,Female,55+,Alexandria
+1094,Nour Nasser,Silver,Male,35-44,Giza
+1095,Mariam Soliman,Gold,Female,25-34,Assiut
+1096,Salma Hassan,Bronze,Male,25-34,Assiut
+1097,Hoda Khalil,Bronze,Female,35-44,Mansoura
+1098,Layla Nasser,Silver,Male,55+,Tanta
+1099,Aya Soliman,Bronze,Female,35-44,Tanta
+1100,Ziad Hassan,Gold,Male,18-24,Cairo
+1101,Khaled Khalil,Gold,Female,55+,Aswan
+1102,Amr Nasser,Bronze,Male,18-24,Tanta
+1103,Dina Soliman,Gold,Female,35-44,New Cairo
+1104,Ahmed Hassan,Bronze,Male,25-34,Cairo
+1105,Omar Khalil,Bronze,Female,18-24,Mansoura
+1106,Youssef Nasser,Platinum,Male,25-34,Mansoura
+1107,Karim Soliman,Bronze,Female,55+,Mansoura
+1108,Tarek Hassan,Silver,Male,45-54,Giza
+1109,Sara Khalil,Silver,Female,45-54,New Cairo
+1110,Nour Nasser,Bronze,Male,55+,Alexandria
+1111,Mariam Soliman,Gold,Female,45-54,Tanta
+1112,Salma Hassan,Bronze,Male,35-44,Aswan
+1113,Hoda Khalil,Platinum,Female,18-24,Tanta
+1114,Layla Nasser,Silver,Male,35-44,Mansoura
+1115,Aya Soliman,Platinum,Female,18-24,Assiut
+1116,Ziad Hassan,Bronze,Male,55+,Mansoura
+1117,Khaled Khalil,Bronze,Female,18-24,Alexandria
+1118,Amr Nasser,Silver,Male,45-54,New Cairo
+1119,Dina Soliman,Silver,Female,25-34,Aswan
+1120,Ahmed Hassan,Silver,Male,18-24,New Cairo
+1121,Omar Khalil,Silver,Female,18-24,Assiut
+1122,Youssef Nasser,Silver,Male,25-34,Mansoura
+1123,Karim Soliman,Silver,Female,35-44,Tanta
+1124,Tarek Hassan,Silver,Male,25-34,Cairo
+1125,Sara Khalil,Silver,Female,45-54,Mansoura
+1126,Nour Nasser,Bronze,Male,35-44,Aswan
+1127,Mariam Soliman,Bronze,Female,18-24,Tanta
+1128,Salma Hassan,Bronze,Male,18-24,Giza
+1129,Hoda Khalil,Silver,Female,55+,New Cairo
+1130,Layla Nasser,Silver,Male,45-54,Mansoura
+1131,Aya Soliman,Bronze,Female,25-34,Giza
+1132,Ziad Hassan,Bronze,Male,45-54,6th of October
+1133,Khaled Khalil,Bronze,Female,55+,6th of October
+1134,Amr Nasser,Platinum,Male,55+,Aswan
+1135,Dina Soliman,Platinum,Female,35-44,Tanta
+1136,Ahmed Hassan,Bronze,Male,18-24,Mansoura
+1137,Omar Khalil,Gold,Female,45-54,6th of October
+1138,Youssef Nasser,Bronze,Male,18-24,Aswan
+1139,Karim Soliman,Silver,Female,45-54,Assiut
+1140,Tarek Hassan,Silver,Male,45-54,Mansoura
+1141,Sara Khalil,Platinum,Female,45-54,Cairo
+1142,Nour Nasser,Silver,Male,25-34,Alexandria
+1143,Mariam Soliman,Bronze,Female,18-24,Assiut
+1144,Salma Hassan,Platinum,Male,55+,Tanta
+1145,Hoda Khalil,Gold,Female,45-54,Assiut
+1146,Layla Nasser,Gold,Male,18-24,Cairo
+1147,Aya Soliman,Platinum,Female,25-34,Cairo
+1148,Ziad Hassan,Bronze,Male,45-54,New Cairo
+1149,Khaled Khalil,Bronze,Female,55+,Assiut
+1150,Amr Nasser,Platinum,Male,45-54,Aswan
+1151,Dina Soliman,Bronze,Female,45-54,New Cairo
+1152,Ahmed Hassan,Platinum,Male,35-44,New Cairo
+1153,Omar Khalil,Silver,Female,25-34,New Cairo
+1154,Youssef Nasser,Gold,Male,35-44,Giza
+1155,Karim Soliman,Bronze,Female,45-54,Alexandria
+1156,Tarek Hassan,Bronze,Male,35-44,Tanta
+1157,Sara Khalil,Bronze,Female,35-44,Mansoura
+1158,Nour Nasser,Gold,Male,55+,New Cairo
+1159,Mariam Soliman,Platinum,Female,25-34,Aswan
+1160,Salma Hassan,Silver,Male,55+,6th of October
+1161,Hoda Khalil,Platinum,Female,55+,Mansoura
+1162,Layla Nasser,Silver,Male,55+,6th of October
+1163,Aya Soliman,Gold,Female,18-24,Cairo
+1164,Ziad Hassan,Bronze,Male,45-54,6th of October
+1165,Khaled Khalil,Gold,Female,45-54,Aswan
+1166,Amr Nasser,Bronze,Male,55+,Alexandria
+1167,Dina Soliman,Platinum,Female,18-24,Mansoura
+1168,Ahmed Hassan,Bronze,Male,55+,Mansoura
+1169,Omar Khalil,Platinum,Female,18-24,Mansoura
+1170,Youssef Nasser,Bronze,Male,35-44,Assiut
+1171,Karim Soliman,Silver,Female,18-24,Tanta
+1172,Tarek Hassan,Silver,Male,55+,Assiut
+1173,Sara Khalil,Gold,Female,35-44,Mansoura
+1174,Nour Nasser,Gold,Male,45-54,Giza
+1175,Mariam Soliman,Platinum,Female,45-54,Giza
+1176,Salma Hassan,Platinum,Male,55+,Aswan
+1177,Hoda Khalil,Bronze,Female,45-54,New Cairo
+1178,Layla Nasser,Platinum,Male,45-54,Cairo
+1179,Aya Soliman,Gold,Female,35-44,Giza
+1180,Ziad Hassan,Gold,Male,35-44,Mansoura
+1181,Khaled Khalil,Bronze,Female,35-44,Alexandria
+1182,Amr Nasser,Gold,Male,18-24,New Cairo
+1183,Dina Soliman,Bronze,Female,18-24,Giza
+1184,Ahmed Hassan,Silver,Male,35-44,Mansoura
+1185,Omar Khalil,Platinum,Female,18-24,Aswan
+1186,Youssef Nasser,Bronze,Male,45-54,Assiut
+1187,Karim Soliman,Platinum,Female,25-34,Tanta
+1188,Tarek Hassan,Bronze,Male,55+,Assiut
+1189,Sara Khalil,Gold,Female,35-44,Giza
+1190,Nour Nasser,Bronze,Male,25-34,Mansoura
+1191,Mariam Soliman,Silver,Female,35-44,New Cairo
+1192,Salma Hassan,Bronze,Male,55+,Assiut
+1193,Hoda Khalil,Platinum,Female,35-44,New Cairo
+1194,Layla Nasser,Platinum,Male,25-34,Alexandria
+1195,Aya Soliman,Gold,Female,45-54,6th of October
+1196,Ziad Hassan,Silver,Male,18-24,Alexandria
+1197,Khaled Khalil,Bronze,Female,18-24,New Cairo
+1198,Amr Nasser,Bronze,Male,45-54,6th of October
+1199,Dina Soliman,Silver,Female,25-34,Mansoura
+1200,Ahmed Hassan,Bronze,Male,18-24,New Cairo
+1201,Omar Khalil,Silver,Female,45-54,Tanta
+1202,Youssef Nasser,Bronze,Male,55+,Mansoura
+1203,Karim Soliman,Silver,Female,18-24,Assiut
+1204,Tarek Hassan,Platinum,Male,18-24,6th of October
+1205,Sara Khalil,Bronze,Female,35-44,Assiut
+1206,Nour Nasser,Bronze,Male,45-54,Giza
+1207,Mariam Soliman,Gold,Female,45-54,Aswan
+1208,Salma Hassan,Bronze,Male,25-34,Aswan
+1209,Hoda Khalil,Platinum,Female,18-24,New Cairo
+1210,Layla Nasser,Bronze,Male,55+,Cairo
+1211,Aya Soliman,Gold,Female,55+,Aswan
+1212,Ziad Hassan,Platinum,Male,45-54,6th of October
+1213,Khaled Khalil,Platinum,Female,25-34,Giza
+1214,Amr Nasser,Bronze,Male,45-54,Aswan
+1215,Dina Soliman,Platinum,Female,18-24,New Cairo
+1216,Ahmed Hassan,Silver,Male,35-44,Cairo
+1217,Omar Khalil,Bronze,Female,45-54,New Cairo
+1218,Youssef Nasser,Gold,Male,45-54,New Cairo
+1219,Karim Soliman,Bronze,Female,35-44,New Cairo
+1220,Tarek Hassan,Platinum,Male,35-44,Aswan
+1221,Sara Khalil,Platinum,Female,45-54,Tanta
+1222,Nour Nasser,Gold,Male,35-44,Mansoura
+1223,Mariam Soliman,Bronze,Female,25-34,6th of October
+1224,Salma Hassan,Silver,Male,45-54,Mansoura
+1225,Hoda Khalil,Bronze,Female,35-44,New Cairo
+1226,Layla Nasser,Gold,Male,55+,Cairo
+1227,Aya Soliman,Bronze,Female,35-44,Mansoura
+1228,Ziad Hassan,Platinum,Male,25-34,Cairo
+1229,Khaled Khalil,Bronze,Female,55+,6th of October
+1230,Amr Nasser,Bronze,Male,55+,Giza
+1231,Dina Soliman,Silver,Female,35-44,Assiut
+1232,Ahmed Hassan,Bronze,Male,18-24,Giza
+1233,Omar Khalil,Platinum,Female,45-54,Alexandria
+1234,Youssef Nasser,Bronze,Male,35-44,Mansoura
+1235,Karim Soliman,Bronze,Female,45-54,Aswan
+1236,Tarek Hassan,Bronze,Male,55+,New Cairo
+1237,Sara Khalil,Bronze,Female,55+,Tanta
+1238,Nour Nasser,Silver,Male,45-54,Aswan
+1239,Mariam Soliman,Platinum,Female,45-54,New Cairo
+1240,Salma Hassan,Gold,Male,25-34,Aswan
+1241,Hoda Khalil,Gold,Female,25-34,New Cairo
+1242,Layla Nasser,Bronze,Male,55+,New Cairo
+1243,Aya Soliman,Gold,Female,25-34,6th of October
+1244,Ziad Hassan,Bronze,Male,18-24,Giza
+1245,Khaled Khalil,Bronze,Female,55+,Mansoura
+1246,Amr Nasser,Gold,Male,25-34,Mansoura
+1247,Dina Soliman,Bronze,Female,18-24,6th of October
+1248,Ahmed Hassan,Platinum,Male,45-54,Assiut
+1249,Omar Khalil,Silver,Female,35-44,Tanta
+1250,Youssef Nasser,Silver,Male,45-54,Assiut
+1251,Karim Soliman,Silver,Female,45-54,Giza
+1252,Tarek Hassan,Bronze,Male,55+,New Cairo
+1253,Sara Khalil,Gold,Female,18-24,6th of October
+1254,Nour Nasser,Platinum,Male,18-24,New Cairo
+1255,Mariam Soliman,Silver,Female,45-54,Alexandria
+1256,Salma Hassan,Bronze,Male,45-54,New Cairo
+1257,Hoda Khalil,Gold,Female,18-24,Aswan
+1258,Layla Nasser,Bronze,Male,25-34,Tanta
+1259,Aya Soliman,Bronze,Female,45-54,Giza
+1260,Ziad Hassan,Gold,Male,55+,Aswan
+1261,Khaled Khalil,Bronze,Female,18-24,Giza
+1262,Amr Nasser,Silver,Male,45-54,Giza
+1263,Dina Soliman,Silver,Female,55+,Giza
+1264,Ahmed Hassan,Bronze,Male,55+,Mansoura
+1265,Omar Khalil,Silver,Female,18-24,Tanta
+1266,Youssef Nasser,Bronze,Male,35-44,Mansoura
+1267,Karim Soliman,Platinum,Female,45-54,Aswan
+1268,Tarek Hassan,Bronze,Male,18-24,Giza
+1269,Sara Khalil,Gold,Female,25-34,Aswan
+1270,Nour Nasser,Bronze,Male,25-34,Giza
+1271,Mariam Soliman,Gold,Female,18-24,Tanta
+1272,Salma Hassan,Bronze,Male,45-54,Cairo
+1273,Hoda Khalil,Platinum,Female,35-44,Aswan
+1274,Layla Nasser,Bronze,Male,25-34,Alexandria
+1275,Aya Soliman,Bronze,Female,35-44,New Cairo
+1276,Ziad Hassan,Bronze,Male,55+,Alexandria
+1277,Khaled Khalil,Bronze,Female,35-44,Giza
+1278,Amr Nasser,Gold,Male,45-54,Mansoura
+1279,Dina Soliman,Gold,Female,45-54,Aswan
+1280,Ahmed Hassan,Gold,Male,55+,Assiut
+1281,Omar Khalil,Bronze,Female,45-54,Assiut
+1282,Youssef Nasser,Silver,Male,55+,Alexandria
+1283,Karim Soliman,Bronze,Female,35-44,Alexandria
+1284,Tarek Hassan,Platinum,Male,35-44,Cairo
+1285,Sara Khalil,Bronze,Female,35-44,Assiut
+1286,Nour Nasser,Silver,Male,55+,Assiut
+1287,Mariam Soliman,Bronze,Female,45-54,New Cairo
+1288,Salma Hassan,Bronze,Male,35-44,Mansoura
+1289,Hoda Khalil,Bronze,Female,55+,Giza
+1290,Layla Nasser,Gold,Male,35-44,Alexandria
+1291,Aya Soliman,Platinum,Female,45-54,New Cairo
+1292,Ziad Hassan,Bronze,Male,45-54,Giza
+1293,Khaled Khalil,Bronze,Female,55+,Aswan
+1294,Amr Nasser,Platinum,Male,45-54,Cairo
+1295,Dina Soliman,Bronze,Female,25-34,Giza
+1296,Ahmed Hassan,Platinum,Male,35-44,Cairo
+1297,Omar Khalil,Silver,Female,25-34,Aswan
+1298,Youssef Nasser,Silver,Male,18-24,New Cairo
+1299,Karim Soliman,Platinum,Female,55+,Tanta
+1300,Tarek Hassan,Gold,Male,45-54,Cairo
+1301,Sara Khalil,Bronze,Female,35-44,6th of October
+1302,Nour Nasser,Bronze,Male,35-44,Giza
+1303,Mariam Soliman,Gold,Female,25-34,Cairo
+1304,Salma Hassan,Platinum,Male,18-24,Aswan
+1305,Hoda Khalil,Platinum,Female,25-34,Aswan
+1306,Layla Nasser,Platinum,Male,18-24,Mansoura
+1307,Aya Soliman,Bronze,Female,55+,Alexandria
+1308,Ziad Hassan,Platinum,Male,18-24,Tanta
+1309,Khaled Khalil,Bronze,Female,55+,Tanta
+1310,Amr Nasser,Gold,Male,35-44,Giza
+1311,Dina Soliman,Bronze,Female,18-24,Giza
+1312,Ahmed Hassan,Gold,Male,55+,New Cairo
+1313,Omar Khalil,Bronze,Female,25-34,Assiut
+1314,Youssef Nasser,Bronze,Male,25-34,Aswan
+1315,Karim Soliman,Bronze,Female,45-54,Cairo
+1316,Tarek Hassan,Platinum,Male,25-34,Aswan
+1317,Sara Khalil,Gold,Female,25-34,Alexandria
+1318,Nour Nasser,Silver,Male,45-54,Alexandria
+1319,Mariam Soliman,Gold,Female,55+,6th of October
+1320,Salma Hassan,Bronze,Male,25-34,Assiut
+1321,Hoda Khalil,Silver,Female,35-44,Giza
+1322,Layla Nasser,Gold,Male,45-54,Aswan
+1323,Aya Soliman,Platinum,Female,18-24,Tanta
+1324,Ziad Hassan,Gold,Male,45-54,Giza
+1325,Khaled Khalil,Platinum,Female,55+,Mansoura
+1326,Amr Nasser,Gold,Male,55+,Alexandria
+1327,Dina Soliman,Bronze,Female,25-34,Giza
+1328,Ahmed Hassan,Bronze,Male,18-24,Giza
+1329,Omar Khalil,Platinum,Female,25-34,Mansoura
+1330,Youssef Nasser,Platinum,Male,45-54,Mansoura
+1331,Karim Soliman,Silver,Female,55+,Giza
+1332,Tarek Hassan,Silver,Male,25-34,Tanta
+1333,Sara Khalil,Silver,Female,25-34,New Cairo
+1334,Nour Nasser,Silver,Male,45-54,6th of October
+1335,Mariam Soliman,Bronze,Female,55+,Tanta
+1336,Salma Hassan,Silver,Male,25-34,New Cairo
+1337,Hoda Khalil,Gold,Female,55+,Alexandria
+1338,Layla Nasser,Gold,Male,45-54,6th of October
+1339,Aya Soliman,Silver,Female,18-24,Aswan
+1340,Ziad Hassan,Gold,Male,25-34,Alexandria
+1341,Khaled Khalil,Bronze,Female,45-54,New Cairo
+1342,Amr Nasser,Bronze,Male,35-44,Tanta
+1343,Dina Soliman,Silver,Female,18-24,Assiut
+1344,Ahmed Hassan,Bronze,Male,18-24,Giza
+1345,Omar Khalil,Gold,Female,25-34,Aswan
+1346,Youssef Nasser,Platinum,Male,45-54,Mansoura
+1347,Karim Soliman,Gold,Female,45-54,6th of October
+1348,Tarek Hassan,Bronze,Male,25-34,New Cairo
+1349,Sara Khalil,Gold,Female,25-34,Alexandria
+1350,Nour Nasser,Silver,Male,25-34,6th of October
+1351,Mariam Soliman,Bronze,Female,25-34,Aswan
+1352,Salma Hassan,Bronze,Male,25-34,Alexandria
+1353,Hoda Khalil,Platinum,Female,55+,Aswan
+1354,Layla Nasser,Bronze,Male,25-34,Assiut
+1355,Aya Soliman,Bronze,Female,55+,6th of October
+1356,Ziad Hassan,Silver,Male,18-24,Aswan
+1357,Khaled Khalil,Platinum,Female,55+,Cairo
+1358,Amr Nasser,Bronze,Male,25-34,Cairo
+1359,Dina Soliman,Bronze,Female,55+,Mansoura
+1360,Ahmed Hassan,Gold,Male,55+,Aswan
+1361,Omar Khalil,Bronze,Female,18-24,Tanta
+1362,Youssef Nasser,Bronze,Male,18-24,New Cairo
+1363,Karim Soliman,Bronze,Female,25-34,Mansoura
+1364,Tarek Hassan,Bronze,Male,18-24,6th of October
+1365,Sara Khalil,Bronze,Female,55+,New Cairo
+1366,Nour Nasser,Gold,Male,35-44,New Cairo
+1367,Mariam Soliman,Bronze,Female,25-34,Alexandria
+1368,Salma Hassan,Gold,Male,45-54,Mansoura
+1369,Hoda Khalil,Bronze,Female,45-54,Aswan
+1370,Layla Nasser,Gold,Male,35-44,Alexandria
+1371,Aya Soliman,Platinum,Female,18-24,Assiut
+1372,Ziad Hassan,Gold,Male,18-24,Assiut
+1373,Khaled Khalil,Gold,Female,55+,6th of October
+1374,Amr Nasser,Gold,Male,55+,Cairo
+1375,Dina Soliman,Gold,Female,25-34,Giza
+1376,Ahmed Hassan,Bronze,Male,18-24,Giza
+1377,Omar Khalil,Gold,Female,18-24,Aswan
+1378,Youssef Nasser,Bronze,Male,45-54,Assiut
+1379,Karim Soliman,Silver,Female,45-54,New Cairo
+1380,Tarek Hassan,Platinum,Male,45-54,Alexandria
+1381,Sara Khalil,Silver,Female,18-24,6th of October
+1382,Nour Nasser,Bronze,Male,25-34,Alexandria
+1383,Mariam Soliman,Platinum,Female,55+,Giza
+1384,Salma Hassan,Gold,Male,35-44,6th of October
+1385,Hoda Khalil,Silver,Female,25-34,Cairo
+1386,Layla Nasser,Silver,Male,25-34,Cairo
+1387,Aya Soliman,Bronze,Female,25-34,New Cairo
+1388,Ziad Hassan,Bronze,Male,18-24,New Cairo
+1389,Khaled Khalil,Silver,Female,35-44,Tanta
+1390,Amr Nasser,Bronze,Male,55+,Aswan
+1391,Dina Soliman,Gold,Female,35-44,6th of October
+1392,Ahmed Hassan,Platinum,Male,45-54,Giza
+1393,Omar Khalil,Platinum,Female,35-44,Cairo
+1394,Youssef Nasser,Bronze,Male,35-44,6th of October
+1395,Karim Soliman,Silver,Female,35-44,Giza
+1396,Tarek Hassan,Bronze,Male,35-44,Aswan
+1397,Sara Khalil,Bronze,Female,55+,Mansoura
+1398,Nour Nasser,Gold,Male,45-54,6th of October
+1399,Mariam Soliman,Gold,Female,55+,Alexandria
+1400,Salma Hassan,Silver,Male,18-24,New Cairo
+1401,Hoda Khalil,Silver,Female,45-54,Cairo
+1402,Layla Nasser,Platinum,Male,25-34,6th of October
+1403,Aya Soliman,Gold,Female,55+,Alexandria
+1404,Ziad Hassan,Bronze,Male,35-44,Aswan
+1405,Khaled Khalil,Bronze,Female,25-34,Giza
+1406,Amr Nasser,Silver,Male,25-34,New Cairo
+1407,Dina Soliman,Bronze,Female,25-34,Tanta
+1408,Ahmed Hassan,Gold,Male,18-24,New Cairo
+1409,Omar Khalil,Bronze,Female,55+,Giza
+1410,Youssef Nasser,Bronze,Male,25-34,Cairo
+1411,Karim Soliman,Silver,Female,25-34,6th of October
+1412,Tarek Hassan,Bronze,Male,35-44,Cairo
+1413,Sara Khalil,Bronze,Female,45-54,Giza
+1414,Nour Nasser,Gold,Male,18-24,Tanta
+1415,Mariam Soliman,Silver,Female,18-24,Aswan
+1416,Salma Hassan,Platinum,Male,25-34,Cairo
+1417,Hoda Khalil,Platinum,Female,45-54,Mansoura
+1418,Layla Nasser,Bronze,Male,35-44,Assiut
+1419,Aya Soliman,Bronze,Female,25-34,6th of October
+1420,Ziad Hassan,Silver,Male,35-44,Assiut
+1421,Khaled Khalil,Silver,Female,18-24,Giza
+1422,Amr Nasser,Gold,Male,35-44,6th of October
+1423,Dina Soliman,Bronze,Female,18-24,Assiut
+1424,Ahmed Hassan,Bronze,Male,18-24,6th of October
+1425,Omar Khalil,Silver,Female,45-54,New Cairo
+1426,Youssef Nasser,Bronze,Male,35-44,Aswan
+1427,Karim Soliman,Bronze,Female,45-54,Mansoura
+1428,Tarek Hassan,Bronze,Male,45-54,Alexandria
+1429,Sara Khalil,Gold,Female,25-34,Tanta
+1430,Nour Nasser,Platinum,Male,25-34,Aswan
+1431,Mariam Soliman,Platinum,Female,18-24,Assiut
+1432,Salma Hassan,Bronze,Male,25-34,Assiut
+1433,Hoda Khalil,Silver,Female,18-24,Aswan
+1434,Layla Nasser,Platinum,Male,25-34,Giza
+1435,Aya Soliman,Platinum,Female,45-54,Cairo
+1436,Ziad Hassan,Bronze,Male,55+,6th of October
+1437,Khaled Khalil,Gold,Female,35-44,Assiut
+1438,Amr Nasser,Silver,Male,45-54,New Cairo
+1439,Dina Soliman,Gold,Female,18-24,Cairo
+1440,Ahmed Hassan,Bronze,Male,45-54,Alexandria
+1441,Omar Khalil,Silver,Female,35-44,Alexandria
+1442,Youssef Nasser,Bronze,Male,35-44,Assiut
+1443,Karim Soliman,Gold,Female,45-54,Tanta
+1444,Tarek Hassan,Platinum,Male,55+,Giza
+1445,Sara Khalil,Platinum,Female,55+,6th of October
+1446,Nour Nasser,Bronze,Male,55+,Aswan
+1447,Mariam Soliman,Gold,Female,55+,Cairo
+1448,Salma Hassan,Bronze,Male,45-54,New Cairo
+1449,Hoda Khalil,Silver,Female,55+,6th of October
+1450,Layla Nasser,Platinum,Male,18-24,Giza
+1451,Aya Soliman,Bronze,Female,45-54,Alexandria
+1452,Ziad Hassan,Bronze,Male,35-44,Assiut
+1453,Khaled Khalil,Bronze,Female,18-24,Giza
+1454,Amr Nasser,Bronze,Male,55+,Alexandria
+1455,Dina Soliman,Platinum,Female,55+,Giza
+1456,Ahmed Hassan,Silver,Male,35-44,Alexandria
+1457,Omar Khalil,Bronze,Female,18-24,Mansoura
+1458,Youssef Nasser,Silver,Male,45-54,Aswan
+1459,Karim Soliman,Bronze,Female,45-54,Assiut
+1460,Tarek Hassan,Bronze,Male,45-54,Aswan
+1461,Sara Khalil,Gold,Female,18-24,Tanta
+1462,Nour Nasser,Silver,Male,18-24,Alexandria
+1463,Mariam Soliman,Bronze,Female,18-24,Tanta
+1464,Salma Hassan,Bronze,Male,45-54,Tanta
+1465,Hoda Khalil,Bronze,Female,55+,Aswan
+1466,Layla Nasser,Bronze,Male,35-44,Alexandria
+1467,Aya Soliman,Platinum,Female,55+,6th of October
+1468,Ziad Hassan,Silver,Male,35-44,Assiut
+1469,Khaled Khalil,Bronze,Female,45-54,Mansoura
+1470,Amr Nasser,Bronze,Male,25-34,Assiut
+1471,Dina Soliman,Silver,Female,25-34,Assiut
+1472,Ahmed Hassan,Bronze,Male,55+,Giza
+1473,Omar Khalil,Bronze,Female,35-44,Tanta
+1474,Youssef Nasser,Platinum,Male,35-44,Cairo
+1475,Karim Soliman,Bronze,Female,25-34,6th of October
+1476,Tarek Hassan,Gold,Male,35-44,6th of October
+1477,Sara Khalil,Platinum,Female,18-24,Mansoura
+1478,Nour Nasser,Silver,Male,18-24,6th of October
+1479,Mariam Soliman,Gold,Female,45-54,Tanta
+1480,Salma Hassan,Silver,Male,18-24,Assiut
+1481,Hoda Khalil,Bronze,Female,45-54,New Cairo
+1482,Layla Nasser,Bronze,Male,45-54,6th of October
+1483,Aya Soliman,Gold,Female,18-24,Tanta
+1484,Ziad Hassan,Gold,Male,45-54,Alexandria
+1485,Khaled Khalil,Bronze,Female,35-44,Alexandria
+1486,Amr Nasser,Bronze,Male,35-44,Cairo
+1487,Dina Soliman,Bronze,Female,18-24,Tanta
+1488,Ahmed Hassan,Silver,Male,18-24,Aswan
+1489,Omar Khalil,Bronze,Female,45-54,Mansoura
+1490,Youssef Nasser,Bronze,Male,25-34,Alexandria
+1491,Karim Soliman,Silver,Female,55+,Tanta
+1492,Tarek Hassan,Bronze,Male,18-24,Tanta
+1493,Sara Khalil,Bronze,Female,35-44,Tanta
+1494,Nour Nasser,Bronze,Male,35-44,Giza
+1495,Mariam Soliman,Gold,Female,18-24,Mansoura
+1496,Salma Hassan,Bronze,Male,45-54,Mansoura
+1497,Hoda Khalil,Platinum,Female,55+,Assiut
+1498,Layla Nasser,Bronze,Male,35-44,Aswan
+1499,Aya Soliman,Gold,Female,18-24,Cairo
+1500,Ziad Hassan,Gold,Male,18-24,6th of October
+1501,Khaled Khalil,Bronze,Female,55+,Aswan
+1502,Amr Nasser,Bronze,Male,45-54,Assiut
+1503,Dina Soliman,Bronze,Female,25-34,Assiut
+1504,Ahmed Hassan,Silver,Male,55+,Assiut
+1505,Omar Khalil,Silver,Female,18-24,Aswan
+1506,Youssef Nasser,Silver,Male,55+,Giza
+1507,Karim Soliman,Silver,Female,35-44,Giza
+1508,Tarek Hassan,Silver,Male,55+,Tanta
+1509,Sara Khalil,Bronze,Female,45-54,Mansoura
+1510,Nour Nasser,Silver,Male,18-24,New Cairo
+1511,Mariam Soliman,Bronze,Female,45-54,6th of October
+1512,Salma Hassan,Bronze,Male,18-24,Assiut
+1513,Hoda Khalil,Bronze,Female,55+,Mansoura
+1514,Layla Nasser,Platinum,Male,45-54,New Cairo
+1515,Aya Soliman,Bronze,Female,25-34,New Cairo
+1516,Ziad Hassan,Platinum,Male,18-24,Giza
+1517,Khaled Khalil,Bronze,Female,18-24,Aswan
+1518,Amr Nasser,Bronze,Male,35-44,6th of October
+1519,Dina Soliman,Bronze,Female,55+,Mansoura
+1520,Ahmed Hassan,Bronze,Male,55+,Tanta
+1521,Omar Khalil,Platinum,Female,25-34,Cairo
+1522,Youssef Nasser,Bronze,Male,55+,Mansoura
+1523,Karim Soliman,Platinum,Female,18-24,Assiut
+1524,Tarek Hassan,Gold,Male,35-44,New Cairo
+1525,Sara Khalil,Bronze,Female,45-54,Giza
+1526,Nour Nasser,Platinum,Male,55+,Assiut
+1527,Mariam Soliman,Platinum,Female,25-34,Cairo
+1528,Salma Hassan,Platinum,Male,55+,Tanta
+1529,Hoda Khalil,Platinum,Female,55+,Assiut
+1530,Layla Nasser,Silver,Male,25-34,6th of October
+1531,Aya Soliman,Platinum,Female,35-44,Tanta
+1532,Ziad Hassan,Platinum,Male,18-24,Mansoura
+1533,Khaled Khalil,Bronze,Female,35-44,6th of October
+1534,Amr Nasser,Gold,Male,55+,Aswan
+1535,Dina Soliman,Platinum,Female,55+,Giza
+1536,Ahmed Hassan,Bronze,Male,55+,Giza
+1537,Omar Khalil,Platinum,Female,45-54,Giza
+1538,Youssef Nasser,Platinum,Male,55+,Giza
+1539,Karim Soliman,Gold,Female,18-24,Cairo
+1540,Tarek Hassan,Silver,Male,25-34,Assiut
+1541,Sara Khalil,Gold,Female,25-34,Mansoura
+1542,Nour Nasser,Bronze,Male,25-34,6th of October
+1543,Mariam Soliman,Silver,Female,55+,Cairo
+1544,Salma Hassan,Silver,Male,55+,New Cairo
+1545,Hoda Khalil,Platinum,Female,35-44,Tanta
+1546,Layla Nasser,Bronze,Male,18-24,Tanta
+1547,Aya Soliman,Gold,Female,25-34,Mansoura
+1548,Ziad Hassan,Bronze,Male,35-44,New Cairo
+1549,Khaled Khalil,Silver,Female,55+,Assiut
+1550,Amr Nasser,Platinum,Male,45-54,Aswan
+1551,Dina Soliman,Silver,Female,25-34,6th of October
+1552,Ahmed Hassan,Bronze,Male,25-34,Alexandria
+1553,Omar Khalil,Platinum,Female,25-34,Aswan
+1554,Youssef Nasser,Bronze,Male,35-44,Mansoura
+1555,Karim Soliman,Gold,Female,35-44,Alexandria
+1556,Tarek Hassan,Silver,Male,18-24,Assiut
+1557,Sara Khalil,Platinum,Female,55+,Mansoura
+1558,Nour Nasser,Bronze,Male,55+,Aswan
+1559,Mariam Soliman,Silver,Female,55+,Cairo
+1560,Salma Hassan,Bronze,Male,55+,Giza
+1561,Hoda Khalil,Bronze,Female,25-34,Cairo
+1562,Layla Nasser,Bronze,Male,55+,Giza
+1563,Aya Soliman,Bronze,Female,35-44,Alexandria
+1564,Ziad Hassan,Silver,Male,35-44,Cairo
+1565,Khaled Khalil,Bronze,Female,35-44,Tanta
+1566,Amr Nasser,Bronze,Male,45-54,6th of October
+1567,Dina Soliman,Gold,Female,45-54,Tanta
+1568,Ahmed Hassan,Bronze,Male,45-54,Alexandria
+1569,Omar Khalil,Platinum,Female,55+,Alexandria
+1570,Youssef Nasser,Gold,Male,25-34,Giza
+1571,Karim Soliman,Bronze,Female,18-24,6th of October
+1572,Tarek Hassan,Gold,Male,25-34,6th of October
+1573,Sara Khalil,Silver,Female,25-34,Giza
+1574,Nour Nasser,Bronze,Male,35-44,6th of October
+1575,Mariam Soliman,Bronze,Female,35-44,Alexandria
+1576,Salma Hassan,Silver,Male,18-24,Tanta
+1577,Hoda Khalil,Gold,Female,18-24,Alexandria
+1578,Layla Nasser,Bronze,Male,18-24,Assiut
+1579,Aya Soliman,Bronze,Female,18-24,Mansoura
+1580,Ziad Hassan,Bronze,Male,25-34,6th of October
+1581,Khaled Khalil,Platinum,Female,35-44,Mansoura
+1582,Amr Nasser,Gold,Male,35-44,6th of October
+1583,Dina Soliman,Gold,Female,25-34,New Cairo
+1584,Ahmed Hassan,Bronze,Male,55+,Aswan
+1585,Omar Khalil,Bronze,Female,35-44,Tanta
+1586,Youssef Nasser,Bronze,Male,55+,6th of October
+1587,Karim Soliman,Bronze,Female,35-44,Giza
+1588,Tarek Hassan,Platinum,Male,55+,New Cairo
+1589,Sara Khalil,Bronze,Female,35-44,Alexandria
+1590,Nour Nasser,Platinum,Male,18-24,Assiut
+1591,Mariam Soliman,Platinum,Female,55+,Giza
+1592,Salma Hassan,Platinum,Male,55+,New Cairo
+1593,Hoda Khalil,Bronze,Female,25-34,Aswan
+1594,Layla Nasser,Gold,Male,45-54,Aswan
+1595,Aya Soliman,Silver,Female,45-54,Tanta
+1596,Ziad Hassan,Gold,Male,18-24,Alexandria
+1597,Khaled Khalil,Bronze,Female,55+,New Cairo
+1598,Amr Nasser,Gold,Male,55+,6th of October
+1599,Dina Soliman,Bronze,Female,25-34,6th of October
+1600,Ahmed Hassan,Bronze,Male,45-54,Alexandria
+1601,Omar Khalil,Platinum,Female,18-24,Tanta
+1602,Youssef Nasser,Bronze,Male,18-24,Assiut
+1603,Karim Soliman,Platinum,Female,45-54,Assiut
+1604,Tarek Hassan,Gold,Male,55+,Giza
+1605,Sara Khalil,Silver,Female,35-44,Giza
+1606,Nour Nasser,Platinum,Male,55+,Giza
+1607,Mariam Soliman,Bronze,Female,18-24,6th of October
+1608,Salma Hassan,Gold,Male,25-34,Alexandria
+1609,Hoda Khalil,Gold,Female,55+,Aswan
+1610,Layla Nasser,Silver,Male,55+,Alexandria
+1611,Aya Soliman,Bronze,Female,55+,Aswan
+1612,Ziad Hassan,Silver,Male,25-34,Mansoura
+1613,Khaled Khalil,Platinum,Female,18-24,Assiut
+1614,Amr Nasser,Bronze,Male,45-54,Mansoura
+1615,Dina Soliman,Gold,Female,18-24,Cairo
+1616,Ahmed Hassan,Platinum,Male,35-44,Aswan
+1617,Omar Khalil,Platinum,Female,35-44,Tanta
+1618,Youssef Nasser,Bronze,Male,55+,Mansoura
+1619,Karim Soliman,Silver,Female,18-24,Cairo
+1620,Tarek Hassan,Gold,Male,55+,Giza
+1621,Sara Khalil,Bronze,Female,18-24,Cairo
+1622,Nour Nasser,Silver,Male,18-24,Assiut
+1623,Mariam Soliman,Bronze,Female,25-34,6th of October
+1624,Salma Hassan,Bronze,Male,25-34,Assiut
+1625,Hoda Khalil,Bronze,Female,55+,Giza
+1626,Layla Nasser,Bronze,Male,45-54,Cairo
+1627,Aya Soliman,Bronze,Female,45-54,Aswan
+1628,Ziad Hassan,Bronze,Male,55+,6th of October
+1629,Khaled Khalil,Silver,Female,25-34,Tanta
+1630,Amr Nasser,Bronze,Male,25-34,Mansoura
+1631,Dina Soliman,Bronze,Female,35-44,6th of October
+1632,Ahmed Hassan,Bronze,Male,25-34,Mansoura
+1633,Omar Khalil,Platinum,Female,45-54,Giza
+1634,Youssef Nasser,Silver,Male,18-24,New Cairo
+1635,Karim Soliman,Bronze,Female,45-54,Alexandria
+1636,Tarek Hassan,Bronze,Male,45-54,Giza
+1637,Sara Khalil,Bronze,Female,18-24,Aswan
+1638,Nour Nasser,Gold,Male,35-44,Mansoura
+1639,Mariam Soliman,Silver,Female,18-24,Assiut
+1640,Salma Hassan,Platinum,Male,25-34,Mansoura
+1641,Hoda Khalil,Silver,Female,25-34,Mansoura
+1642,Layla Nasser,Bronze,Male,55+,New Cairo
+1643,Aya Soliman,Gold,Female,35-44,6th of October
+1644,Ziad Hassan,Gold,Male,45-54,Cairo
+1645,Khaled Khalil,Bronze,Female,35-44,Cairo
+1646,Amr Nasser,Silver,Male,25-34,New Cairo
+1647,Dina Soliman,Platinum,Female,25-34,Tanta
+1648,Ahmed Hassan,Bronze,Male,18-24,Cairo
+1649,Omar Khalil,Platinum,Female,35-44,Cairo
+1650,Youssef Nasser,Platinum,Male,18-24,Mansoura
+1651,Karim Soliman,Platinum,Female,25-34,Mansoura
+1652,Tarek Hassan,Bronze,Male,18-24,Assiut
+1653,Sara Khalil,Bronze,Female,18-24,Tanta
+1654,Nour Nasser,Silver,Male,25-34,Assiut
+1655,Mariam Soliman,Bronze,Female,45-54,New Cairo
+1656,Salma Hassan,Silver,Male,55+,Aswan
+1657,Hoda Khalil,Gold,Female,35-44,Mansoura
+1658,Layla Nasser,Silver,Male,35-44,Giza
+1659,Aya Soliman,Silver,Female,45-54,Cairo
+1660,Ziad Hassan,Bronze,Male,25-34,6th of October
+1661,Khaled Khalil,Gold,Female,45-54,Alexandria
+1662,Amr Nasser,Bronze,Male,18-24,Alexandria
+1663,Dina Soliman,Bronze,Female,45-54,Cairo
+1664,Ahmed Hassan,Platinum,Male,35-44,Tanta
+1665,Omar Khalil,Platinum,Female,45-54,6th of October
+1666,Youssef Nasser,Silver,Male,35-44,Cairo
+1667,Karim Soliman,Silver,Female,35-44,New Cairo
+1668,Tarek Hassan,Silver,Male,45-54,New Cairo
+1669,Sara Khalil,Silver,Female,35-44,Giza
+1670,Nour Nasser,Platinum,Male,35-44,Tanta
+1671,Mariam Soliman,Silver,Female,35-44,Cairo
+1672,Salma Hassan,Silver,Male,55+,Mansoura
+1673,Hoda Khalil,Bronze,Female,45-54,New Cairo
+1674,Layla Nasser,Gold,Male,25-34,Cairo
+1675,Aya Soliman,Bronze,Female,35-44,Cairo
+1676,Ziad Hassan,Platinum,Male,45-54,Giza
+1677,Khaled Khalil,Gold,Female,25-34,Assiut
+1678,Amr Nasser,Bronze,Male,18-24,Giza
+1679,Dina Soliman,Platinum,Female,55+,Mansoura
+1680,Ahmed Hassan,Platinum,Male,55+,Aswan
+1681,Omar Khalil,Bronze,Female,45-54,Mansoura
+1682,Youssef Nasser,Silver,Male,18-24,6th of October
+1683,Karim Soliman,Platinum,Female,25-34,6th of October
+1684,Tarek Hassan,Platinum,Male,45-54,Giza
+1685,Sara Khalil,Bronze,Female,35-44,Aswan
+1686,Nour Nasser,Platinum,Male,18-24,Cairo
+1687,Mariam Soliman,Bronze,Female,55+,Giza
+1688,Salma Hassan,Bronze,Male,55+,Tanta
+1689,Hoda Khalil,Silver,Female,18-24,Giza
+1690,Layla Nasser,Bronze,Male,25-34,Assiut
+1691,Aya Soliman,Silver,Female,55+,New Cairo
+1692,Ziad Hassan,Bronze,Male,55+,New Cairo
+1693,Khaled Khalil,Bronze,Female,55+,Giza
+1694,Amr Nasser,Bronze,Male,25-34,Aswan
+1695,Dina Soliman,Bronze,Female,18-24,Alexandria
+1696,Ahmed Hassan,Silver,Male,35-44,Alexandria
+1697,Omar Khalil,Gold,Female,55+,Tanta
+1698,Youssef Nasser,Bronze,Male,25-34,Cairo
+1699,Karim Soliman,Bronze,Female,55+,Giza
+1700,Tarek Hassan,Silver,Male,55+,Assiut
+1701,Sara Khalil,Bronze,Female,35-44,Assiut
+1702,Nour Nasser,Gold,Male,45-54,Aswan
+1703,Mariam Soliman,Bronze,Female,18-24,Tanta
+1704,Salma Hassan,Platinum,Male,55+,Mansoura
+1705,Hoda Khalil,Bronze,Female,45-54,6th of October
+1706,Layla Nasser,Bronze,Male,35-44,Alexandria
+1707,Aya Soliman,Bronze,Female,35-44,New Cairo
+1708,Ziad Hassan,Gold,Male,35-44,Cairo
+1709,Khaled Khalil,Silver,Female,18-24,Assiut
+1710,Amr Nasser,Bronze,Male,45-54,Assiut
+1711,Dina Soliman,Silver,Female,35-44,Alexandria
+1712,Ahmed Hassan,Bronze,Male,18-24,Tanta
+1713,Omar Khalil,Gold,Female,55+,Aswan
+1714,Youssef Nasser,Platinum,Male,18-24,Alexandria
+1715,Karim Soliman,Platinum,Female,45-54,Giza
+1716,Tarek Hassan,Bronze,Male,45-54,Cairo
+1717,Sara Khalil,Bronze,Female,35-44,Aswan
+1718,Nour Nasser,Silver,Male,55+,Mansoura
+1719,Mariam Soliman,Silver,Female,25-34,Alexandria
+1720,Salma Hassan,Silver,Male,45-54,Alexandria
+1721,Hoda Khalil,Bronze,Female,55+,Assiut
+1722,Layla Nasser,Platinum,Male,25-34,Alexandria
+1723,Aya Soliman,Silver,Female,25-34,Tanta
+1724,Ziad Hassan,Bronze,Male,18-24,Assiut
+1725,Khaled Khalil,Silver,Female,45-54,Alexandria
+1726,Amr Nasser,Bronze,Male,35-44,Giza
+1727,Dina Soliman,Silver,Female,25-34,Assiut
+1728,Ahmed Hassan,Gold,Male,35-44,Mansoura
+1729,Omar Khalil,Bronze,Female,18-24,6th of October
+1730,Youssef Nasser,Bronze,Male,18-24,Aswan
+1731,Karim Soliman,Platinum,Female,35-44,Cairo
+1732,Tarek Hassan,Bronze,Male,55+,Mansoura
+1733,Sara Khalil,Silver,Female,35-44,Cairo
+1734,Nour Nasser,Gold,Male,45-54,6th of October
+1735,Mariam Soliman,Platinum,Female,18-24,New Cairo
+1736,Salma Hassan,Gold,Male,25-34,Mansoura
+1737,Hoda Khalil,Platinum,Female,45-54,Aswan
+1738,Layla Nasser,Gold,Male,55+,6th of October
+1739,Aya Soliman,Bronze,Female,55+,Assiut
+1740,Ziad Hassan,Bronze,Male,18-24,Mansoura
+1741,Khaled Khalil,Gold,Female,35-44,Tanta
+1742,Amr Nasser,Bronze,Male,18-24,Giza
+1743,Dina Soliman,Platinum,Female,25-34,New Cairo
+1744,Ahmed Hassan,Gold,Male,35-44,Giza
+1745,Omar Khalil,Bronze,Female,55+,Aswan
+1746,Youssef Nasser,Gold,Male,55+,Giza
+1747,Karim Soliman,Platinum,Female,35-44,Giza
+1748,Tarek Hassan,Silver,Male,35-44,New Cairo
+1749,Sara Khalil,Bronze,Female,35-44,New Cairo
+1750,Nour Nasser,Bronze,Male,45-54,New Cairo
+1751,Mariam Soliman,Platinum,Female,45-54,Giza
+1752,Salma Hassan,Bronze,Male,35-44,Cairo
+1753,Hoda Khalil,Platinum,Female,35-44,Assiut
+1754,Layla Nasser,Gold,Male,55+,Cairo
+1755,Aya Soliman,Platinum,Female,25-34,Alexandria
+1756,Ziad Hassan,Bronze,Male,45-54,Assiut
+1757,Khaled Khalil,Bronze,Female,35-44,6th of October
+1758,Amr Nasser,Silver,Male,55+,Tanta
+1759,Dina Soliman,Gold,Female,55+,Alexandria
+1760,Ahmed Hassan,Platinum,Male,55+,Tanta
+1761,Omar Khalil,Bronze,Female,35-44,Aswan
+1762,Youssef Nasser,Gold,Male,55+,Aswan
+1763,Karim Soliman,Bronze,Female,25-34,Aswan
+1764,Tarek Hassan,Gold,Male,35-44,Aswan
+1765,Sara Khalil,Platinum,Female,55+,New Cairo
+1766,Nour Nasser,Bronze,Male,35-44,Cairo
+1767,Mariam Soliman,Bronze,Female,45-54,Assiut
+1768,Salma Hassan,Silver,Male,55+,Alexandria
+1769,Hoda Khalil,Bronze,Female,25-34,Aswan
+1770,Layla Nasser,Gold,Male,35-44,Alexandria
+1771,Aya Soliman,Platinum,Female,45-54,Cairo
+1772,Ziad Hassan,Gold,Male,35-44,Tanta
+1773,Khaled Khalil,Gold,Female,25-34,Assiut
+1774,Amr Nasser,Platinum,Male,45-54,New Cairo
+1775,Dina Soliman,Bronze,Female,35-44,Cairo
+1776,Ahmed Hassan,Platinum,Male,18-24,Aswan
+1777,Omar Khalil,Gold,Female,45-54,Cairo
+1778,Youssef Nasser,Silver,Male,35-44,Alexandria
+1779,Karim Soliman,Gold,Female,45-54,Mansoura
+1780,Tarek Hassan,Bronze,Male,35-44,Alexandria
+1781,Sara Khalil,Bronze,Female,45-54,Alexandria
+1782,Nour Nasser,Bronze,Male,25-34,Tanta
+1783,Mariam Soliman,Platinum,Female,55+,Cairo
+1784,Salma Hassan,Bronze,Male,55+,Giza
+1785,Hoda Khalil,Silver,Female,55+,Cairo
+1786,Layla Nasser,Platinum,Male,25-34,Assiut
+1787,Aya Soliman,Gold,Female,35-44,Giza
+1788,Ziad Hassan,Bronze,Male,25-34,Alexandria
+1789,Khaled Khalil,Gold,Female,55+,New Cairo
+1790,Amr Nasser,Bronze,Male,18-24,New Cairo
+1791,Dina Soliman,Silver,Female,25-34,New Cairo
+1792,Ahmed Hassan,Silver,Male,18-24,Alexandria
+1793,Omar Khalil,Silver,Female,35-44,Cairo
+1794,Youssef Nasser,Bronze,Male,25-34,Assiut
+1795,Karim Soliman,Platinum,Female,55+,Tanta
+1796,Tarek Hassan,Bronze,Male,18-24,Cairo
+1797,Sara Khalil,Bronze,Female,25-34,Assiut
+1798,Nour Nasser,Silver,Male,35-44,Aswan
+1799,Mariam Soliman,Platinum,Female,25-34,New Cairo
+1800,Salma Hassan,Silver,Male,55+,Cairo
+1801,Hoda Khalil,Platinum,Female,55+,Cairo
+1802,Layla Nasser,Gold,Male,35-44,6th of October
+1803,Aya Soliman,Bronze,Female,45-54,6th of October
+1804,Ziad Hassan,Gold,Male,35-44,Aswan
+1805,Khaled Khalil,Bronze,Female,55+,Aswan
+1806,Amr Nasser,Bronze,Male,45-54,6th of October
+1807,Dina Soliman,Bronze,Female,18-24,Mansoura
+1808,Ahmed Hassan,Platinum,Male,18-24,Tanta
+1809,Omar Khalil,Gold,Female,18-24,Tanta
+1810,Youssef Nasser,Bronze,Male,25-34,Alexandria
+1811,Karim Soliman,Bronze,Female,18-24,6th of October
+1812,Tarek Hassan,Bronze,Male,25-34,Alexandria
+1813,Sara Khalil,Bronze,Female,55+,Assiut
+1814,Nour Nasser,Silver,Male,25-34,Mansoura
+1815,Mariam Soliman,Bronze,Female,25-34,New Cairo
+1816,Salma Hassan,Bronze,Male,35-44,Mansoura
+1817,Hoda Khalil,Bronze,Female,18-24,New Cairo
+1818,Layla Nasser,Bronze,Male,45-54,Aswan
+1819,Aya Soliman,Gold,Female,25-34,Tanta
+1820,Ziad Hassan,Platinum,Male,35-44,Alexandria
+1821,Khaled Khalil,Bronze,Female,35-44,Tanta
+1822,Amr Nasser,Platinum,Male,35-44,Alexandria
+1823,Dina Soliman,Gold,Female,35-44,Aswan
+1824,Ahmed Hassan,Bronze,Male,45-54,Mansoura
+1825,Omar Khalil,Platinum,Female,35-44,Giza
+1826,Youssef Nasser,Gold,Male,45-54,Tanta
+1827,Karim Soliman,Silver,Female,35-44,Aswan
+1828,Tarek Hassan,Bronze,Male,18-24,Assiut
+1829,Sara Khalil,Bronze,Female,25-34,6th of October
+1830,Nour Nasser,Silver,Male,45-54,Mansoura
+1831,Mariam Soliman,Silver,Female,18-24,6th of October
+1832,Salma Hassan,Silver,Male,35-44,Giza
+1833,Hoda Khalil,Bronze,Female,18-24,Assiut
+1834,Layla Nasser,Gold,Male,18-24,Mansoura
+1835,Aya Soliman,Silver,Female,18-24,Giza
+1836,Ziad Hassan,Bronze,Male,25-34,New Cairo
+1837,Khaled Khalil,Platinum,Female,18-24,6th of October
+1838,Amr Nasser,Bronze,Male,45-54,Tanta
+1839,Dina Soliman,Silver,Female,35-44,Giza
+1840,Ahmed Hassan,Bronze,Male,55+,Cairo
+1841,Omar Khalil,Bronze,Female,55+,Assiut
+1842,Youssef Nasser,Bronze,Male,45-54,Alexandria
+1843,Karim Soliman,Gold,Female,55+,Aswan
+1844,Tarek Hassan,Bronze,Male,45-54,6th of October
+1845,Sara Khalil,Platinum,Female,55+,6th of October
+1846,Nour Nasser,Platinum,Male,45-54,Alexandria
+1847,Mariam Soliman,Gold,Female,35-44,Aswan
+1848,Salma Hassan,Bronze,Male,35-44,Giza
+1849,Hoda Khalil,Bronze,Female,45-54,6th of October
+1850,Layla Nasser,Platinum,Male,45-54,Cairo
+1851,Aya Soliman,Bronze,Female,55+,Cairo
+1852,Ziad Hassan,Platinum,Male,18-24,6th of October
+1853,Khaled Khalil,Silver,Female,55+,Mansoura
+1854,Amr Nasser,Silver,Male,45-54,Mansoura
+1855,Dina Soliman,Platinum,Female,35-44,Aswan
+1856,Ahmed Hassan,Bronze,Male,35-44,6th of October
+1857,Omar Khalil,Bronze,Female,25-34,Alexandria
+1858,Youssef Nasser,Silver,Male,35-44,Cairo
+1859,Karim Soliman,Platinum,Female,25-34,Giza
+1860,Tarek Hassan,Bronze,Male,25-34,New Cairo
+1861,Sara Khalil,Silver,Female,18-24,Mansoura
+1862,Nour Nasser,Silver,Male,35-44,Mansoura
+1863,Mariam Soliman,Bronze,Female,45-54,Cairo
+1864,Salma Hassan,Bronze,Male,18-24,Alexandria
+1865,Hoda Khalil,Gold,Female,55+,Cairo
+1866,Layla Nasser,Silver,Male,25-34,Alexandria
+1867,Aya Soliman,Gold,Female,18-24,Assiut
+1868,Ziad Hassan,Platinum,Male,45-54,Giza
+1869,Khaled Khalil,Silver,Female,18-24,New Cairo
+1870,Amr Nasser,Gold,Male,55+,Tanta
+1871,Dina Soliman,Bronze,Female,35-44,Cairo
+1872,Ahmed Hassan,Bronze,Male,45-54,New Cairo
+1873,Omar Khalil,Bronze,Female,25-34,Assiut
+1874,Youssef Nasser,Platinum,Male,45-54,Cairo
+1875,Karim Soliman,Silver,Female,25-34,Giza
+1876,Tarek Hassan,Platinum,Male,35-44,Mansoura
+1877,Sara Khalil,Bronze,Female,55+,New Cairo
+1878,Nour Nasser,Platinum,Male,55+,Cairo
+1879,Mariam Soliman,Gold,Female,35-44,Mansoura
+1880,Salma Hassan,Platinum,Male,18-24,Assiut
+1881,Hoda Khalil,Bronze,Female,55+,Giza
+1882,Layla Nasser,Gold,Male,45-54,Giza
+1883,Aya Soliman,Bronze,Female,45-54,Aswan
+1884,Ziad Hassan,Bronze,Male,18-24,Alexandria
+1885,Khaled Khalil,Platinum,Female,55+,Alexandria
+1886,Amr Nasser,Platinum,Male,25-34,Mansoura
+1887,Dina Soliman,Bronze,Female,45-54,Tanta
+1888,Ahmed Hassan,Platinum,Male,35-44,Tanta
+1889,Omar Khalil,Silver,Female,55+,Cairo
+1890,Youssef Nasser,Silver,Male,18-24,New Cairo
+1891,Karim Soliman,Platinum,Female,35-44,Mansoura
+1892,Tarek Hassan,Bronze,Male,55+,Cairo
+1893,Sara Khalil,Platinum,Female,45-54,Cairo
+1894,Nour Nasser,Silver,Male,18-24,New Cairo
+1895,Mariam Soliman,Platinum,Female,35-44,Tanta
+1896,Salma Hassan,Bronze,Male,55+,Alexandria
+1897,Hoda Khalil,Platinum,Female,35-44,Aswan
+1898,Layla Nasser,Gold,Male,45-54,Mansoura
+1899,Aya Soliman,Bronze,Female,55+,Mansoura
+1900,Ziad Hassan,Platinum,Male,45-54,6th of October
+1901,Khaled Khalil,Bronze,Female,18-24,Assiut
+1902,Amr Nasser,Platinum,Male,55+,Assiut
+1903,Dina Soliman,Platinum,Female,25-34,Alexandria
+1904,Ahmed Hassan,Platinum,Male,18-24,New Cairo
+1905,Omar Khalil,Bronze,Female,18-24,Aswan
+1906,Youssef Nasser,Silver,Male,25-34,Aswan
+1907,Karim Soliman,Bronze,Female,18-24,New Cairo
+1908,Tarek Hassan,Bronze,Male,55+,Tanta
+1909,Sara Khalil,Bronze,Female,55+,Aswan
+1910,Nour Nasser,Silver,Male,45-54,Assiut
+1911,Mariam Soliman,Silver,Female,45-54,6th of October
+1912,Salma Hassan,Bronze,Male,25-34,Mansoura
+1913,Hoda Khalil,Bronze,Female,25-34,Alexandria
+1914,Layla Nasser,Platinum,Male,25-34,Alexandria
+1915,Aya Soliman,Platinum,Female,45-54,Assiut
+1916,Ziad Hassan,Bronze,Male,25-34,6th of October
+1917,Khaled Khalil,Platinum,Female,45-54,Alexandria
+1918,Amr Nasser,Bronze,Male,25-34,Alexandria
+1919,Dina Soliman,Platinum,Female,35-44,Aswan
+1920,Ahmed Hassan,Platinum,Male,35-44,Giza
+1921,Omar Khalil,Gold,Female,35-44,New Cairo
+1922,Youssef Nasser,Gold,Male,25-34,Giza
+1923,Karim Soliman,Platinum,Female,55+,Giza
+1924,Tarek Hassan,Gold,Male,35-44,Mansoura
+1925,Sara Khalil,Bronze,Female,35-44,Tanta
+1926,Nour Nasser,Gold,Male,45-54,Aswan
+1927,Mariam Soliman,Platinum,Female,18-24,Assiut
+1928,Salma Hassan,Bronze,Male,35-44,Cairo
+1929,Hoda Khalil,Gold,Female,35-44,Assiut
+1930,Layla Nasser,Platinum,Male,35-44,6th of October
+1931,Aya Soliman,Gold,Female,25-34,Giza
+1932,Ziad Hassan,Gold,Male,45-54,Cairo
+1933,Khaled Khalil,Platinum,Female,55+,Assiut
+1934,Amr Nasser,Silver,Male,35-44,6th of October
+1935,Dina Soliman,Bronze,Female,55+,6th of October
+1936,Ahmed Hassan,Bronze,Male,25-34,Tanta
+1937,Omar Khalil,Gold,Female,35-44,Alexandria
+1938,Youssef Nasser,Bronze,Male,45-54,New Cairo
+1939,Karim Soliman,Platinum,Female,55+,Tanta
+1940,Tarek Hassan,Silver,Male,25-34,Giza
+1941,Sara Khalil,Bronze,Female,45-54,Aswan
+1942,Nour Nasser,Bronze,Male,18-24,Alexandria
+1943,Mariam Soliman,Bronze,Female,18-24,Giza
+1944,Salma Hassan,Bronze,Male,25-34,Aswan
+1945,Hoda Khalil,Bronze,Female,25-34,Alexandria
+1946,Layla Nasser,Gold,Male,45-54,6th of October
+1947,Aya Soliman,Silver,Female,25-34,Cairo
+1948,Ziad Hassan,Platinum,Male,25-34,Alexandria
+1949,Khaled Khalil,Silver,Female,25-34,6th of October
+1950,Amr Nasser,Bronze,Male,45-54,New Cairo
+1951,Dina Soliman,Gold,Female,45-54,Tanta
+1952,Ahmed Hassan,Platinum,Male,25-34,Mansoura
+1953,Omar Khalil,Bronze,Female,18-24,New Cairo
+1954,Youssef Nasser,Gold,Male,18-24,Aswan
+1955,Karim Soliman,Gold,Female,55+,6th of October
+1956,Tarek Hassan,Gold,Male,55+,Assiut
+1957,Sara Khalil,Bronze,Female,18-24,Tanta
+1958,Nour Nasser,Platinum,Male,45-54,Mansoura
+1959,Mariam Soliman,Platinum,Female,25-34,New Cairo
+1960,Salma Hassan,Silver,Male,35-44,Assiut
+1961,Hoda Khalil,Silver,Female,35-44,6th of October
+1962,Layla Nasser,Gold,Male,55+,Mansoura
+1963,Aya Soliman,Gold,Female,18-24,Mansoura
+1964,Ziad Hassan,Platinum,Male,18-24,6th of October
+1965,Khaled Khalil,Silver,Female,25-34,Assiut
+1966,Amr Nasser,Platinum,Male,55+,6th of October
+1967,Dina Soliman,Bronze,Female,25-34,New Cairo
+1968,Ahmed Hassan,Platinum,Male,18-24,Giza
+1969,Omar Khalil,Bronze,Female,35-44,Aswan
+1970,Youssef Nasser,Silver,Male,25-34,Aswan
+1971,Karim Soliman,Platinum,Female,45-54,Aswan
+1972,Tarek Hassan,Bronze,Male,18-24,Giza
+1973,Sara Khalil,Bronze,Female,45-54,Cairo
+1974,Nour Nasser,Gold,Male,55+,Aswan
+1975,Mariam Soliman,Silver,Female,18-24,Alexandria
+1976,Salma Hassan,Gold,Male,45-54,New Cairo
+1977,Hoda Khalil,Gold,Female,35-44,Cairo
+1978,Layla Nasser,Platinum,Male,35-44,Cairo
+1979,Aya Soliman,Platinum,Female,45-54,Assiut
+1980,Ziad Hassan,Bronze,Male,18-24,Mansoura
+1981,Khaled Khalil,Bronze,Female,35-44,Tanta
+1982,Amr Nasser,Bronze,Male,18-24,6th of October
+1983,Dina Soliman,Gold,Female,25-34,6th of October
+1984,Ahmed Hassan,Bronze,Male,18-24,Alexandria
+1985,Omar Khalil,Gold,Female,35-44,Giza
+1986,Youssef Nasser,Platinum,Male,25-34,Alexandria
+1987,Karim Soliman,Platinum,Female,55+,Giza
+1988,Tarek Hassan,Gold,Male,18-24,Mansoura
+1989,Sara Khalil,Gold,Female,18-24,Aswan
+1990,Nour Nasser,Silver,Male,18-24,Mansoura
+1991,Mariam Soliman,Bronze,Female,35-44,Alexandria
+1992,Salma Hassan,Gold,Male,55+,Cairo
+1993,Hoda Khalil,Silver,Female,45-54,Mansoura
+1994,Layla Nasser,Platinum,Male,25-34,Aswan
+1995,Aya Soliman,Platinum,Female,55+,New Cairo
+1996,Ziad Hassan,Bronze,Male,18-24,Cairo
+1997,Khaled Khalil,Bronze,Female,25-34,Tanta
+1998,Amr Nasser,Silver,Male,25-34,Giza
+1999,Dina Soliman,Bronze,Female,35-44,Tanta
+2000,Ahmed Hassan,Bronze,Male,25-34,6th of October

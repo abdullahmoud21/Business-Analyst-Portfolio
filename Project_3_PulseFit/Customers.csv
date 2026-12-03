@@ -1,0 +1,801 @@
+CustomerID,CustomerName,City,AcquisitionChannel,AgeGroup
+SUB-1001,"Marwan Sami",New Cairo,"Corporate Partnership",25-34
+SUB-1002,"Moustafa Zaki",Giza,"Referral",18-24
+SUB-1003,"Nour Farouk",New Cairo,"Corporate Partnership",25-34
+SUB-1004,"Salma Ghanem",Cairo,"Corporate Partnership",35-44
+SUB-1005,"Nour Sami",Giza,"Organic Search",25-34
+SUB-1006,"Mariam Mansour",Maadi,"TikTok Ads",18-24
+SUB-1007,"Farah Mansour",New Cairo,"Instagram Ads",35-44
+SUB-1008,"Omar Khalil",Sheikh Zayed,"Instagram Ads",25-34
+SUB-1009,"Ahmed Radwan",Alexandria,"Organic Search",25-34
+SUB-1010,"Rana Afifi",Giza,"Instagram Ads",18-24
+SUB-1011,"Nadine Farouk",Alexandria,"Organic Search",35-44
+SUB-1012,"Sara Mansour",Cairo,"TikTok Ads",18-24
+SUB-1013,"Youssef Sami",Alexandria,"Instagram Ads",35-44
+SUB-1014,"Youssef Farouk",Sheikh Zayed,"TikTok Ads",18-24
+SUB-1015,"Karim Badawy",Sheikh Zayed,"Organic Search",35-44
+SUB-1016,"Moustafa Mansour",Alexandria,"Instagram Ads",25-34
+SUB-1017,"Youssef Ghanem",Giza,"Organic Search",45+
+SUB-1018,"Salma Zaki",Giza,"Organic Search",18-24
+SUB-1019,"Sara Soliman",New Cairo,"Corporate Partnership",25-34
+SUB-1020,"Sara Radwan",Cairo,"TikTok Ads",18-24
+SUB-1021,"Hoda Farouk",Cairo,"Instagram Ads",35-44
+SUB-1022,"Mariam Fouad",Giza,"Corporate Partnership",45+
+SUB-1023,"Dina Ali",Sheikh Zayed,"Referral",45+
+SUB-1024,"Sara Sami",Cairo,"TikTok Ads",18-24
+SUB-1025,"Karim Badawy",Sheikh Zayed,"Referral",45+
+SUB-1026,"Ahmed Afifi",New Cairo,"Instagram Ads",35-44
+SUB-1027,"Nour Afifi",Cairo,"Instagram Ads",45+
+SUB-1028,"Rana Ali",Alexandria,"Referral",18-24
+SUB-1029,"Mariam Badawy",Cairo,"Corporate Partnership",25-34
+SUB-1030,"Hoda Badawy",Maadi,"Organic Search",25-34
+SUB-1031,"Rana Mansour",Sheikh Zayed,"Corporate Partnership",45+
+SUB-1032,"Sherif Soliman",New Cairo,"Corporate Partnership",35-44
+SUB-1033,"Fatma Kamel",Maadi,"Corporate Partnership",35-44
+SUB-1034,"Omar Zaki",Sheikh Zayed,"Corporate Partnership",35-44
+SUB-1035,"Ahmed Kamel",Sheikh Zayed,"TikTok Ads",18-24
+SUB-1036,"Moustafa Radwan",Sheikh Zayed,"Instagram Ads",45+
+SUB-1037,"Sherif El-Sayed",Maadi,"Organic Search",25-34
+SUB-1038,"Aya Badawy",Maadi,"Referral",18-24
+SUB-1039,"Ziad Soliman",Maadi,"Referral",45+
+SUB-1040,"Ahmed Ghanem",Cairo,"Corporate Partnership",25-34
+SUB-1041,"Sherif Zaki",Cairo,"Organic Search",25-34
+SUB-1042,"Hesham Radwan",Maadi,"Organic Search",25-34
+SUB-1043,"Nour Ali",Cairo,"Instagram Ads",45+
+SUB-1044,"Moustafa Farouk",Maadi,"Organic Search",25-34
+SUB-1045,"Aya Soliman",New Cairo,"Organic Search",35-44
+SUB-1046,"Nour Ibrahim",Sheikh Zayed,"TikTok Ads",18-24
+SUB-1047,"Moustafa Sami",Sheikh Zayed,"Corporate Partnership",35-44
+SUB-1048,"Moustafa Badawy",Alexandria,"Referral",18-24
+SUB-1049,"Youssef Radwan",Sheikh Zayed,"Organic Search",35-44
+SUB-1050,"Rana Ali",Maadi,"Corporate Partnership",25-34
+SUB-1051,"Khaled Hassan",Sheikh Zayed,"Instagram Ads",18-24
+SUB-1052,"Sara Fouad",Sheikh Zayed,"Referral",18-24
+SUB-1053,"Marwan Radwan",Maadi,"Referral",18-24
+SUB-1054,"Sara Zaki",Giza,"Referral",35-44
+SUB-1055,"Sara Ali",Alexandria,"Organic Search",25-34
+SUB-1056,"Farah Afifi",New Cairo,"Organic Search",18-24
+SUB-1057,"Nadine Afifi",Cairo,"Organic Search",35-44
+SUB-1058,"Layla Ali",New Cairo,"Referral",25-34
+SUB-1059,"Hoda Ibrahim",Giza,"Instagram Ads",18-24
+SUB-1060,"Salma Zaki",Maadi,"Referral",35-44
+SUB-1061,"Salma Radwan",Giza,"TikTok Ads",18-24
+SUB-1062,"Ahmed Khalil",Maadi,"Referral",18-24
+SUB-1063,"Salma Radwan",Cairo,"Referral",25-34
+SUB-1064,"Moustafa Kamel",New Cairo,"Organic Search",45+
+SUB-1065,"Omar Hassan",Giza,"Instagram Ads",25-34
+SUB-1066,"Ahmed Badawy",New Cairo,"Organic Search",35-44
+SUB-1067,"Sara Khalil",New Cairo,"Corporate Partnership",45+
+SUB-1068,"Ahmed Zaki",Giza,"Corporate Partnership",35-44
+SUB-1069,"Nadine Fouad",New Cairo,"Referral",18-24
+SUB-1070,"Layla Zaki",Cairo,"TikTok Ads",18-24
+SUB-1071,"Aya Ghanem",Cairo,"Referral",18-24
+SUB-1072,"Omar Fouad",Cairo,"Referral",35-44
+SUB-1073,"Amr Ghanem",New Cairo,"Organic Search",18-24
+SUB-1074,"Salma Mansour",Alexandria,"Referral",45+
+SUB-1075,"Marwan Mansour",Giza,"Referral",25-34
+SUB-1076,"Layla Mansour",Sheikh Zayed,"TikTok Ads",18-24
+SUB-1077,"Layla Hassan",Maadi,"Organic Search",35-44
+SUB-1078,"Fatma Soliman",New Cairo,"Organic Search",45+
+SUB-1079,"Amr Ibrahim",Giza,"TikTok Ads",18-24
+SUB-1080,"Omar Hassan",Maadi,"Instagram Ads",25-34
+SUB-1081,"Fatma Khalil",Giza,"Instagram Ads",35-44
+SUB-1082,"Moustafa Kamel",New Cairo,"Organic Search",45+
+SUB-1083,"Nour Ali",Cairo,"Corporate Partnership",35-44
+SUB-1084,"Karim Farouk",New Cairo,"TikTok Ads",18-24
+SUB-1085,"Sara Khalil",Giza,"Instagram Ads",18-24
+SUB-1086,"Hoda Kamel",Cairo,"Corporate Partnership",35-44
+SUB-1087,"Fatma Ali",Giza,"Referral",45+
+SUB-1088,"Salma Fouad",Maadi,"Organic Search",18-24
+SUB-1089,"Rana Radwan",Cairo,"Referral",25-34
+SUB-1090,"Youssef Nasser",Alexandria,"Instagram Ads",45+
+SUB-1091,"Khaled Ibrahim",Giza,"Organic Search",45+
+SUB-1092,"Tarek Ibrahim",Cairo,"Organic Search",45+
+SUB-1093,"Karim Ghanem",New Cairo,"Referral",45+
+SUB-1094,"Marwan Fouad",New Cairo,"Corporate Partnership",25-34
+SUB-1095,"Omar El-Sayed",Maadi,"Organic Search",45+
+SUB-1096,"Fatma Kamel",Sheikh Zayed,"Referral",35-44
+SUB-1097,"Rana Ghanem",Alexandria,"Instagram Ads",35-44
+SUB-1098,"Tarek Badawy",Giza,"TikTok Ads",35-44
+SUB-1099,"Hesham Afifi",Alexandria,"Referral",18-24
+SUB-1100,"Farah Ghanem",Cairo,"Corporate Partnership",25-34
+SUB-1101,"Hoda Ghanem",Maadi,"Organic Search",25-34
+SUB-1102,"Sherif Khalil",Cairo,"Referral",18-24
+SUB-1103,"Salma Khalil",Sheikh Zayed,"Instagram Ads",25-34
+SUB-1104,"Moustafa Ali",Cairo,"Organic Search",35-44
+SUB-1105,"Tarek Radwan",Alexandria,"Organic Search",35-44
+SUB-1106,"Ziad Sami",Alexandria,"Referral",18-24
+SUB-1107,"Mariam Zaki",Alexandria,"Organic Search",25-34
+SUB-1108,"Layla Kamel",Maadi,"Referral",18-24
+SUB-1109,"Amr Radwan",Giza,"Instagram Ads",25-34
+SUB-1110,"Omar Ibrahim",Maadi,"Organic Search",35-44
+SUB-1111,"Sherif Afifi",Sheikh Zayed,"Instagram Ads",45+
+SUB-1112,"Ahmed Kamel",Sheikh Zayed,"Corporate Partnership",25-34
+SUB-1113,"Nadine Zaki",Cairo,"Referral",45+
+SUB-1114,"Rana Ali",Maadi,"Referral",35-44
+SUB-1115,"Nadine Kamel",Cairo,"TikTok Ads",45+
+SUB-1116,"Farah Badawy",New Cairo,"Referral",45+
+SUB-1117,"Omar Sami",Maadi,"Corporate Partnership",25-34
+SUB-1118,"Fatma Mansour",Cairo,"Organic Search",35-44
+SUB-1119,"Amr Kamel",Sheikh Zayed,"Referral",18-24
+SUB-1120,"Hesham Zaki",Sheikh Zayed,"Corporate Partnership",35-44
+SUB-1121,"Marwan Badawy",Giza,"Organic Search",35-44
+SUB-1122,"Aya Mansour",Cairo,"Corporate Partnership",35-44
+SUB-1123,"Ahmed Ali",Alexandria,"Referral",25-34
+SUB-1124,"Marwan Radwan",New Cairo,"Instagram Ads",18-24
+SUB-1125,"Sara Ali",Sheikh Zayed,"Corporate Partnership",25-34
+SUB-1126,"Marwan El-Sayed",Sheikh Zayed,"Instagram Ads",18-24
+SUB-1127,"Aya El-Sayed",Cairo,"Organic Search",18-24
+SUB-1128,"Youssef Zaki",Giza,"Referral",35-44
+SUB-1129,"Marwan Farouk",Cairo,"Organic Search",25-34
+SUB-1130,"Youssef Kamel",Maadi,"Instagram Ads",35-44
+SUB-1131,"Aya Kamel",Giza,"Referral",25-34
+SUB-1132,"Dina Farouk",Sheikh Zayed,"Instagram Ads",25-34
+SUB-1133,"Salma Mansour",Sheikh Zayed,"TikTok Ads",18-24
+SUB-1134,"Rana El-Sayed",Giza,"Organic Search",35-44
+SUB-1135,"Rana Nasser",New Cairo,"TikTok Ads",35-44
+SUB-1136,"Sherif Zaki",Sheikh Zayed,"Organic Search",25-34
+SUB-1137,"Layla Hassan",Giza,"TikTok Ads",18-24
+SUB-1138,"Nadine Afifi",New Cairo,"Referral",25-34
+SUB-1139,"Nadine Ali",Cairo,"Instagram Ads",45+
+SUB-1140,"Dina Ali",New Cairo,"Instagram Ads",45+
+SUB-1141,"Sherif Afifi",Sheikh Zayed,"Referral",18-24
+SUB-1142,"Moustafa Afifi",Cairo,"TikTok Ads",25-34
+SUB-1143,"Rana Badawy",New Cairo,"TikTok Ads",18-24
+SUB-1144,"Salma Ibrahim",Sheikh Zayed,"Organic Search",18-24
+SUB-1145,"Ahmed Ali",Sheikh Zayed,"Organic Search",25-34
+SUB-1146,"Nadine Mansour",New Cairo,"Organic Search",35-44
+SUB-1147,"Tarek Ibrahim",Alexandria,"Corporate Partnership",25-34
+SUB-1148,"Rana Farouk",New Cairo,"Referral",25-34
+SUB-1149,"Layla Nasser",Giza,"Corporate Partnership",25-34
+SUB-1150,"Youssef Zaki",Sheikh Zayed,"Instagram Ads",18-24
+SUB-1151,"Salma Soliman",New Cairo,"Corporate Partnership",25-34
+SUB-1152,"Rana Farouk",Maadi,"TikTok Ads",18-24
+SUB-1153,"Amr Ibrahim",Sheikh Zayed,"Instagram Ads",25-34
+SUB-1154,"Karim Ali",Giza,"Corporate Partnership",25-34
+SUB-1155,"Nadine El-Sayed",Alexandria,"Referral",45+
+SUB-1156,"Nour Ali",New Cairo,"Organic Search",25-34
+SUB-1157,"Ziad Radwan",Maadi,"Corporate Partnership",25-34
+SUB-1158,"Rana Khalil",Alexandria,"TikTok Ads",25-34
+SUB-1159,"Karim Hassan",Cairo,"Corporate Partnership",35-44
+SUB-1160,"Fatma Radwan",Sheikh Zayed,"Referral",35-44
+SUB-1161,"Sherif Ibrahim",Giza,"Corporate Partnership",18-24
+SUB-1162,"Ziad Soliman",New Cairo,"Instagram Ads",35-44
+SUB-1163,"Aya Ibrahim",Sheikh Zayed,"Referral",25-34
+SUB-1164,"Tarek Farouk",Giza,"Corporate Partnership",35-44
+SUB-1165,"Hesham Farouk",Giza,"Instagram Ads",18-24
+SUB-1166,"Sara Ghanem",Alexandria,"Instagram Ads",25-34
+SUB-1167,"Nour Ghanem",Cairo,"Organic Search",25-34
+SUB-1168,"Ahmed Ali",Alexandria,"Referral",45+
+SUB-1169,"Moustafa Soliman",Alexandria,"Instagram Ads",35-44
+SUB-1170,"Fatma Zaki",Maadi,"TikTok Ads",18-24
+SUB-1171,"Khaled Sami",New Cairo,"Corporate Partnership",35-44
+SUB-1172,"Ahmed Mansour",Sheikh Zayed,"Organic Search",45+
+SUB-1173,"Ziad Ghanem",Giza,"Corporate Partnership",35-44
+SUB-1174,"Layla Zaki",Alexandria,"Organic Search",35-44
+SUB-1175,"Nadine Fouad",Giza,"Referral",18-24
+SUB-1176,"Hesham Afifi",Giza,"TikTok Ads",45+
+SUB-1177,"Omar Ghanem",Alexandria,"Organic Search",35-44
+SUB-1178,"Fatma Ghanem",Sheikh Zayed,"Corporate Partnership",35-44
+SUB-1179,"Youssef Sami",Maadi,"Instagram Ads",35-44
+SUB-1180,"Rana Badawy",Cairo,"Instagram Ads",25-34
+SUB-1181,"Karim Kamel",Cairo,"Organic Search",45+
+SUB-1182,"Hoda Soliman",Sheikh Zayed,"Instagram Ads",45+
+SUB-1183,"Ziad Fouad",Cairo,"TikTok Ads",18-24
+SUB-1184,"Marwan Khalil",Maadi,"Referral",45+
+SUB-1185,"Moustafa Farouk",Cairo,"Organic Search",18-24
+SUB-1186,"Nadine El-Sayed",Giza,"Instagram Ads",45+
+SUB-1187,"Aya Ghanem",Cairo,"Referral",35-44
+SUB-1188,"Rana Khalil",Cairo,"Corporate Partnership",35-44
+SUB-1189,"Ziad Ali",Giza,"TikTok Ads",18-24
+SUB-1190,"Rana Fouad",Sheikh Zayed,"TikTok Ads",35-44
+SUB-1191,"Salma Kamel",Alexandria,"Instagram Ads",35-44
+SUB-1192,"Youssef Ghanem",Giza,"Referral",45+
+SUB-1193,"Hesham Zaki",Maadi,"TikTok Ads",25-34
+SUB-1194,"Ziad Zaki",Giza,"Referral",35-44
+SUB-1195,"Mariam Soliman",Sheikh Zayed,"Organic Search",18-24
+SUB-1196,"Salma Radwan",Alexandria,"TikTok Ads",18-24
+SUB-1197,"Farah Ali",Sheikh Zayed,"Corporate Partnership",35-44
+SUB-1198,"Mariam Zaki",Cairo,"Referral",45+
+SUB-1199,"Youssef Mansour",Giza,"Organic Search",18-24
+SUB-1200,"Ahmed Nasser",New Cairo,"Organic Search",35-44
+SUB-1201,"Ahmed Ghanem",New Cairo,"Referral",25-34
+SUB-1202,"Nour Khalil",New Cairo,"TikTok Ads",18-24
+SUB-1203,"Ziad Hassan",Sheikh Zayed,"Instagram Ads",18-24
+SUB-1204,"Youssef Ibrahim",Cairo,"Organic Search",45+
+SUB-1205,"Karim Hassan",Giza,"Instagram Ads",35-44
+SUB-1206,"Layla Ali",New Cairo,"Referral",25-34
+SUB-1207,"Karim El-Sayed",Sheikh Zayed,"TikTok Ads",18-24
+SUB-1208,"Hoda Hassan",New Cairo,"Corporate Partnership",25-34
+SUB-1209,"Aya Ghanem",Alexandria,"Corporate Partnership",25-34
+SUB-1210,"Dina Afifi",Giza,"Referral",25-34
+SUB-1211,"Ahmed Ali",Cairo,"Instagram Ads",25-34
+SUB-1212,"Hoda Ibrahim",Alexandria,"Organic Search",18-24
+SUB-1213,"Layla El-Sayed",Alexandria,"Corporate Partnership",25-34
+SUB-1214,"Nadine Nasser",Giza,"TikTok Ads",18-24
+SUB-1215,"Layla Hassan",Sheikh Zayed,"Corporate Partnership",25-34
+SUB-1216,"Aya Fouad",Sheikh Zayed,"Organic Search",35-44
+SUB-1217,"Youssef Mansour",New Cairo,"TikTok Ads",18-24
+SUB-1218,"Mariam Afifi",Giza,"Instagram Ads",45+
+SUB-1219,"Tarek Kamel",Maadi,"Instagram Ads",45+
+SUB-1220,"Ziad Badawy",New Cairo,"Corporate Partnership",35-44
+SUB-1221,"Youssef Zaki",Giza,"Organic Search",45+
+SUB-1222,"Marwan Ali",Maadi,"Corporate Partnership",35-44
+SUB-1223,"Mariam Ghanem",New Cairo,"Corporate Partnership",35-44
+SUB-1224,"Marwan Hassan",New Cairo,"Referral",35-44
+SUB-1225,"Layla Mansour",Maadi,"TikTok Ads",18-24
+SUB-1226,"Fatma Afifi",Alexandria,"Instagram Ads",35-44
+SUB-1227,"Dina Badawy",New Cairo,"Instagram Ads",45+
+SUB-1228,"Amr Badawy",Giza,"Organic Search",45+
+SUB-1229,"Youssef Soliman",Cairo,"Organic Search",45+
+SUB-1230,"Mariam Kamel",Giza,"Instagram Ads",35-44
+SUB-1231,"Hoda Fouad",Giza,"Instagram Ads",25-34
+SUB-1232,"Nour El-Sayed",Sheikh Zayed,"Corporate Partnership",35-44
+SUB-1233,"Karim El-Sayed",Alexandria,"Referral",25-34
+SUB-1234,"Rana Khalil",Cairo,"Organic Search",25-34
+SUB-1235,"Aya El-Sayed",Sheikh Zayed,"Organic Search",25-34
+SUB-1236,"Karim Farouk",Maadi,"Referral",35-44
+SUB-1237,"Youssef Zaki",Cairo,"Instagram Ads",35-44
+SUB-1238,"Nour Fouad",Giza,"Referral",25-34
+SUB-1239,"Mariam Sami",Maadi,"Instagram Ads",35-44
+SUB-1240,"Salma Farouk",Giza,"Instagram Ads",35-44
+SUB-1241,"Salma El-Sayed",Maadi,"Organic Search",35-44
+SUB-1242,"Dina Zaki",Maadi,"Corporate Partnership",35-44
+SUB-1243,"Tarek Nasser",Sheikh Zayed,"Instagram Ads",35-44
+SUB-1244,"Khaled Kamel",Maadi,"Instagram Ads",35-44
+SUB-1245,"Fatma Nasser",Maadi,"Organic Search",25-34
+SUB-1246,"Aya Khalil",Sheikh Zayed,"Referral",35-44
+SUB-1247,"Omar Badawy",Alexandria,"Corporate Partnership",25-34
+SUB-1248,"Layla Kamel",Maadi,"TikTok Ads",25-34
+SUB-1249,"Nadine Fouad",New Cairo,"Referral",18-24
+SUB-1250,"Farah Ghanem",Giza,"Corporate Partnership",35-44
+SUB-1251,"Hesham Zaki",Cairo,"Referral",35-44
+SUB-1252,"Hoda Hassan",Sheikh Zayed,"Organic Search",25-34
+SUB-1253,"Nadine Fouad",Maadi,"Corporate Partnership",45+
+SUB-1254,"Omar Sami",Cairo,"Instagram Ads",25-34
+SUB-1255,"Farah Khalil",New Cairo,"Referral",45+
+SUB-1256,"Sherif Nasser",Sheikh Zayed,"Instagram Ads",25-34
+SUB-1257,"Khaled Ibrahim",Giza,"TikTok Ads",18-24
+SUB-1258,"Mariam Sami",Alexandria,"Instagram Ads",45+
+SUB-1259,"Khaled Ibrahim",Alexandria,"Corporate Partnership",35-44
+SUB-1260,"Marwan Ali",Maadi,"Corporate Partnership",35-44
+SUB-1261,"Dina Soliman",Alexandria,"Corporate Partnership",35-44
+SUB-1262,"Hoda Radwan",Sheikh Zayed,"Organic Search",45+
+SUB-1263,"Hoda Sami",Sheikh Zayed,"Instagram Ads",35-44
+SUB-1264,"Marwan Badawy",Maadi,"Referral",18-24
+SUB-1265,"Rana Hassan",Cairo,"Instagram Ads",18-24
+SUB-1266,"Marwan Kamel",Maadi,"Corporate Partnership",25-34
+SUB-1267,"Hoda Mansour",New Cairo,"Instagram Ads",45+
+SUB-1268,"Nadine Kamel",Sheikh Zayed,"TikTok Ads",18-24
+SUB-1269,"Sara Farouk",Giza,"Instagram Ads",18-24
+SUB-1270,"Nadine Khalil",Sheikh Zayed,"Corporate Partnership",25-34
+SUB-1271,"Aya Afifi",Cairo,"Organic Search",25-34
+SUB-1272,"Ziad El-Sayed",Giza,"Corporate Partnership",35-44
+SUB-1273,"Salma Badawy",Alexandria,"Instagram Ads",18-24
+SUB-1274,"Sara Badawy",Giza,"Referral",18-24
+SUB-1275,"Aya Badawy",Maadi,"TikTok Ads",45+
+SUB-1276,"Nadine Fouad",New Cairo,"Instagram Ads",18-24
+SUB-1277,"Sherif Ibrahim",Alexandria,"Organic Search",35-44
+SUB-1278,"Fatma Soliman",Cairo,"Instagram Ads",35-44
+SUB-1279,"Nour Afifi",Giza,"TikTok Ads",35-44
+SUB-1280,"Youssef Khalil",Alexandria,"Referral",18-24
+SUB-1281,"Rana Kamel",New Cairo,"Referral",25-34
+SUB-1282,"Moustafa Fouad",Alexandria,"Instagram Ads",45+
+SUB-1283,"Aya Radwan",New Cairo,"Corporate Partnership",35-44
+SUB-1284,"Ahmed Ghanem",Cairo,"TikTok Ads",18-24
+SUB-1285,"Marwan Farouk",New Cairo,"Referral",35-44
+SUB-1286,"Hoda Sami",Maadi,"Referral",45+
+SUB-1287,"Sherif Sami",Maadi,"Corporate Partnership",25-34
+SUB-1288,"Ziad El-Sayed",New Cairo,"Referral",45+
+SUB-1289,"Tarek Kamel",Cairo,"TikTok Ads",18-24
+SUB-1290,"Omar Ibrahim",Cairo,"Referral",35-44
+SUB-1291,"Karim Sami",Alexandria,"Instagram Ads",45+
+SUB-1292,"Amr Nasser",Alexandria,"Referral",45+
+SUB-1293,"Youssef Radwan",Giza,"Organic Search",25-34
+SUB-1294,"Omar Khalil",Sheikh Zayed,"Instagram Ads",45+
+SUB-1295,"Ziad Zaki",Maadi,"Instagram Ads",18-24
+SUB-1296,"Dina Afifi",New Cairo,"Instagram Ads",45+
+SUB-1297,"Hesham Ali",Alexandria,"Referral",25-34
+SUB-1298,"Rana Farouk",New Cairo,"Instagram Ads",25-34
+SUB-1299,"Omar Ali",Giza,"Referral",25-34
+SUB-1300,"Aya Soliman",New Cairo,"Referral",35-44
+SUB-1301,"Moustafa Nasser",Alexandria,"Instagram Ads",45+
+SUB-1302,"Salma Ibrahim",Maadi,"Instagram Ads",25-34
+SUB-1303,"Hesham Ibrahim",New Cairo,"Referral",18-24
+SUB-1304,"Hoda Soliman",Alexandria,"Referral",35-44
+SUB-1305,"Khaled Ali",Alexandria,"Organic Search",18-24
+SUB-1306,"Rana Badawy",Giza,"Corporate Partnership",35-44
+SUB-1307,"Layla Nasser",New Cairo,"Organic Search",25-34
+SUB-1308,"Dina Afifi",Maadi,"Instagram Ads",18-24
+SUB-1309,"Dina Soliman",Alexandria,"Referral",18-24
+SUB-1310,"Youssef Radwan",Cairo,"TikTok Ads",18-24
+SUB-1311,"Salma Soliman",New Cairo,"Referral",35-44
+SUB-1312,"Marwan Farouk",Alexandria,"TikTok Ads",18-24
+SUB-1313,"Ziad Soliman",Maadi,"TikTok Ads",18-24
+SUB-1314,"Marwan Ali",New Cairo,"Instagram Ads",35-44
+SUB-1315,"Khaled Afifi",Alexandria,"Corporate Partnership",35-44
+SUB-1316,"Farah Hassan",New Cairo,"Corporate Partnership",18-24
+SUB-1317,"Moustafa Hassan",Alexandria,"Corporate Partnership",35-44
+SUB-1318,"Farah Farouk",Giza,"TikTok Ads",18-24
+SUB-1319,"Sherif Sami",Alexandria,"Organic Search",25-34
+SUB-1320,"Hesham Ali",Giza,"Organic Search",18-24
+SUB-1321,"Amr Zaki",Giza,"Organic Search",18-24
+SUB-1322,"Amr Afifi",Alexandria,"TikTok Ads",18-24
+SUB-1323,"Dina Ghanem",Sheikh Zayed,"Referral",35-44
+SUB-1324,"Omar Radwan",Giza,"Organic Search",18-24
+SUB-1325,"Marwan Soliman",Sheikh Zayed,"Instagram Ads",25-34
+SUB-1326,"Ziad Ibrahim",Giza,"Referral",25-34
+SUB-1327,"Ziad Radwan",Maadi,"Organic Search",25-34
+SUB-1328,"Moustafa El-Sayed",Giza,"Instagram Ads",35-44
+SUB-1329,"Marwan Badawy",Sheikh Zayed,"Organic Search",18-24
+SUB-1330,"Omar Radwan",Alexandria,"Organic Search",35-44
+SUB-1331,"Nadine Khalil",Giza,"Instagram Ads",35-44
+SUB-1332,"Omar Afifi",Giza,"Instagram Ads",18-24
+SUB-1333,"Mariam Nasser",Sheikh Zayed,"Organic Search",18-24
+SUB-1334,"Farah Fouad",Giza,"Corporate Partnership",35-44
+SUB-1335,"Hesham Khalil",Maadi,"Referral",25-34
+SUB-1336,"Layla El-Sayed",New Cairo,"TikTok Ads",18-24
+SUB-1337,"Marwan Zaki",Maadi,"Organic Search",45+
+SUB-1338,"Sara Afifi",Maadi,"TikTok Ads",18-24
+SUB-1339,"Marwan Khalil",Giza,"Instagram Ads",45+
+SUB-1340,"Khaled Nasser",New Cairo,"Instagram Ads",25-34
+SUB-1341,"Karim El-Sayed",Cairo,"Instagram Ads",45+
+SUB-1342,"Marwan Soliman",Maadi,"TikTok Ads",18-24
+SUB-1343,"Nadine Afifi",Alexandria,"Corporate Partnership",35-44
+SUB-1344,"Farah Zaki",Cairo,"Referral",18-24
+SUB-1345,"Ahmed Farouk",Cairo,"Corporate Partnership",25-34
+SUB-1346,"Marwan Soliman",New Cairo,"TikTok Ads",18-24
+SUB-1347,"Salma Khalil",Giza,"Instagram Ads",45+
+SUB-1348,"Ahmed Ibrahim",Sheikh Zayed,"Instagram Ads",18-24
+SUB-1349,"Farah Ibrahim",Sheikh Zayed,"Referral",25-34
+SUB-1350,"Layla Mansour",Sheikh Zayed,"Referral",18-24
+SUB-1351,"Youssef Ibrahim",Maadi,"Referral",35-44
+SUB-1352,"Sherif Soliman",Alexandria,"Referral",45+
+SUB-1353,"Mariam Afifi",Cairo,"Corporate Partnership",25-34
+SUB-1354,"Dina Hassan",Cairo,"TikTok Ads",18-24
+SUB-1355,"Omar Mansour",Alexandria,"Referral",35-44
+SUB-1356,"Hesham Badawy",Alexandria,"Corporate Partnership",35-44
+SUB-1357,"Ahmed Zaki",Maadi,"Corporate Partnership",35-44
+SUB-1358,"Layla Sami",Maadi,"TikTok Ads",18-24
+SUB-1359,"Aya Badawy",Cairo,"Instagram Ads",35-44
+SUB-1360,"Nour Nasser",Sheikh Zayed,"Instagram Ads",45+
+SUB-1361,"Layla Mansour",Maadi,"Referral",35-44
+SUB-1362,"Dina Hassan",Giza,"Instagram Ads",35-44
+SUB-1363,"Tarek Zaki",Giza,"Referral",35-44
+SUB-1364,"Layla Mansour",Cairo,"Organic Search",35-44
+SUB-1365,"Hesham Sami",Maadi,"Organic Search",25-34
+SUB-1366,"Khaled Ali",Sheikh Zayed,"Referral",18-24
+SUB-1367,"Hoda Soliman",Maadi,"TikTok Ads",45+
+SUB-1368,"Rana El-Sayed",Cairo,"TikTok Ads",18-24
+SUB-1369,"Sherif Soliman",Alexandria,"TikTok Ads",18-24
+SUB-1370,"Sara Farouk",Sheikh Zayed,"TikTok Ads",18-24
+SUB-1371,"Ziad Ali",New Cairo,"Corporate Partnership",35-44
+SUB-1372,"Hoda Ali",Giza,"Instagram Ads",35-44
+SUB-1373,"Mariam Radwan",Sheikh Zayed,"TikTok Ads",25-34
+SUB-1374,"Fatma Sami",Giza,"Organic Search",18-24
+SUB-1375,"Rana Sami",Alexandria,"Referral",35-44
+SUB-1376,"Layla Nasser",Giza,"Corporate Partnership",25-34
+SUB-1377,"Layla Ibrahim",New Cairo,"Instagram Ads",45+
+SUB-1378,"Ahmed Zaki",Cairo,"Corporate Partnership",35-44
+SUB-1379,"Ahmed Hassan",Alexandria,"Referral",25-34
+SUB-1380,"Sara Radwan",Maadi,"Referral",45+
+SUB-1381,"Aya Radwan",Maadi,"Organic Search",35-44
+SUB-1382,"Farah Khalil",New Cairo,"Organic Search",45+
+SUB-1383,"Farah Mansour",Maadi,"Organic Search",25-34
+SUB-1384,"Hoda Nasser",Sheikh Zayed,"Instagram Ads",45+
+SUB-1385,"Amr Sami",Sheikh Zayed,"Organic Search",25-34
+SUB-1386,"Marwan Mansour",Sheikh Zayed,"Referral",18-24
+SUB-1387,"Fatma Zaki",Maadi,"Instagram Ads",45+
+SUB-1388,"Marwan Fouad",Alexandria,"Organic Search",18-24
+SUB-1389,"Fatma Sami",Cairo,"Organic Search",35-44
+SUB-1390,"Omar Mansour",Sheikh Zayed,"Instagram Ads",18-24
+SUB-1391,"Omar Nasser",Cairo,"Corporate Partnership",35-44
+SUB-1392,"Sara Hassan",Alexandria,"Organic Search",45+
+SUB-1393,"Marwan Ibrahim",Giza,"Referral",35-44
+SUB-1394,"Sherif Ibrahim",New Cairo,"Organic Search",35-44
+SUB-1395,"Salma Afifi",New Cairo,"Referral",18-24
+SUB-1396,"Hesham Ibrahim",Cairo,"Instagram Ads",35-44
+SUB-1397,"Youssef Ibrahim",New Cairo,"Instagram Ads",45+
+SUB-1398,"Sara Kamel",New Cairo,"TikTok Ads",18-24
+SUB-1399,"Mariam Ibrahim",Alexandria,"Organic Search",35-44
+SUB-1400,"Moustafa Nasser",Sheikh Zayed,"Organic Search",25-34
+SUB-1401,"Sara Hassan",New Cairo,"Instagram Ads",18-24
+SUB-1402,"Hoda Ali",New Cairo,"Organic Search",35-44
+SUB-1403,"Farah Soliman",Cairo,"Instagram Ads",35-44
+SUB-1404,"Sara Afifi",Sheikh Zayed,"Organic Search",35-44
+SUB-1405,"Moustafa Hassan",Sheikh Zayed,"Instagram Ads",18-24
+SUB-1406,"Sherif Sami",Giza,"Referral",45+
+SUB-1407,"Hoda Nasser",Giza,"Organic Search",35-44
+SUB-1408,"Khaled Sami",New Cairo,"Corporate Partnership",25-34
+SUB-1409,"Farah Ibrahim",Maadi,"Referral",25-34
+SUB-1410,"Khaled Badawy",Alexandria,"Corporate Partnership",18-24
+SUB-1411,"Nadine Ibrahim",New Cairo,"TikTok Ads",18-24
+SUB-1412,"Hoda Ibrahim",New Cairo,"TikTok Ads",25-34
+SUB-1413,"Farah Nasser",Alexandria,"Referral",25-34
+SUB-1414,"Aya Badawy",Giza,"Organic Search",25-34
+SUB-1415,"Layla Hassan",Cairo,"Instagram Ads",25-34
+SUB-1416,"Aya Ali",Alexandria,"Referral",45+
+SUB-1417,"Amr Nasser",Cairo,"Referral",45+
+SUB-1418,"Sherif Zaki",Giza,"TikTok Ads",35-44
+SUB-1419,"Hesham Nasser",Sheikh Zayed,"Referral",35-44
+SUB-1420,"Dina Kamel",Alexandria,"Instagram Ads",45+
+SUB-1421,"Sara Hassan",Cairo,"Instagram Ads",18-24
+SUB-1422,"Farah Sami",Cairo,"TikTok Ads",18-24
+SUB-1423,"Salma Radwan",Maadi,"Organic Search",25-34
+SUB-1424,"Fatma Ali",New Cairo,"Referral",35-44
+SUB-1425,"Nour Radwan",Giza,"Corporate Partnership",25-34
+SUB-1426,"Karim Kamel",New Cairo,"Instagram Ads",18-24
+SUB-1427,"Aya Sami",Cairo,"Referral",25-34
+SUB-1428,"Salma El-Sayed",Giza,"TikTok Ads",18-24
+SUB-1429,"Rana Mansour",Sheikh Zayed,"Organic Search",45+
+SUB-1430,"Khaled Badawy",Sheikh Zayed,"Instagram Ads",35-44
+SUB-1431,"Ahmed Afifi",Giza,"Organic Search",18-24
+SUB-1432,"Moustafa Khalil",Alexandria,"Corporate Partnership",25-34
+SUB-1433,"Moustafa Farouk",Cairo,"Referral",18-24
+SUB-1434,"Ziad Ali",Giza,"TikTok Ads",18-24
+SUB-1435,"Tarek Hassan",Alexandria,"Instagram Ads",25-34
+SUB-1436,"Omar Zaki",Maadi,"Instagram Ads",35-44
+SUB-1437,"Aya Khalil",Sheikh Zayed,"Instagram Ads",45+
+SUB-1438,"Sara Farouk",Sheikh Zayed,"TikTok Ads",18-24
+SUB-1439,"Amr Fouad",Cairo,"Corporate Partnership",35-44
+SUB-1440,"Ahmed Zaki",Giza,"TikTok Ads",18-24
+SUB-1441,"Farah Sami",New Cairo,"Instagram Ads",35-44
+SUB-1442,"Sara Fouad",Cairo,"Organic Search",18-24
+SUB-1443,"Karim Badawy",Alexandria,"Organic Search",45+
+SUB-1444,"Rana Mansour",New Cairo,"TikTok Ads",18-24
+SUB-1445,"Sara Fouad",Giza,"Referral",18-24
+SUB-1446,"Nour Zaki",Cairo,"Referral",45+
+SUB-1447,"Hoda Farouk",Giza,"Corporate Partnership",35-44
+SUB-1448,"Ahmed Kamel",Alexandria,"Instagram Ads",35-44
+SUB-1449,"Dina Kamel",Cairo,"TikTok Ads",35-44
+SUB-1450,"Amr El-Sayed",Alexandria,"Referral",45+
+SUB-1451,"Salma Kamel",Sheikh Zayed,"Referral",35-44
+SUB-1452,"Karim Sami",Sheikh Zayed,"TikTok Ads",18-24
+SUB-1453,"Fatma El-Sayed",Giza,"Referral",25-34
+SUB-1454,"Hesham Soliman",Maadi,"Referral",25-34
+SUB-1455,"Khaled Afifi",Maadi,"Instagram Ads",18-24
+SUB-1456,"Hesham Farouk",Alexandria,"Instagram Ads",25-34
+SUB-1457,"Sherif Zaki",Cairo,"Referral",35-44
+SUB-1458,"Karim Khalil",New Cairo,"Organic Search",45+
+SUB-1459,"Amr Khalil",New Cairo,"TikTok Ads",18-24
+SUB-1460,"Fatma Ibrahim",Cairo,"Referral",45+
+SUB-1461,"Ahmed Hassan",Sheikh Zayed,"Referral",35-44
+SUB-1462,"Dina Khalil",Sheikh Zayed,"Instagram Ads",18-24
+SUB-1463,"Hoda Nasser",Giza,"Corporate Partnership",25-34
+SUB-1464,"Amr El-Sayed",Sheikh Zayed,"Organic Search",45+
+SUB-1465,"Mariam Sami",Alexandria,"Referral",25-34
+SUB-1466,"Sherif Mansour",New Cairo,"Instagram Ads",18-24
+SUB-1467,"Tarek Zaki",Giza,"Organic Search",25-34
+SUB-1468,"Layla Badawy",Cairo,"Corporate Partnership",25-34
+SUB-1469,"Farah Ibrahim",Cairo,"Referral",25-34
+SUB-1470,"Hesham Nasser",Giza,"Organic Search",35-44
+SUB-1471,"Farah Afifi",Alexandria,"Instagram Ads",45+
+SUB-1472,"Ahmed Ibrahim",Maadi,"Corporate Partnership",18-24
+SUB-1473,"Aya Fouad",Sheikh Zayed,"TikTok Ads",45+
+SUB-1474,"Layla Soliman",Alexandria,"TikTok Ads",18-24
+SUB-1475,"Omar Khalil",New Cairo,"Organic Search",25-34
+SUB-1476,"Karim Farouk",Cairo,"Instagram Ads",18-24
+SUB-1477,"Ziad Radwan",Cairo,"Instagram Ads",18-24
+SUB-1478,"Youssef Soliman",Cairo,"Organic Search",25-34
+SUB-1479,"Rana Radwan",Sheikh Zayed,"Corporate Partnership",35-44
+SUB-1480,"Sara Radwan",Cairo,"Instagram Ads",25-34
+SUB-1481,"Omar El-Sayed",Alexandria,"TikTok Ads",18-24
+SUB-1482,"Tarek Zaki",Giza,"Instagram Ads",18-24
+SUB-1483,"Marwan Fouad",Cairo,"Instagram Ads",45+
+SUB-1484,"Khaled Kamel",Sheikh Zayed,"Corporate Partnership",45+
+SUB-1485,"Khaled Zaki",Alexandria,"TikTok Ads",18-24
+SUB-1486,"Rana Soliman",Giza,"Organic Search",35-44
+SUB-1487,"Tarek Soliman",Maadi,"Referral",25-34
+SUB-1488,"Marwan Farouk",Sheikh Zayed,"TikTok Ads",18-24
+SUB-1489,"Ahmed Ali",Alexandria,"TikTok Ads",18-24
+SUB-1490,"Omar Fouad",Sheikh Zayed,"Referral",25-34
+SUB-1491,"Sherif Zaki",Sheikh Zayed,"Corporate Partnership",25-34
+SUB-1492,"Marwan Kamel",New Cairo,"TikTok Ads",18-24
+SUB-1493,"Marwan El-Sayed",Giza,"Referral",45+
+SUB-1494,"Nour Khalil",Maadi,"Corporate Partnership",35-44
+SUB-1495,"Rana Nasser",Cairo,"Organic Search",25-34
+SUB-1496,"Layla Hassan",Cairo,"Corporate Partnership",25-34
+SUB-1497,"Nour Mansour",Sheikh Zayed,"Organic Search",18-24
+SUB-1498,"Khaled Mansour",Alexandria,"Organic Search",45+
+SUB-1499,"Salma Farouk",Alexandria,"Instagram Ads",45+
+SUB-1500,"Amr Mansour",Cairo,"Organic Search",25-34
+SUB-1501,"Moustafa Soliman",Giza,"Corporate Partnership",35-44
+SUB-1502,"Mariam Hassan",Sheikh Zayed,"Referral",35-44
+SUB-1503,"Nour Mansour",Giza,"TikTok Ads",18-24
+SUB-1504,"Amr Sami",Maadi,"Corporate Partnership",25-34
+SUB-1505,"Salma Mansour",Giza,"Referral",25-34
+SUB-1506,"Amr Ali",Cairo,"Referral",45+
+SUB-1507,"Salma Nasser",Alexandria,"TikTok Ads",35-44
+SUB-1508,"Nour Ali",New Cairo,"Referral",25-34
+SUB-1509,"Aya Soliman",Maadi,"Instagram Ads",35-44
+SUB-1510,"Dina Zaki",Maadi,"Corporate Partnership",35-44
+SUB-1511,"Ziad Mansour",Cairo,"Corporate Partnership",25-34
+SUB-1512,"Layla Ibrahim",New Cairo,"Instagram Ads",18-24
+SUB-1513,"Fatma Kamel",Alexandria,"Corporate Partnership",25-34
+SUB-1514,"Karim Farouk",New Cairo,"TikTok Ads",18-24
+SUB-1515,"Mariam Khalil",Sheikh Zayed,"Organic Search",35-44
+SUB-1516,"Sherif Ali",Sheikh Zayed,"Corporate Partnership",25-34
+SUB-1517,"Mariam El-Sayed",Maadi,"TikTok Ads",18-24
+SUB-1518,"Khaled Farouk",Maadi,"Instagram Ads",45+
+SUB-1519,"Amr Hassan",Cairo,"Corporate Partnership",25-34
+SUB-1520,"Rana Mansour",Sheikh Zayed,"TikTok Ads",18-24
+SUB-1521,"Nadine Afifi",Giza,"TikTok Ads",18-24
+SUB-1522,"Youssef Sami",Cairo,"Instagram Ads",45+
+SUB-1523,"Ahmed Fouad",Alexandria,"Corporate Partnership",25-34
+SUB-1524,"Amr Soliman",Sheikh Zayed,"Instagram Ads",35-44
+SUB-1525,"Dina Radwan",New Cairo,"Instagram Ads",18-24
+SUB-1526,"Marwan Kamel",Sheikh Zayed,"Organic Search",18-24
+SUB-1527,"Nadine Ghanem",Giza,"Referral",18-24
+SUB-1528,"Sherif Mansour",Alexandria,"TikTok Ads",18-24
+SUB-1529,"Omar Hassan",Alexandria,"Instagram Ads",35-44
+SUB-1530,"Amr Sami",New Cairo,"Organic Search",45+
+SUB-1531,"Mariam Fouad",Sheikh Zayed,"Organic Search",35-44
+SUB-1532,"Ziad El-Sayed",Sheikh Zayed,"TikTok Ads",35-44
+SUB-1533,"Layla Ghanem",New Cairo,"Organic Search",35-44
+SUB-1534,"Aya Ibrahim",Giza,"Instagram Ads",25-34
+SUB-1535,"Amr Badawy",Sheikh Zayed,"TikTok Ads",18-24
+SUB-1536,"Mariam Afifi",New Cairo,"Referral",25-34
+SUB-1537,"Karim El-Sayed",Alexandria,"Corporate Partnership",25-34
+SUB-1538,"Ziad Mansour",Maadi,"Corporate Partnership",35-44
+SUB-1539,"Omar Mansour",Sheikh Zayed,"Organic Search",18-24
+SUB-1540,"Dina Ghanem",Alexandria,"Organic Search",45+
+SUB-1541,"Ahmed Badawy",Alexandria,"Corporate Partnership",35-44
+SUB-1542,"Sara El-Sayed",Cairo,"Instagram Ads",45+
+SUB-1543,"Nour Ghanem",New Cairo,"TikTok Ads",18-24
+SUB-1544,"Layla Nasser",Sheikh Zayed,"Corporate Partnership",25-34
+SUB-1545,"Salma Farouk",Maadi,"Organic Search",35-44
+SUB-1546,"Ziad Ali",Alexandria,"Corporate Partnership",18-24
+SUB-1547,"Sherif El-Sayed",Giza,"Corporate Partnership",25-34
+SUB-1548,"Hoda Farouk",Cairo,"Referral",35-44
+SUB-1549,"Nour Ghanem",Maadi,"Organic Search",45+
+SUB-1550,"Rana Soliman",Giza,"Referral",18-24
+SUB-1551,"Fatma Badawy",Maadi,"Referral",25-34
+SUB-1552,"Youssef Badawy",Giza,"Instagram Ads",35-44
+SUB-1553,"Rana El-Sayed",Alexandria,"Corporate Partnership",25-34
+SUB-1554,"Layla Nasser",Maadi,"Referral",18-24
+SUB-1555,"Salma Badawy",Sheikh Zayed,"Referral",35-44
+SUB-1556,"Farah Radwan",Giza,"Corporate Partnership",35-44
+SUB-1557,"Youssef Soliman",New Cairo,"Organic Search",25-34
+SUB-1558,"Aya Ghanem",Alexandria,"Instagram Ads",35-44
+SUB-1559,"Hoda Zaki",Cairo,"Organic Search",25-34
+SUB-1560,"Salma Soliman",Sheikh Zayed,"Corporate Partnership",45+
+SUB-1561,"Rana Ibrahim",Alexandria,"Referral",18-24
+SUB-1562,"Layla El-Sayed",New Cairo,"TikTok Ads",25-34
+SUB-1563,"Sherif Khalil",Cairo,"Organic Search",45+
+SUB-1564,"Fatma Zaki",Sheikh Zayed,"Instagram Ads",18-24
+SUB-1565,"Sara Ghanem",Sheikh Zayed,"Corporate Partnership",35-44
+SUB-1566,"Tarek Farouk",Maadi,"Organic Search",25-34
+SUB-1567,"Amr Fouad",New Cairo,"Referral",45+
+SUB-1568,"Nour Kamel",Alexandria,"Instagram Ads",18-24
+SUB-1569,"Layla Afifi",Maadi,"Organic Search",25-34
+SUB-1570,"Aya Hassan",Giza,"Corporate Partnership",35-44
+SUB-1571,"Moustafa Afifi",Sheikh Zayed,"Corporate Partnership",25-34
+SUB-1572,"Omar Badawy",Alexandria,"Organic Search",45+
+SUB-1573,"Farah Ali",Sheikh Zayed,"Corporate Partnership",35-44
+SUB-1574,"Omar Soliman",New Cairo,"Organic Search",25-34
+SUB-1575,"Mariam Hassan",Sheikh Zayed,"Organic Search",45+
+SUB-1576,"Dina Hassan",Giza,"Corporate Partnership",45+
+SUB-1577,"Rana Hassan",Sheikh Zayed,"TikTok Ads",18-24
+SUB-1578,"Omar Hassan",New Cairo,"Referral",25-34
+SUB-1579,"Tarek Soliman",Alexandria,"Corporate Partnership",18-24
+SUB-1580,"Karim Sami",New Cairo,"Instagram Ads",18-24
+SUB-1581,"Karim Soliman",Alexandria,"Referral",35-44
+SUB-1582,"Ahmed Badawy",Giza,"Referral",45+
+SUB-1583,"Farah Ali",Sheikh Zayed,"TikTok Ads",35-44
+SUB-1584,"Amr Nasser",New Cairo,"Organic Search",35-44
+SUB-1585,"Omar Nasser",New Cairo,"Referral",35-44
+SUB-1586,"Nour Mansour",Maadi,"TikTok Ads",18-24
+SUB-1587,"Sherif Khalil",Cairo,"TikTok Ads",18-24
+SUB-1588,"Nour Sami",Giza,"Instagram Ads",18-24
+SUB-1589,"Mariam Radwan",Sheikh Zayed,"Organic Search",25-34
+SUB-1590,"Mariam Mansour",Giza,"Organic Search",18-24
+SUB-1591,"Tarek Sami",Giza,"Instagram Ads",45+
+SUB-1592,"Karim Khalil",New Cairo,"Corporate Partnership",35-44
+SUB-1593,"Khaled Badawy",New Cairo,"TikTok Ads",18-24
+SUB-1594,"Salma Zaki",Giza,"Instagram Ads",45+
+SUB-1595,"Mariam Khalil",Maadi,"Referral",35-44
+SUB-1596,"Ziad Ghanem",Maadi,"Corporate Partnership",25-34
+SUB-1597,"Khaled Kamel",Cairo,"Instagram Ads",25-34
+SUB-1598,"Moustafa Khalil",Sheikh Zayed,"Organic Search",35-44
+SUB-1599,"Fatma Soliman",Alexandria,"Referral",35-44
+SUB-1600,"Aya Mansour",Cairo,"Referral",35-44
+SUB-1601,"Mariam Zaki",Sheikh Zayed,"Organic Search",18-24
+SUB-1602,"Sherif Mansour",Cairo,"Instagram Ads",45+
+SUB-1603,"Moustafa Zaki",Giza,"Organic Search",18-24
+SUB-1604,"Salma El-Sayed",Alexandria,"TikTok Ads",18-24
+SUB-1605,"Fatma Afifi",Maadi,"Organic Search",18-24
+SUB-1606,"Fatma Ibrahim",Giza,"Instagram Ads",35-44
+SUB-1607,"Karim Badawy",New Cairo,"Organic Search",18-24
+SUB-1608,"Sherif Hassan",Maadi,"TikTok Ads",35-44
+SUB-1609,"Youssef Ghanem",Giza,"TikTok Ads",18-24
+SUB-1610,"Ziad Khalil",Giza,"Instagram Ads",18-24
+SUB-1611,"Amr Kamel",Sheikh Zayed,"TikTok Ads",18-24
+SUB-1612,"Omar Farouk",Giza,"TikTok Ads",18-24
+SUB-1613,"Youssef Badawy",Alexandria,"Referral",45+
+SUB-1614,"Omar Sami",Cairo,"Corporate Partnership",35-44
+SUB-1615,"Omar Khalil",Sheikh Zayed,"Instagram Ads",45+
+SUB-1616,"Hoda Ali",New Cairo,"Corporate Partnership",25-34
+SUB-1617,"Youssef Ibrahim",Cairo,"Referral",18-24
+SUB-1618,"Tarek Ali",New Cairo,"TikTok Ads",18-24
+SUB-1619,"Rana Ibrahim",Giza,"Corporate Partnership",35-44
+SUB-1620,"Nour Kamel",New Cairo,"Corporate Partnership",45+
+SUB-1621,"Sherif Nasser",Maadi,"TikTok Ads",18-24
+SUB-1622,"Ahmed Khalil",Giza,"Referral",45+
+SUB-1623,"Salma Sami",Maadi,"Organic Search",45+
+SUB-1624,"Farah Hassan",Sheikh Zayed,"TikTok Ads",18-24
+SUB-1625,"Layla Ghanem",New Cairo,"Corporate Partnership",25-34
+SUB-1626,"Amr Fouad",Cairo,"Instagram Ads",25-34
+SUB-1627,"Tarek Soliman",Sheikh Zayed,"TikTok Ads",18-24
+SUB-1628,"Mariam Ibrahim",Sheikh Zayed,"Organic Search",25-34
+SUB-1629,"Dina Fouad",Cairo,"Instagram Ads",25-34
+SUB-1630,"Salma Badawy",Sheikh Zayed,"Referral",18-24
+SUB-1631,"Ziad Sami",New Cairo,"Organic Search",35-44
+SUB-1632,"Karim Fouad",New Cairo,"Referral",35-44
+SUB-1633,"Layla Khalil",Sheikh Zayed,"Corporate Partnership",25-34
+SUB-1634,"Sherif El-Sayed",Maadi,"Corporate Partnership",18-24
+SUB-1635,"Tarek Khalil",Cairo,"Corporate Partnership",35-44
+SUB-1636,"Ziad El-Sayed",New Cairo,"TikTok Ads",18-24
+SUB-1637,"Sara Farouk",New Cairo,"Instagram Ads",25-34
+SUB-1638,"Ziad Nasser",Cairo,"TikTok Ads",18-24
+SUB-1639,"Sara Ibrahim",Giza,"TikTok Ads",18-24
+SUB-1640,"Karim Kamel",Giza,"Organic Search",45+
+SUB-1641,"Fatma Sami",Giza,"Instagram Ads",45+
+SUB-1642,"Sherif Badawy",Maadi,"Corporate Partnership",45+
+SUB-1643,"Karim Soliman",Maadi,"Referral",35-44
+SUB-1644,"Dina Badawy",Cairo,"TikTok Ads",18-24
+SUB-1645,"Layla Badawy",New Cairo,"Referral",25-34
+SUB-1646,"Marwan Soliman",Maadi,"Organic Search",25-34
+SUB-1647,"Nadine Zaki",Alexandria,"Referral",45+
+SUB-1648,"Ziad Radwan",Cairo,"TikTok Ads",18-24
+SUB-1649,"Nadine Fouad",Alexandria,"Corporate Partnership",18-24
+SUB-1650,"Karim Khalil",Alexandria,"Organic Search",45+
+SUB-1651,"Nadine Sami",Alexandria,"Instagram Ads",25-34
+SUB-1652,"Amr Ali",Sheikh Zayed,"Referral",18-24
+SUB-1653,"Tarek Afifi",Maadi,"Corporate Partnership",35-44
+SUB-1654,"Youssef Ghanem",Giza,"TikTok Ads",18-24
+SUB-1655,"Farah Badawy",Cairo,"Referral",35-44
+SUB-1656,"Tarek Khalil",Sheikh Zayed,"Referral",18-24
+SUB-1657,"Marwan Kamel",Cairo,"TikTok Ads",18-24
+SUB-1658,"Sherif Afifi",Alexandria,"Referral",35-44
+SUB-1659,"Dina Ali",Alexandria,"Organic Search",18-24
+SUB-1660,"Nadine Ghanem",Alexandria,"TikTok Ads",45+
+SUB-1661,"Hesham Badawy",Alexandria,"Referral",18-24
+SUB-1662,"Hoda El-Sayed",New Cairo,"Organic Search",25-34
+SUB-1663,"Nadine Ibrahim",Maadi,"Instagram Ads",25-34
+SUB-1664,"Ahmed Farouk",Giza,"Organic Search",18-24
+SUB-1665,"Ahmed Badawy",Alexandria,"Referral",25-34
+SUB-1666,"Marwan Ibrahim",Cairo,"Organic Search",35-44
+SUB-1667,"Tarek Ibrahim",Maadi,"Organic Search",45+
+SUB-1668,"Ziad Badawy",Maadi,"Organic Search",45+
+SUB-1669,"Farah Khalil",Alexandria,"TikTok Ads",18-24
+SUB-1670,"Moustafa Badawy",Maadi,"Corporate Partnership",25-34
+SUB-1671,"Youssef Afifi",Sheikh Zayed,"Referral",25-34
+SUB-1672,"Omar Ali",Sheikh Zayed,"Organic Search",25-34
+SUB-1673,"Marwan Mansour",New Cairo,"TikTok Ads",18-24
+SUB-1674,"Nour Afifi",New Cairo,"Corporate Partnership",45+
+SUB-1675,"Marwan Radwan",New Cairo,"Corporate Partnership",45+
+SUB-1676,"Aya Nasser",New Cairo,"TikTok Ads",18-24
+SUB-1677,"Hesham Ibrahim",Giza,"TikTok Ads",18-24
+SUB-1678,"Hesham Khalil",Giza,"Organic Search",18-24
+SUB-1679,"Fatma Ibrahim",New Cairo,"Referral",45+
+SUB-1680,"Omar Fouad",Maadi,"Organic Search",25-34
+SUB-1681,"Karim Khalil",Giza,"Referral",45+
+SUB-1682,"Ahmed Farouk",Giza,"Organic Search",18-24
+SUB-1683,"Sara Hassan",Cairo,"Referral",25-34
+SUB-1684,"Youssef Badawy",Maadi,"Organic Search",25-34
+SUB-1685,"Mariam Hassan",Cairo,"Instagram Ads",35-44
+SUB-1686,"Moustafa El-Sayed",Giza,"Instagram Ads",35-44
+SUB-1687,"Nadine Afifi",Maadi,"Instagram Ads",45+
+SUB-1688,"Layla Sami",New Cairo,"Organic Search",18-24
+SUB-1689,"Marwan El-Sayed",New Cairo,"Organic Search",25-34
+SUB-1690,"Fatma Ibrahim",Cairo,"TikTok Ads",18-24
+SUB-1691,"Aya Farouk",Giza,"Referral",25-34
+SUB-1692,"Moustafa Nasser",New Cairo,"Instagram Ads",45+
+SUB-1693,"Aya Nasser",New Cairo,"Corporate Partnership",35-44
+SUB-1694,"Layla Farouk",Alexandria,"TikTok Ads",18-24
+SUB-1695,"Sherif El-Sayed",New Cairo,"TikTok Ads",45+
+SUB-1696,"Mariam El-Sayed",Giza,"Referral",18-24
+SUB-1697,"Khaled Ghanem",Sheikh Zayed,"Referral",25-34
+SUB-1698,"Sherif Soliman",New Cairo,"TikTok Ads",45+
+SUB-1699,"Ahmed Soliman",Sheikh Zayed,"TikTok Ads",18-24
+SUB-1700,"Moustafa Radwan",New Cairo,"Referral",45+
+SUB-1701,"Mariam Mansour",Sheikh Zayed,"Corporate Partnership",18-24
+SUB-1702,"Ziad Farouk",Giza,"Instagram Ads",18-24
+SUB-1703,"Farah Afifi",Giza,"TikTok Ads",18-24
+SUB-1704,"Dina Ghanem",Giza,"Instagram Ads",45+
+SUB-1705,"Nadine Ibrahim",Alexandria,"Referral",18-24
+SUB-1706,"Sara Mansour",Cairo,"TikTok Ads",18-24
+SUB-1707,"Amr Radwan",Sheikh Zayed,"TikTok Ads",18-24
+SUB-1708,"Omar Ghanem",New Cairo,"Instagram Ads",18-24
+SUB-1709,"Omar Ghanem",New Cairo,"Organic Search",35-44
+SUB-1710,"Rana Soliman",Cairo,"TikTok Ads",18-24
+SUB-1711,"Mariam El-Sayed",Giza,"Corporate Partnership",25-34
+SUB-1712,"Rana El-Sayed",New Cairo,"Instagram Ads",25-34
+SUB-1713,"Ahmed Hassan",Cairo,"Corporate Partnership",35-44
+SUB-1714,"Hoda Nasser",Sheikh Zayed,"TikTok Ads",18-24
+SUB-1715,"Nour Ali",Sheikh Zayed,"Organic Search",35-44
+SUB-1716,"Omar Soliman",Cairo,"Instagram Ads",45+
+SUB-1717,"Karim Kamel",Alexandria,"Referral",35-44
+SUB-1718,"Omar Ali",Cairo,"Instagram Ads",35-44
+SUB-1719,"Amr Sami",Giza,"Referral",25-34
+SUB-1720,"Moustafa Hassan",Maadi,"TikTok Ads",18-24
+SUB-1721,"Tarek Afifi",Giza,"Referral",25-34
+SUB-1722,"Sherif Khalil",Giza,"Organic Search",35-44
+SUB-1723,"Nadine Farouk",New Cairo,"TikTok Ads",18-24
+SUB-1724,"Farah Hassan",Sheikh Zayed,"Organic Search",35-44
+SUB-1725,"Nour Nasser",Maadi,"Referral",25-34
+SUB-1726,"Moustafa Ali",Maadi,"Corporate Partnership",35-44
+SUB-1727,"Salma Afifi",Sheikh Zayed,"Instagram Ads",25-34
+SUB-1728,"Nadine Radwan",Alexandria,"Corporate Partnership",25-34
+SUB-1729,"Youssef Kamel",Sheikh Zayed,"Organic Search",25-34
+SUB-1730,"Ziad Zaki",Sheikh Zayed,"Corporate Partnership",35-44
+SUB-1731,"Ziad Ghanem",New Cairo,"Corporate Partnership",18-24
+SUB-1732,"Marwan Kamel",Cairo,"Organic Search",18-24
+SUB-1733,"Ahmed Ghanem",New Cairo,"TikTok Ads",18-24
+SUB-1734,"Youssef Nasser",New Cairo,"Instagram Ads",25-34
+SUB-1735,"Salma Ali",Giza,"Organic Search",35-44
+SUB-1736,"Fatma Radwan",Alexandria,"Instagram Ads",35-44
+SUB-1737,"Ziad El-Sayed",Maadi,"Referral",35-44
+SUB-1738,"Amr Ali",Giza,"Instagram Ads",35-44
+SUB-1739,"Ahmed Farouk",New Cairo,"Referral",25-34
+SUB-1740,"Omar Farouk",Alexandria,"Referral",18-24
+SUB-1741,"Khaled Fouad",Giza,"Organic Search",18-24
+SUB-1742,"Tarek Mansour",New Cairo,"Organic Search",45+
+SUB-1743,"Farah Farouk",Giza,"TikTok Ads",18-24
+SUB-1744,"Ziad Farouk",Giza,"Referral",35-44
+SUB-1745,"Amr Farouk",Alexandria,"Organic Search",45+
+SUB-1746,"Khaled Sami",Alexandria,"Corporate Partnership",35-44
+SUB-1747,"Amr Hassan",Maadi,"Organic Search",35-44
+SUB-1748,"Salma Nasser",New Cairo,"Instagram Ads",35-44
+SUB-1749,"Dina Mansour",New Cairo,"Instagram Ads",18-24
+SUB-1750,"Omar Mansour",New Cairo,"Organic Search",35-44
+SUB-1751,"Salma Sami",New Cairo,"Referral",35-44
+SUB-1752,"Salma El-Sayed",Sheikh Zayed,"Organic Search",45+
+SUB-1753,"Nadine Sami",Cairo,"Corporate Partnership",35-44
+SUB-1754,"Mariam Sami",Maadi,"Organic Search",35-44
+SUB-1755,"Aya Ghanem",Cairo,"Referral",18-24
+SUB-1756,"Hesham Khalil",New Cairo,"Corporate Partnership",35-44
+SUB-1757,"Dina Hassan",Giza,"Organic Search",35-44
+SUB-1758,"Marwan El-Sayed",Maadi,"Referral",35-44
+SUB-1759,"Khaled Radwan",Sheikh Zayed,"Instagram Ads",25-34
+SUB-1760,"Marwan Radwan",Sheikh Zayed,"Organic Search",25-34
+SUB-1761,"Aya Ibrahim",Cairo,"Referral",25-34
+SUB-1762,"Khaled Farouk",Giza,"Organic Search",45+
+SUB-1763,"Marwan Mansour",Alexandria,"TikTok Ads",35-44
+SUB-1764,"Farah Badawy",Cairo,"Instagram Ads",35-44
+SUB-1765,"Fatma Radwan",Alexandria,"Organic Search",25-34
+SUB-1766,"Ahmed Ghanem",Cairo,"Organic Search",45+
+SUB-1767,"Omar Radwan",Maadi,"Referral",18-24
+SUB-1768,"Moustafa Hassan",Maadi,"Organic Search",35-44
+SUB-1769,"Sara Nasser",Alexandria,"Corporate Partnership",35-44
+SUB-1770,"Farah El-Sayed",Cairo,"Organic Search",18-24
+SUB-1771,"Hoda Radwan",Alexandria,"TikTok Ads",18-24
+SUB-1772,"Hesham El-Sayed",Alexandria,"Organic Search",18-24
+SUB-1773,"Omar Farouk",Alexandria,"TikTok Ads",18-24
+SUB-1774,"Youssef Afifi",Giza,"Instagram Ads",18-24
+SUB-1775,"Youssef Hassan",Giza,"Instagram Ads",18-24
+SUB-1776,"Marwan El-Sayed",Cairo,"Corporate Partnership",35-44
+SUB-1777,"Farah Sami",Giza,"Organic Search",18-24
+SUB-1778,"Mariam Zaki",New Cairo,"TikTok Ads",18-24
+SUB-1779,"Farah Ibrahim",Cairo,"TikTok Ads",18-24
+SUB-1780,"Ziad Mansour",Giza,"Instagram Ads",25-34
+SUB-1781,"Marwan Mansour",New Cairo,"TikTok Ads",18-24
+SUB-1782,"Youssef Farouk",Alexandria,"Instagram Ads",25-34
+SUB-1783,"Salma Afifi",Giza,"TikTok Ads",18-24
+SUB-1784,"Khaled Sami",Cairo,"Organic Search",18-24
+SUB-1785,"Nour Kamel",Maadi,"Organic Search",45+
+SUB-1786,"Layla Fouad",New Cairo,"TikTok Ads",18-24
+SUB-1787,"Hesham Ali",Maadi,"Corporate Partnership",25-34
+SUB-1788,"Youssef Radwan",Giza,"Instagram Ads",35-44
+SUB-1789,"Marwan Farouk",Sheikh Zayed,"Instagram Ads",45+
+SUB-1790,"Moustafa Radwan",Sheikh Zayed,"Instagram Ads",35-44
+SUB-1791,"Amr Radwan",Alexandria,"TikTok Ads",18-24
+SUB-1792,"Rana Sami",Maadi,"Corporate Partnership",35-44
+SUB-1793,"Fatma Ghanem",Alexandria,"Corporate Partnership",25-34
+SUB-1794,"Dina Farouk",New Cairo,"TikTok Ads",18-24
+SUB-1795,"Fatma Zaki",Alexandria,"Corporate Partnership",35-44
+SUB-1796,"Fatma Ali",Maadi,"Corporate Partnership",35-44
+SUB-1797,"Khaled El-Sayed",New Cairo,"Corporate Partnership",35-44
+SUB-1798,"Rana Farouk",Sheikh Zayed,"Referral",18-24
+SUB-1799,"Rana Fouad",Alexandria,"Instagram Ads",45+
+SUB-1800,"Hesham Fouad",Giza,"Corporate Partnership",25-34

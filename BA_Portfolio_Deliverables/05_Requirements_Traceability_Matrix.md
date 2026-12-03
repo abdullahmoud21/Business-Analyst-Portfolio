@@ -1,0 +1,14 @@
+# Phase 3 — Requirements Traceability Matrix (RTM)
+
+| Business Objective | Req ID | Requirement Description | Power BI / SQL Implementation | Test Case ID | Verification Status |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **SphinxRetail: 3-Yr Revenue & Budget Control** | `BR-SR-01` / `FR-SR-02` | Track 3-year Net Revenue, Profit, and Budget Variance across 4 regions. | Galaxy Schema (`fact_Sales` + `fact_MonthlyTargets` + `dim_Region`) + Page 1 KPIs & Regional Table. | `TC-SR-01`, `TC-SR-02`, `TC-SR-03` | **Pass** |
+| **SphinxRetail: Data Quality Governance** | `FR-SR-01` / `RULE-SR-01` | Standardize Channel/Status casing and convert `NULL` discounts to `0`. | `dbo.vw_CleanSales` (`ISNULL`, `LOWER(TRIM)`), plus Power Query M steps. | `TC-SR-04` | **Pass** |
+| **SphinxRetail: Supply Chain Lag Tracking** | `BR-SR-02` / `FR-SR-03` | Measure Shipped Revenue via inactive `ShipDate` and `Avg Shipping Days`. | `USERELATIONSHIP('Calendar'[Date], fact_Sales[ShipDate])` & `AVERAGEX(DATEDIFF)` on Page 2. | `TC-SR-05`, `TC-SR-06` | **Pass** *(121 Jan-2025 rows flagged)* |
+| **SphinxRetail: Discount Policy Simulation** | `BR-SR-03` / `FR-SR-04` | Simulate Net Profit under adjustable discount caps. | `Max Discount Cap` What-If Parameter + `Simulated Net Profit` (`VAR`/`MIN`) on Page 2. | `TC-SR-07` | **Pass** |
+| **SphinxRetail: Product Merchandising** | `FR-SR-05` | Rank products 1–40 dynamically and drill through to single-product dossier. | `RANKX(ALLSELECTED(dim_Products), ...)` + Page 3 `Product Deep-Dive` + Page 5 `TT_Store_Details`. | `TC-SR-08`, `TC-SR-09` | **Pass** |
+| **SphinxRetail: Regional Data Privacy** | `BR-SR-04` / `NFR-SR-02` | Restrict Regional Managers to their own region across Actuals and Targets. | RLS Roles on `dim_Region[Region]` (`Alexandria Manager`, etc.). | `TC-SR-10` | **Pass** |
+| **NileCommerce: Margin & Return Control** | `BR-NC-01` / `FR-NC-01` | Track Net Revenue, Profit Margin %, and Return Rate % by Category/Reason. | Star Schema + 9 `_Measures` + Bar Chart, Donut, & City/Segment Matrix. | `TC-NC-01`, `TC-NC-02` | **Pass** |
+| **QuickBite: SLA & Fleet Optimization** | `BR-QB-01` / `FR-QB-01` | Separate Kitchen Prep vs. Transit minutes and measure 45-min SLA compliance. | 10 `_Measures` + Stacked Bar, Dual-Axis Vehicle Chart, & Cancellation Donut. | `TC-QB-01`, `TC-QB-02` | **Pass** |
+| **PulseFit: MRR & Churn Diagnostics** | `BR-PF-01` / `FR-PF-01` | Separate Active vs. Churned MRR and expose channel/plan churn drivers. | 9 `_Measures` + Dual-Axis Channel Churn, Plan Bar, & Churn Reason Donut. | `TC-PF-01`, `TC-PF-02` | **Pass** |
+| **NileBank: Credit Risk & EAD Control** | `BR-NB-01` / `FR-NB-01` | Measure Default Rate %, EAD, Avg DTI, and High-Risk (`DTI > 0.45`) loans. | `NileBankRiskDW` + 9 live `_Measures` + 2-page Risk & DTI Dashboard. | `TC-NB-01`, `TC-NB-02`, `TC-NB-03` | **Pass** |

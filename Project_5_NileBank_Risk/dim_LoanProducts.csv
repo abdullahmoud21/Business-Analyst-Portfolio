@@ -1,0 +1,6 @@
+ProductID,ProductName,BaseInterestRate,MaxTermMonths
+1,Personal Loan,0.18,36
+2,Auto Finance,0.14,60
+3,Home Mortgage,0.11,180
+4,SME Business Loan,0.21,48
+5,Credit Line,0.24,24

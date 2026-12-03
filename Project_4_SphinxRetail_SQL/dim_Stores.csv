@@ -1,0 +1,13 @@
+StoreID,StoreName,Region,City,StoreType
+1,Cairo Festival Flagship,Greater Cairo,New Cairo,Flagship
+2,Mall of Egypt Megastore,Greater Cairo,6th of October,Flagship
+3,Maadi Express,Greater Cairo,Maadi,Express
+4,Citystars Mall Kiosk,Greater Cairo,Nasr City,Mall Kiosk
+5,San Stefano Flagship,Alexandria,Alexandria,Flagship
+6,Smouha Express,Alexandria,Alexandria,Express
+7,Mansoura Central,Delta,Mansoura,Flagship
+8,Tanta Mall Kiosk,Delta,Tanta,Mall Kiosk
+9,Zagazig Express,Delta,Zagazig,Express
+10,Assiut Hub,Upper Egypt,Assiut,Flagship
+11,Aswan Express,Upper Egypt,Aswan,Express
+12,Egypt Digital Fulfillment,Greater Cairo,Cairo,Online Hub

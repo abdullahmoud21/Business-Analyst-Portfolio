@@ -1,0 +1,16 @@
+ProductID,ProductName,Category,SubCategory,StandardPrice,StandardCost
+PROD-101,"Apex Pro 15 Laptop",Technology,Laptops,1200,850
+PROD-102,"UltraBook Air 13",Technology,Laptops,950,680
+PROD-103,"Nova 5G Smartphone",Technology,Phones,700,480
+PROD-104,"Zenith Active Smartwatch",Technology,Wearables,250,160
+PROD-105,"ErgoWave Mesh Chair",Furniture,Chairs,320,210
+PROD-106,"Oakland Executive Desk",Furniture,Tables,580,420
+PROD-107,"Nordic Modular Bookcase",Furniture,Bookcases,280,230
+PROD-108,"LaserPrint Pro All-in-One",Office Supplies,Printers,220,150
+PROD-109,"ProGlide Mechanical Keyboard",Technology,Accessories,90,45
+PROD-110,"TrueColor 27 4K Monitor",Technology,Monitors,380,260
+PROD-111,"Heavy Duty Steel Filing Cabinet",Office Supplies,Storage,160,110
+PROD-112,"Premium Ergonomic Footrest",Office Supplies,Accessories,45,20
+PROD-113,"NoiseShield ANC Headphones",Technology,Audio,180,105
+PROD-114,"Standing Desk Converter",Furniture,Tables,210,165
+PROD-115,"EcoBond Premium Paper 5-Pack",Office Supplies,Paper,35,18

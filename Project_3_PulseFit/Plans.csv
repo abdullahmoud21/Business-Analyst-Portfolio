@@ -1,0 +1,5 @@
+PlanID,PlanName,BillingCycle,MonthlyEquivalentPrice,PlanTier
+PLN-BASIC,"Basic Monthly",Monthly,15,Entry
+PLN-PRO,"Pro Monthly",Monthly,35,Mid
+PLN-ELITE,"Elite Annual",Annual,25,High
+PLN-TEAM,"Corporate Studio",Monthly,80,Enterprise

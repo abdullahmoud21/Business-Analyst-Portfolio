@@ -1,0 +1,81 @@
+CustomerID,CustomerName,CustomerTier,CityZone
+CUST-4001,"Hala Helmy",Standard,Nasr City
+CUST-4002,"Nadine Sami",Standard,Dokki
+CUST-4003,"Mohamed Moussa",Standard,Maadi
+CUST-4004,"Mohamed Sami",Standard,Zamalek
+CUST-4005,"Marwan Helmy",QuickBite VIP,Zamalek
+CUST-4006,"Salma Kandil",Standard,Dokki
+CUST-4007,"Tarek Kandil",Standard,Nasr City
+CUST-4008,"Salma Kandil",QuickBite VIP,Dokki
+CUST-4009,"Yasmine Barakat",Standard,6th of October
+CUST-4010,"Salma Helmy",QuickBite Gold,6th of October
+CUST-4011,"Ahmed Barakat",Standard,Dokki
+CUST-4012,"Engy Ghoneim",QuickBite Gold,Maadi
+CUST-4013,"Mohamed Haddad",Standard,6th of October
+CUST-4014,"Tarek Afifi",QuickBite VIP,Dokki
+CUST-4015,"Ziad Sami",QuickBite Gold,Maadi
+CUST-4016,"Karim El-Shazly",Standard,Maadi
+CUST-4017,"Ziad Afifi",QuickBite Gold,Dokki
+CUST-4018,"Laila Sami",QuickBite Gold,Nasr City
+CUST-4019,"Nadine Afifi",Standard,Zamalek
+CUST-4020,"Ahmed Kandil",QuickBite VIP,New Cairo
+CUST-4021,"Tarek Barakat",QuickBite Gold,Zamalek
+CUST-4022,"Nadine Haddad",Standard,Zamalek
+CUST-4023,"Engy Haddad",Standard,Maadi
+CUST-4024,"Mohamed Moussa",QuickBite VIP,Dokki
+CUST-4025,"Karim Ghoneim",Standard,Dokki
+CUST-4026,"Salma Afifi",Standard,Nasr City
+CUST-4027,"Youssef Ghoneim",Standard,Zamalek
+CUST-4028,"Farah Moussa",Standard,6th of October
+CUST-4029,"Nadine Afifi",QuickBite VIP,New Cairo
+CUST-4030,"Mohamed Moussa",Standard,6th of October
+CUST-4031,"Menna Ghoneim",Standard,Maadi
+CUST-4032,"Engy Barakat",QuickBite Gold,Dokki
+CUST-4033,"Yasmine Ghoneim",Standard,Zamalek
+CUST-4034,"Yasmine Helmy",QuickBite Gold,Zamalek
+CUST-4035,"Youssef Kandil",QuickBite VIP,Dokki
+CUST-4036,"Laila Kandil",Standard,Zamalek
+CUST-4037,"Ahmed Moussa",Standard,Zamalek
+CUST-4038,"Menna El-Shazly",QuickBite Gold,Nasr City
+CUST-4039,"Ziad Ghoneim",QuickBite Gold,Nasr City
+CUST-4040,"Salma El-Gazzar",Standard,6th of October
+CUST-4041,"Farah Sami",QuickBite VIP,Zamalek
+CUST-4042,"Yasmine El-Gazzar",Standard,Nasr City
+CUST-4043,"Hesham Afifi",QuickBite Gold,Zamalek
+CUST-4044,"Farah Barakat",QuickBite Gold,Nasr City
+CUST-4045,"Ziad Haddad",Standard,Nasr City
+CUST-4046,"Rana Barakat",Standard,Dokki
+CUST-4047,"Farah Moussa",Standard,Maadi
+CUST-4048,"Menna Moussa",QuickBite Gold,Maadi
+CUST-4049,"Ziad El-Gazzar",Standard,New Cairo
+CUST-4050,"Aya Kandil",QuickBite VIP,Zamalek
+CUST-4051,"Marwan El-Shazly",QuickBite VIP,Zamalek
+CUST-4052,"Laila Haddad",QuickBite Gold,Zamalek
+CUST-4053,"Youssef Sami",Standard,Maadi
+CUST-4054,"Marwan El-Shazly",QuickBite VIP,Nasr City
+CUST-4055,"Marwan Helmy",Standard,Nasr City
+CUST-4056,"Ahmed Barakat",Standard,Nasr City
+CUST-4057,"Ziad El-Shazly",Standard,Nasr City
+CUST-4058,"Rana El-Gazzar",Standard,Dokki
+CUST-4059,"Hala Afifi",Standard,Dokki
+CUST-4060,"Omar Sami",QuickBite VIP,Maadi
+CUST-4061,"Hesham Kandil",QuickBite Gold,New Cairo
+CUST-4062,"Mohamed Kandil",Standard,Dokki
+CUST-4063,"Salma Kandil",Standard,Maadi
+CUST-4064,"Marwan Afifi",Standard,Dokki
+CUST-4065,"Omar Sami",QuickBite VIP,Zamalek
+CUST-4066,"Marwan El-Gazzar",Standard,New Cairo
+CUST-4067,"Yasmine Haddad",Standard,New Cairo
+CUST-4068,"Yasmine Kandil",Standard,Dokki
+CUST-4069,"Menna Moussa",Standard,New Cairo
+CUST-4070,"Ziad El-Shazly",QuickBite VIP,Zamalek
+CUST-4071,"Karim Afifi",QuickBite Gold,Dokki
+CUST-4072,"Ziad Kandil",Standard,6th of October
+CUST-4073,"Marwan Barakat",Standard,Zamalek
+CUST-4074,"Farah Haddad",QuickBite VIP,New Cairo
+CUST-4075,"Tarek Kandil",Standard,Dokki
+CUST-4076,"Ziad El-Shazly",QuickBite VIP,New Cairo
+CUST-4077,"Farah Haddad",Standard,Dokki
+CUST-4078,"Salma El-Gazzar",Standard,6th of October
+CUST-4079,"Yasmine Kandil",Standard,New Cairo
+CUST-4080,"Hala Haddad",QuickBite Gold,Zamalek

@@ -1,0 +1,21 @@
+RestaurantID,RestaurantName,Cuisine,CityZone
+REST-201,"Burger Spot",Burgers,New Cairo
+REST-202,"The Smash Bar",Burgers,Nasr City
+REST-203,"Crispy Crunch",Fried Chicken,Maadi
+REST-204,"Golden Rooster",Fried Chicken,Zamalek
+REST-205,"Napoli Oven",Pizza,Dokki
+REST-206,"Slice & Dice",Pizza,6th of October
+REST-207,"Sultan Grills",Shawarma & Grills,New Cairo
+REST-208,"Abu Omar Shawarma",Shawarma & Grills,Nasr City
+REST-209,"Tokyo Rollers",Sushi,Maadi
+REST-210,"Wasabi House",Sushi,Zamalek
+REST-211,"Sweet Treats Bakery",Desserts,Dokki
+REST-212,"ChocoLava Cafe",Desserts,6th of October
+REST-213,"Flame Burger Lab",Burgers,New Cairo
+REST-214,"Buffalo Bird",Fried Chicken,Nasr City
+REST-215,"Roma Trattoria",Pizza,Maadi
+REST-216,"Levant Charcoal",Shawarma & Grills,Zamalek
+REST-217,"Kyoto Express",Sushi,Dokki
+REST-218,"Gelato Cloud",Desserts,6th of October
+REST-219,"Broast Master",Fried Chicken,New Cairo
+REST-220,"Prime Patty",Burgers,Nasr City

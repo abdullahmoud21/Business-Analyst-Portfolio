@@ -1,0 +1,17 @@
+# Exclude unfinished draft project & internal backups
+Project_6_PyramidHR/
+BA_Portfolio_Deliverables/backups/
+BA_Portfolio_Deliverables/ba_portfolio.html
+BA_Portfolio_Deliverables/ba_portfolio_final.html
+
+# Exclude older/backup PDFs and raw uncropped screenshots
+portfolio.html
+PowerBI_Executive_Portfolio.pdf
+Business_Analyst_Portfolio.pdf
+assets/*
+!assets/cropped/
+
+# OS / Temp
+.DS_Store
+Thumbs.db
+*.tmp

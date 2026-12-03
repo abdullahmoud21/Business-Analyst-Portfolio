@@ -1,0 +1,41 @@
+ProductID,ProductName,Category,SubCategory,UnitPrice,UnitCost,SupplierName
+1,Smartphones Model 101,Electronics,Smartphones,404,292,Delta Textiles
+2,Appliances Model 102,Home & Living,Appliances,264,168,Apex Imports
+3,Apparel Model 103,Fashion,Apparel,249,126,Cairo Homeware
+4,Equipment Model 104,Sports & Fitness,Equipment,400,232,GlobalFit Supply
+5,Laptops Model 105,Electronics,Laptops,1076,826,NileTech Co
+6,Furniture Model 106,Home & Living,Furniture,543,353,Delta Textiles
+7,Footwear Model 107,Fashion,Footwear,62,33,Apex Imports
+8,Activewear Model 108,Sports & Fitness,Activewear,193,119,Cairo Homeware
+9,Audio Model 109,Electronics,Audio,1179,924,GlobalFit Supply
+10,Bedding Model 110,Home & Living,Bedding,640,445,NileTech Co
+11,Watches Model 111,Fashion,Watches,224,120,Delta Textiles
+12,Supplements Model 112,Sports & Fitness,Supplements,241,138,Apex Imports
+13,Tablets Model 113,Electronics,Tablets,317,241,Cairo Homeware
+14,Decor Model 114,Home & Living,Decor,508,350,GlobalFit Supply
+15,Bags Model 115,Fashion,Bags,176,87,NileTech Co
+16,Outdoor Model 116,Sports & Fitness,Outdoor,292,172,Delta Textiles
+17,Smartphones Model 117,Electronics,Smartphones,1003,738,Apex Imports
+18,Appliances Model 118,Home & Living,Appliances,202,136,Cairo Homeware
+19,Apparel Model 119,Fashion,Apparel,262,147,GlobalFit Supply
+20,Equipment Model 120,Sports & Fitness,Equipment,367,235,NileTech Co
+21,Laptops Model 121,Electronics,Laptops,541,426,Delta Textiles
+22,Furniture Model 122,Home & Living,Furniture,531,340,Apex Imports
+23,Footwear Model 123,Fashion,Footwear,257,127,Cairo Homeware
+24,Activewear Model 124,Sports & Fitness,Activewear,415,263,GlobalFit Supply
+25,Audio Model 125,Electronics,Audio,1201,958,NileTech Co
+26,Bedding Model 126,Home & Living,Bedding,365,237,Delta Textiles
+27,Watches Model 127,Fashion,Watches,180,90,Apex Imports
+28,Supplements Model 128,Sports & Fitness,Supplements,405,234,Cairo Homeware
+29,Tablets Model 129,Electronics,Tablets,1212,951,GlobalFit Supply
+30,Decor Model 130,Home & Living,Decor,457,291,NileTech Co
+31,Bags Model 131,Fashion,Bags,219,117,Delta Textiles
+32,Outdoor Model 132,Sports & Fitness,Outdoor,336,215,Apex Imports
+33,Smartphones Model 133,Electronics,Smartphones,1076,820,Cairo Homeware
+34,Appliances Model 134,Home & Living,Appliances,632,418,GlobalFit Supply
+35,Apparel Model 135,Fashion,Apparel,199,108,NileTech Co
+36,Equipment Model 136,Sports & Fitness,Equipment,172,110,Delta Textiles
+37,Laptops Model 137,Electronics,Laptops,1030,808,Apex Imports
+38,Furniture Model 138,Home & Living,Furniture,617,395,Cairo Homeware
+39,Footwear Model 139,Fashion,Footwear,32,16,GlobalFit Supply
+40,Activewear Model 140,Sports & Fitness,Activewear,60,37,NileTech Co

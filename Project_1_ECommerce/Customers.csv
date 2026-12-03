@@ -1,0 +1,101 @@
+CustomerID,CustomerName,Segment,City
+CUST-1001,"Moustafa Hassan",Consumer,Giza
+CUST-1002,"Aya Zaki",Consumer,Suez
+CUST-1003,"Dina Ghanem",Corporate,Suez
+CUST-1004,"Layla Ibrahim",Home Office,Mansoura
+CUST-1005,"Nour Ali",Home Office,Tanta
+CUST-1006,"Amr Ghanem",Corporate,Aswan
+CUST-1007,"Aya Hassan",Corporate,Suez
+CUST-1008,"Ahmed Ali",Consumer,Port Said
+CUST-1009,"Sara Radwan",Home Office,Port Said
+CUST-1010,"Mahmoud Mansour",Consumer,Port Said
+CUST-1011,"Khaled Ali",Consumer,Alexandria
+CUST-1012,"Tarek Khalil",Corporate,Suez
+CUST-1013,"Ziad Badawy",Home Office,Alexandria
+CUST-1014,"Youssef Zaki",Home Office,Mansoura
+CUST-1015,"Nour Soliman",Home Office,Aswan
+CUST-1016,"Ziad Radwan",Corporate,Giza
+CUST-1017,"Fatma Ibrahim",Home Office,Aswan
+CUST-1018,"Tarek Fouad",Corporate,Port Said
+CUST-1019,"Nour Ibrahim",Home Office,Giza
+CUST-1020,"Fatma Zaki",Home Office,Aswan
+CUST-1021,"Ahmed Khalil",Consumer,Suez
+CUST-1022,"Ziad El-Sayed",Home Office,Mansoura
+CUST-1023,"Hoda Kamel",Consumer,Alexandria
+CUST-1024,"Fatma Kamel",Consumer,Suez
+CUST-1025,"Moustafa Nasser",Corporate,Suez
+CUST-1026,"Omar Nasser",Corporate,Alexandria
+CUST-1027,"Omar Hassan",Consumer,Cairo
+CUST-1028,"Moustafa Khalil",Corporate,Tanta
+CUST-1029,"Hoda Mansour",Home Office,Mansoura
+CUST-1030,"Hoda Mansour",Home Office,Tanta
+CUST-1031,"Sara Khalil",Corporate,Giza
+CUST-1032,"Karim Farouk",Home Office,Aswan
+CUST-1033,"Mahmoud Zaki",Consumer,Alexandria
+CUST-1034,"Ahmed Nasser",Corporate,Suez
+CUST-1035,"Mariam Badawy",Home Office,Tanta
+CUST-1036,"Aya Farouk",Corporate,Mansoura
+CUST-1037,"Sherif El-Sayed",Corporate,Alexandria
+CUST-1038,"Hoda Kamel",Consumer,Port Said
+CUST-1039,"Salma Khalil",Consumer,Suez
+CUST-1040,"Sara Ibrahim",Corporate,Tanta
+CUST-1041,"Layla Khalil",Home Office,Suez
+CUST-1042,"Hoda Ghanem",Consumer,Giza
+CUST-1043,"Sara Kamel",Consumer,Cairo
+CUST-1044,"Salma Ibrahim",Consumer,Port Said
+CUST-1045,"Fatma Kamel",Consumer,Suez
+CUST-1046,"Moustafa Radwan",Consumer,Alexandria
+CUST-1047,"Amr Ibrahim",Home Office,Giza
+CUST-1048,"Mariam Ali",Corporate,Giza
+CUST-1049,"Hoda Mansour",Home Office,Aswan
+CUST-1050,"Khaled Zaki",Home Office,Mansoura
+CUST-1051,"Sara Hassan",Consumer,Alexandria
+CUST-1052,"Ziad Khalil",Home Office,Port Said
+CUST-1053,"Sherif Hassan",Consumer,Mansoura
+CUST-1054,"Youssef Hassan",Consumer,Cairo
+CUST-1055,"Mariam El-Sayed",Home Office,Tanta
+CUST-1056,"Mahmoud Ibrahim",Consumer,Port Said
+CUST-1057,"Amr Nasser",Consumer,Mansoura
+CUST-1058,"Hoda Ali",Corporate,Cairo
+CUST-1059,"Ahmed Ali",Consumer,Tanta
+CUST-1060,"Amr Nasser",Consumer,Tanta
+CUST-1061,"Hoda Soliman",Home Office,Tanta
+CUST-1062,"Mahmoud Badawy",Home Office,Port Said
+CUST-1063,"Omar Hassan",Consumer,Giza
+CUST-1064,"Omar El-Sayed",Consumer,Cairo
+CUST-1065,"Mahmoud Badawy",Corporate,Giza
+CUST-1066,"Sherif Radwan",Corporate,Alexandria
+CUST-1067,"Tarek Radwan",Consumer,Suez
+CUST-1068,"Moustafa Kamel",Consumer,Aswan
+CUST-1069,"Omar Radwan",Consumer,Cairo
+CUST-1070,"Moustafa Hassan",Home Office,Aswan
+CUST-1071,"Ahmed Ghanem",Home Office,Port Said
+CUST-1072,"Layla Ali",Consumer,Cairo
+CUST-1073,"Aya Radwan",Home Office,Cairo
+CUST-1074,"Karim Ibrahim",Corporate,Mansoura
+CUST-1075,"Karim Ghanem",Corporate,Tanta
+CUST-1076,"Layla Nasser",Corporate,Aswan
+CUST-1077,"Moustafa Mansour",Home Office,Port Said
+CUST-1078,"Mariam Soliman",Corporate,Suez
+CUST-1079,"Karim Radwan",Corporate,Suez
+CUST-1080,"Sara Nasser",Consumer,Tanta
+CUST-1081,"Layla Nasser",Corporate,Alexandria
+CUST-1082,"Ziad Fouad",Corporate,Giza
+CUST-1083,"Karim Badawy",Home Office,Giza
+CUST-1084,"Amr Radwan",Home Office,Giza
+CUST-1085,"Amr Ali",Home Office,Aswan
+CUST-1086,"Ahmed El-Sayed",Home Office,Suez
+CUST-1087,"Tarek Ali",Corporate,Tanta
+CUST-1088,"Mariam Hassan",Corporate,Cairo
+CUST-1089,"Tarek Ghanem",Home Office,Aswan
+CUST-1090,"Amr Fouad",Home Office,Tanta
+CUST-1091,"Mahmoud Badawy",Consumer,Suez
+CUST-1092,"Mariam Mansour",Consumer,Mansoura
+CUST-1093,"Mahmoud Farouk",Consumer,Cairo
+CUST-1094,"Khaled El-Sayed",Corporate,Cairo
+CUST-1095,"Mariam Zaki",Consumer,Suez
+CUST-1096,"Tarek Fouad",Corporate,Cairo
+CUST-1097,"Moustafa El-Sayed",Corporate,Aswan
+CUST-1098,"Sherif Ali",Corporate,Tanta
+CUST-1099,"Salma Badawy",Corporate,Alexandria
+CUST-1100,"Amr Mansour",Consumer,Mansoura
